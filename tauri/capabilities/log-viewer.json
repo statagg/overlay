@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "log-viewer",
+  "description": "The log viewer's page (viewer.rs, ui/debug/), in its own process (--log-viewer): our commands out; log-viewer-1, ... are its window made again after a WebView2 crash (crash.rs)",
+  "windows": ["log-viewer", "log-viewer-*"],
+  "permissions": []
+}

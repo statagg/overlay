@@ -1,0 +1,36 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Stata.gg Overlay",
+  "version": "0.1.0",
+  "identifier": "gg.stata.overlay",
+  "build": {
+    "frontendDist": "ui"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "security": {
+      "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src ipc: http://ipc.localhost data:; form-action 'none'; base-uri 'none'; object-src 'none'"
+    },
+    "windows": [
+      {
+        "label": "main",
+        "title": "Stata.gg Overlay",
+        "width": 440,
+        "height": 100,
+        "transparent": true,
+        "decorations": false,
+        "shadow": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "focus": false,
+        "focusable": false,
+        "visible": false,
+        "resizable": false
+      }
+    ]
+  },
+  "bundle": {
+    "active": false,
+    "publisher": "Stata.gg"
+  }
+}

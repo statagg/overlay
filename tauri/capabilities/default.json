@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "The panel page: Tauri events in (panel, repaint), our commands out; main-1, main-2, ... are its window made again after a WebView2 crash (crash.rs)",
+  "windows": ["main", "main-*"],
+  "permissions": ["core:event:allow-listen", "core:event:allow-unlisten"]
+}

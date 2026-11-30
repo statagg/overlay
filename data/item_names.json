@@ -1,0 +1,10204 @@
+{
+ "source": "blizzhackers/d2data@fc469993502d0498809b9fc1af140ee2a9eb8902",
+ "items": [
+  {
+   "name": "The Gnasher",
+   "rarity": "unique",
+   "id": 0,
+   "base": "Hand Axe",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 60,
+     "max": 70
+    }
+   ]
+  },
+  {
+   "name": "Deathspade",
+   "rarity": "unique",
+   "id": 1,
+   "base": "Axe",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 60,
+     "max": 70
+    }
+   ]
+  },
+  {
+   "name": "Bladebone",
+   "rarity": "unique",
+   "id": 2,
+   "base": "Double Axe",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 30,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Skull Splitter",
+   "rarity": "unique",
+   "id": 3,
+   "base": "Military Pick",
+   "ranges": [
+    {
+     "text": "+# to Maximum Lightning Damage",
+     "min": 12,
+     "max": 15
+    },
+    {
+     "text": "+# to Attack Rating",
+     "min": 50,
+     "max": 100
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 60,
+     "max": 100
+    }
+   ]
+  },
+  {
+   "name": "Rakescar",
+   "rarity": "unique",
+   "id": 4,
+   "base": "War Axe",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 75,
+     "max": 150
+    }
+   ]
+  },
+  {
+   "name": "Axe of Fechmar",
+   "rarity": "unique",
+   "id": 5,
+   "base": "Large Axe",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 70,
+     "max": 90
+    }
+   ]
+  },
+  {
+   "name": "Goreshovel",
+   "rarity": "unique",
+   "id": 6,
+   "base": "Broad Axe",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 40,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "The Chieftain",
+   "rarity": "unique",
+   "id": 7,
+   "base": "Battle Axe",
+   "ranges": [
+    {
+     "text": "All Resistances +#",
+     "min": 10,
+     "max": 20
+    }
+   ]
+  },
+  {
+   "name": "Brainhew",
+   "rarity": "unique",
+   "id": 8,
+   "base": "Great Axe",
+   "ranges": [
+    {
+     "text": "#% Mana stolen per hit",
+     "min": 10,
+     "max": 13
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 50,
+     "max": 80
+    }
+   ]
+  },
+  {
+   "name": "Humongous",
+   "rarity": "unique",
+   "id": 9,
+   "base": "Giant Axe",
+   "ranges": [
+    {
+     "text": "+# to Strength",
+     "min": 20,
+     "max": 30
+    },
+    {
+     "text": "+# to Maximum Damage",
+     "min": 15,
+     "max": 25
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 80,
+     "max": 120
+    }
+   ]
+  },
+  {
+   "name": "Torch of Iro",
+   "rarity": "unique",
+   "id": 10,
+   "base": "Wand"
+  },
+  {
+   "name": "Maelstrom",
+   "rarity": "unique",
+   "id": 11,
+   "base": "Yew Wand",
+   "ranges": [
+    {
+     "text": "+# to Corpse Explosion ([Class] only)",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "text": "+# to Terror ([Class] only)",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "text": "+# to Amplify Damage ([Class] only)",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "text": "+# to Iron Maiden ([Class] only)",
+     "min": 1,
+     "max": 3
+    }
+   ]
+  },
+  {
+   "name": "Gravenspine",
+   "rarity": "unique",
+   "id": 12,
+   "base": "Bone Wand",
+   "ranges": [
+    {
+     "text": "+# to Mana",
+     "min": 25,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Ume's Lament",
+   "rarity": "unique",
+   "id": 13,
+   "base": "Grim Wand"
+  },
+  {
+   "name": "Felloak",
+   "rarity": "unique",
+   "id": 14,
+   "base": "Club",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 70,
+     "max": 80
+    }
+   ]
+  },
+  {
+   "name": "Knell Striker",
+   "rarity": "unique",
+   "id": 15,
+   "base": "Scepter",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 70,
+     "max": 80
+    }
+   ]
+  },
+  {
+   "name": "Rusthandle",
+   "rarity": "unique",
+   "id": 16,
+   "base": "Grand Scepter",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 50,
+     "max": 60
+    },
+    {
+     "text": "+#% Damage to Undead",
+     "min": 50,
+     "max": 60
+    },
+    {
+     "text": "+# to Vengeance ([Class] only)",
+     "min": 1,
+     "max": 3
+    }
+   ]
+  },
+  {
+   "name": "Stormeye",
+   "rarity": "unique",
+   "id": 17,
+   "base": "War Scepter",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 80,
+     "max": 120
+    },
+    {
+     "text": "+# to Resist Lightning ([Class] only)",
+     "min": 3,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "name": "Stoutnail",
+   "rarity": "unique",
+   "id": 18,
+   "base": "Spiked Club",
+   "ranges": [
+    {
+     "text": "Attacker Takes Damage of #",
+     "min": 3,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "name": "Crushflange",
+   "rarity": "unique",
+   "id": 19,
+   "base": "Mace",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 50,
+     "max": 60
+    }
+   ]
+  },
+  {
+   "name": "Bloodrise",
+   "rarity": "unique",
+   "id": 20,
+   "base": "Morning Star"
+  },
+  {
+   "name": "The General's Tan Do Li Ga",
+   "rarity": "unique",
+   "id": 21,
+   "base": "Flail",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 50,
+     "max": 60
+    }
+   ]
+  },
+  {
+   "name": "Ironstone",
+   "rarity": "unique",
+   "id": 22,
+   "base": "War Hammer",
+   "ranges": [
+    {
+     "text": "+# to Attack Rating",
+     "min": 100,
+     "max": 150
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 100,
+     "max": 150
+    }
+   ]
+  },
+  {
+   "name": "Bonesnap",
+   "rarity": "unique",
+   "id": 23,
+   "base": "Maul",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 200,
+     "max": 300
+    }
+   ]
+  },
+  {
+   "name": "Steeldriver",
+   "rarity": "unique",
+   "id": 24,
+   "base": "Great Maul",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 250
+    }
+   ]
+  },
+  {
+   "name": "Rixot's Keen",
+   "rarity": "unique",
+   "id": 25,
+   "base": "Short Sword"
+  },
+  {
+   "name": "Blood Crescent",
+   "rarity": "unique",
+   "id": 26,
+   "base": "Scimitar",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 60,
+     "max": 80
+    }
+   ]
+  },
+  {
+   "name": "Skewer of Krintiz",
+   "rarity": "unique",
+   "id": 27,
+   "base": "Sabre"
+  },
+  {
+   "name": "Gleamscythe",
+   "rarity": "unique",
+   "id": 28,
+   "base": "Falchion",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 60,
+     "max": 100
+    }
+   ]
+  },
+  {
+   "name": "Griswold's Edge",
+   "rarity": "unique",
+   "id": 30,
+   "base": "Broad Sword",
+   "ranges": [
+    {
+     "text": "+# to Minimum Fire Damage",
+     "min": 10,
+     "max": 12
+    },
+    {
+     "text": "+# to Maximum Fire Damage",
+     "min": 15,
+     "max": 25
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 80,
+     "max": 120
+    }
+   ]
+  },
+  {
+   "name": "Hellplague",
+   "rarity": "unique",
+   "id": 31,
+   "base": "Long Sword",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 70,
+     "max": 80
+    }
+   ]
+  },
+  {
+   "name": "Culwen's Point",
+   "rarity": "unique",
+   "id": 32,
+   "base": "War Sword",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 70,
+     "max": 80
+    }
+   ]
+  },
+  {
+   "name": "Shadowfang",
+   "rarity": "unique",
+   "id": 33,
+   "base": "Two-Handed Sword"
+  },
+  {
+   "name": "Soulflay",
+   "rarity": "unique",
+   "id": 34,
+   "base": "Claymore",
+   "ranges": [
+    {
+     "text": "#% Mana stolen per hit",
+     "min": 4,
+     "max": 10
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 70,
+     "max": 100
+    }
+   ]
+  },
+  {
+   "name": "Kinemil's Awl",
+   "rarity": "unique",
+   "id": 35,
+   "base": "Giant Sword",
+   "ranges": [
+    {
+     "text": "+# to Attack Rating",
+     "min": 100,
+     "max": 150
+    },
+    {
+     "text": "+# to Maximum Fire Damage",
+     "min": 20,
+     "max": 40
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 80,
+     "max": 100
+    }
+   ]
+  },
+  {
+   "name": "Blacktongue",
+   "rarity": "unique",
+   "id": 36,
+   "base": "Bastard Sword",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 50,
+     "max": 60
+    }
+   ]
+  },
+  {
+   "name": "Ripsaw",
+   "rarity": "unique",
+   "id": 37,
+   "base": "Flamberge",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 80,
+     "max": 100
+    }
+   ]
+  },
+  {
+   "name": "The Patriarch",
+   "rarity": "unique",
+   "id": 38,
+   "base": "Great Sword",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 100,
+     "max": 120
+    }
+   ]
+  },
+  {
+   "name": "Gull",
+   "rarity": "unique",
+   "id": 39,
+   "base": "Dagger"
+  },
+  {
+   "name": "The Diggler",
+   "rarity": "unique",
+   "id": 40,
+   "base": "Dirk"
+  },
+  {
+   "name": "The Jade Tan Do",
+   "rarity": "unique",
+   "id": 41,
+   "base": "Kris",
+   "ranges": [
+    {
+     "text": "+# to Attack Rating",
+     "min": 100,
+     "max": 150
+    }
+   ]
+  },
+  {
+   "name": "Spectral Shard",
+   "rarity": "unique",
+   "id": 42,
+   "base": "Blade"
+  },
+  {
+   "name": "The Dragon Chang",
+   "rarity": "unique",
+   "id": 43,
+   "base": "Spear"
+  },
+  {
+   "name": "Razortine",
+   "rarity": "unique",
+   "id": 44,
+   "base": "Trident",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 30,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Bloodthief",
+   "rarity": "unique",
+   "id": 45,
+   "base": "Brandistock",
+   "ranges": [
+    {
+     "text": "#% Life stolen per hit",
+     "min": 8,
+     "max": 12
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 50,
+     "max": 70
+    }
+   ]
+  },
+  {
+   "name": "Lance of Yaggai",
+   "rarity": "unique",
+   "id": 46,
+   "base": "Spetum"
+  },
+  {
+   "name": "The Tannr Gorerod",
+   "rarity": "unique",
+   "id": 47,
+   "base": "Pike",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 80,
+     "max": 100
+    }
+   ]
+  },
+  {
+   "name": "Dimoak's Hew",
+   "rarity": "unique",
+   "id": 48,
+   "base": "Bardiche"
+  },
+  {
+   "name": "Steelgoad",
+   "rarity": "unique",
+   "id": 49,
+   "base": "Voulge",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 60,
+     "max": 80
+    }
+   ]
+  },
+  {
+   "name": "Soul Harvest",
+   "rarity": "unique",
+   "id": 50,
+   "base": "Scythe",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 50,
+     "max": 90
+    }
+   ]
+  },
+  {
+   "name": "The Battlebranch",
+   "rarity": "unique",
+   "id": 51,
+   "base": "Poleaxe",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 50,
+     "max": 70
+    },
+    {
+     "text": "+# to Attack Rating",
+     "min": 50,
+     "max": 100
+    }
+   ]
+  },
+  {
+   "name": "Woestave",
+   "rarity": "unique",
+   "id": 52,
+   "base": "Halberd",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 20,
+     "max": 40
+    }
+   ]
+  },
+  {
+   "name": "The Grim Reaper",
+   "rarity": "unique",
+   "id": 53,
+   "base": "War Scythe"
+  },
+  {
+   "name": "Bane Ash",
+   "rarity": "unique",
+   "id": 54,
+   "base": "Short Staff"
+  },
+  {
+   "name": "Serpent Lord",
+   "rarity": "unique",
+   "id": 55,
+   "base": "Long Staff",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 30,
+     "max": 40
+    }
+   ]
+  },
+  {
+   "name": "Spire of Lazarus",
+   "rarity": "unique",
+   "id": 56,
+   "base": "Gnarled Staff"
+  },
+  {
+   "name": "The Salamander",
+   "rarity": "unique",
+   "id": 57,
+   "base": "Battle Staff"
+  },
+  {
+   "name": "The Iron Jang Bong",
+   "rarity": "unique",
+   "id": 58,
+   "base": "War Staff"
+  },
+  {
+   "name": "Pluckeye",
+   "rarity": "unique",
+   "id": 59,
+   "base": "Short Bow"
+  },
+  {
+   "name": "Witherstring",
+   "rarity": "unique",
+   "id": 60,
+   "base": "Hunter's Bow",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 40,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Raven Claw",
+   "rarity": "unique",
+   "id": 61,
+   "base": "Long Bow",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 60,
+     "max": 70
+    }
+   ]
+  },
+  {
+   "name": "Rogue's Bow",
+   "rarity": "unique",
+   "id": 62,
+   "base": "Composite Bow",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 40,
+     "max": 60
+    }
+   ]
+  },
+  {
+   "name": "Stormstrike",
+   "rarity": "unique",
+   "id": 63,
+   "base": "Short Battle Bow",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 70,
+     "max": 90
+    }
+   ]
+  },
+  {
+   "name": "Wizendraw",
+   "rarity": "unique",
+   "id": 64,
+   "base": "Long Battle Bow",
+   "ranges": [
+    {
+     "text": "+# to Attack Rating",
+     "min": 50,
+     "max": 100
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 70,
+     "max": 80
+    },
+    {
+     "text": "-#% to Enemy Cold Resistance",
+     "min": 20,
+     "max": 35
+    }
+   ]
+  },
+  {
+   "name": "Hellclap",
+   "rarity": "unique",
+   "id": 65,
+   "base": "Short War Bow",
+   "ranges": [
+    {
+     "text": "+# to Maximum Fire Damage",
+     "min": 30,
+     "max": 50
+    },
+    {
+     "text": "+# to Attack Rating",
+     "min": 50,
+     "max": 75
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 70,
+     "max": 90
+    }
+   ]
+  },
+  {
+   "name": "Blastbark",
+   "rarity": "unique",
+   "id": 66,
+   "base": "Long War Bow",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 70,
+     "max": 130
+    }
+   ]
+  },
+  {
+   "name": "Leadcrow",
+   "rarity": "unique",
+   "id": 67,
+   "base": "Light Crossbow"
+  },
+  {
+   "name": "Ichorsting",
+   "rarity": "unique",
+   "id": 68,
+   "base": "Crossbow"
+  },
+  {
+   "name": "Hellcast",
+   "rarity": "unique",
+   "id": 69,
+   "base": "Heavy Crossbow",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 70,
+     "max": 80
+    }
+   ]
+  },
+  {
+   "name": "Doomslinger",
+   "rarity": "unique",
+   "id": 70,
+   "base": "Repeating Crossbow",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 60,
+     "max": 100
+    }
+   ]
+  },
+  {
+   "name": "Biggin's Bonnet",
+   "rarity": "unique",
+   "id": 71,
+   "base": "Cap"
+  },
+  {
+   "name": "Tarnhelm",
+   "rarity": "unique",
+   "id": 72,
+   "base": "Skull Cap",
+   "ranges": [
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 25,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Coif of Glory",
+   "rarity": "unique",
+   "id": 73,
+   "base": "Helm"
+  },
+  {
+   "name": "Duskdeep",
+   "rarity": "unique",
+   "id": 74,
+   "base": "Full Helm",
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 30,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Wormskull",
+   "rarity": "unique",
+   "id": 75,
+   "base": "Bone Helm"
+  },
+  {
+   "name": "Howltusk",
+   "rarity": "unique",
+   "id": 76,
+   "base": "Great Helm"
+  },
+  {
+   "name": "Undead Crown",
+   "rarity": "unique",
+   "id": 77,
+   "base": "Crown",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 30,
+     "max": 60
+    },
+    {
+     "text": "+# to Attack Rating against Undead",
+     "min": 50,
+     "max": 100
+    }
+   ]
+  },
+  {
+   "name": "The Face of Horror",
+   "rarity": "unique",
+   "id": 78,
+   "base": "Mask"
+  },
+  {
+   "name": "Greyform",
+   "rarity": "unique",
+   "id": 79,
+   "base": "Quilted Armor"
+  },
+  {
+   "name": "Blinkbat's Form",
+   "rarity": "unique",
+   "id": 80,
+   "base": "Leather Armor"
+  },
+  {
+   "name": "The Centurion",
+   "rarity": "unique",
+   "id": 81,
+   "base": "Hard Leather Armor"
+  },
+  {
+   "name": "Twitchthroe",
+   "rarity": "unique",
+   "id": 82,
+   "base": "Studded Leather"
+  },
+  {
+   "name": "Darkglow",
+   "rarity": "unique",
+   "id": 83,
+   "base": "Ring Mail",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 70,
+     "max": 100
+    }
+   ]
+  },
+  {
+   "name": "Hawkmail",
+   "rarity": "unique",
+   "id": 84,
+   "base": "Scale Mail",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 80,
+     "max": 100
+    }
+   ]
+  },
+  {
+   "name": "Sparking Mail",
+   "rarity": "unique",
+   "id": 85,
+   "base": "Chain Mail",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 75,
+     "max": 85
+    },
+    {
+     "text": "Attacker Takes Lightning Damage of #",
+     "min": 10,
+     "max": 14
+    }
+   ]
+  },
+  {
+   "name": "Venom Ward",
+   "rarity": "unique",
+   "id": 86,
+   "base": "Breast Plate",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 60,
+     "max": 100
+    }
+   ]
+  },
+  {
+   "name": "Iceblink",
+   "rarity": "unique",
+   "id": 87,
+   "base": "Splint Mail",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 70,
+     "max": 80
+    }
+   ]
+  },
+  {
+   "name": "Boneflesh",
+   "rarity": "unique",
+   "id": 88,
+   "base": "Plate Mail",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 100,
+     "max": 120
+    }
+   ]
+  },
+  {
+   "name": "Rockfleece",
+   "rarity": "unique",
+   "id": 89,
+   "base": "Field Plate",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 100,
+     "max": 130
+    }
+   ]
+  },
+  {
+   "name": "Rattlecage",
+   "rarity": "unique",
+   "id": 90,
+   "base": "Gothic Plate"
+  },
+  {
+   "name": "Goldskin",
+   "rarity": "unique",
+   "id": 91,
+   "base": "Full Plate Mail",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 120,
+     "max": 150
+    }
+   ]
+  },
+  {
+   "name": "Silks of the Victor",
+   "rarity": "unique",
+   "id": 92,
+   "base": "Ancient Armor",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 100,
+     "max": 120
+    }
+   ]
+  },
+  {
+   "name": "Heavenly Garb",
+   "rarity": "unique",
+   "id": 93,
+   "base": "Light Plate"
+  },
+  {
+   "name": "Pelta Lunata",
+   "rarity": "unique",
+   "id": 94,
+   "base": "Buckler",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 30,
+     "max": 40
+    }
+   ]
+  },
+  {
+   "name": "Umbral Disk",
+   "rarity": "unique",
+   "id": 95,
+   "base": "Small Shield",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 40,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Stormguild",
+   "rarity": "unique",
+   "id": 96,
+   "base": "Large Shield",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 50,
+     "max": 60
+    }
+   ]
+  },
+  {
+   "name": "Wall of the Eyeless",
+   "rarity": "unique",
+   "id": 97,
+   "base": "Bone Shield",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 30,
+     "max": 40
+    }
+   ]
+  },
+  {
+   "name": "Swordback Hold",
+   "rarity": "unique",
+   "id": 98,
+   "base": "Spiked Shield",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 30,
+     "max": 60
+    }
+   ]
+  },
+  {
+   "name": "Steelclash",
+   "rarity": "unique",
+   "id": 99,
+   "base": "Kite Shield",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 60,
+     "max": 100
+    }
+   ]
+  },
+  {
+   "name": "Bverrit Keep",
+   "rarity": "unique",
+   "id": 100,
+   "base": "Tower Shield",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 80,
+     "max": 120
+    }
+   ]
+  },
+  {
+   "name": "The Ward",
+   "rarity": "unique",
+   "id": 101,
+   "base": "Gothic Shield",
+   "ranges": [
+    {
+     "text": "All Resistances +#",
+     "min": 30,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "The Hand of Broc",
+   "rarity": "unique",
+   "id": 102,
+   "base": "Leather Gloves",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 10,
+     "max": 20
+    }
+   ]
+  },
+  {
+   "name": "Bloodfist",
+   "rarity": "unique",
+   "id": 103,
+   "base": "Heavy Gloves",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 10,
+     "max": 20
+    }
+   ]
+  },
+  {
+   "name": "Chance Guards",
+   "rarity": "unique",
+   "id": 104,
+   "base": "Chain Gloves",
+   "ranges": [
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 25,
+     "max": 40
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 20,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Magefist",
+   "rarity": "unique",
+   "id": 105,
+   "base": "Light Gauntlets",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 20,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Frostburn",
+   "rarity": "unique",
+   "id": 106,
+   "base": "Gauntlets",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 10,
+     "max": 20
+    }
+   ]
+  },
+  {
+   "name": "Hotspur",
+   "rarity": "unique",
+   "id": 107,
+   "base": "Boots",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 10,
+     "max": 20
+    }
+   ]
+  },
+  {
+   "name": "Gorefoot",
+   "rarity": "unique",
+   "id": 108,
+   "base": "Heavy Boots",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 20,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Treads of Cthon",
+   "rarity": "unique",
+   "id": 109,
+   "base": "Chain Boots",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 30,
+     "max": 40
+    }
+   ]
+  },
+  {
+   "name": "Goblin Toe",
+   "rarity": "unique",
+   "id": 110,
+   "base": "Light Plated Boots",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 50,
+     "max": 60
+    }
+   ]
+  },
+  {
+   "name": "Tearhaunch",
+   "rarity": "unique",
+   "id": 111,
+   "base": "Greaves",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 60,
+     "max": 80
+    }
+   ]
+  },
+  {
+   "name": "Lenymo",
+   "rarity": "unique",
+   "id": 112,
+   "base": "Sash"
+  },
+  {
+   "name": "Snakecord",
+   "rarity": "unique",
+   "id": 113,
+   "base": "Light Belt",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 20,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Nightsmoke",
+   "rarity": "unique",
+   "id": 114,
+   "base": "Belt",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 30,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Goldwrap",
+   "rarity": "unique",
+   "id": 115,
+   "base": "Heavy Belt",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 40,
+     "max": 60
+    },
+    {
+     "text": "#% Extra Gold from Monsters",
+     "min": 50,
+     "max": 80
+    }
+   ]
+  },
+  {
+   "name": "Bladebuckle",
+   "rarity": "unique",
+   "id": 116,
+   "base": "Plated Belt",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 80,
+     "max": 100
+    }
+   ]
+  },
+  {
+   "name": "Nokozan Relic",
+   "rarity": "unique",
+   "id": 117,
+   "base": "Amulet"
+  },
+  {
+   "name": "The Eye of Etlich",
+   "rarity": "unique",
+   "id": 118,
+   "base": "Amulet",
+   "ranges": [
+    {
+     "text": "+# Defense vs. Missile",
+     "min": 10,
+     "max": 40
+    },
+    {
+     "text": "+# to Light Radius",
+     "min": 1,
+     "max": 5
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 3,
+     "max": 7
+    },
+    {
+     "text": "+# to Minimum Cold Damage",
+     "min": 1,
+     "max": 2
+    },
+    {
+     "text": "+# to Maximum Cold Damage",
+     "min": 3,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "name": "The Mahim-Oak Curio",
+   "rarity": "unique",
+   "id": 119,
+   "base": "Amulet"
+  },
+  {
+   "name": "Nagelring",
+   "rarity": "unique",
+   "id": 120,
+   "base": "Ring",
+   "ranges": [
+    {
+     "text": "+# to Attack Rating",
+     "min": 50,
+     "max": 75
+    },
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 15,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Manald Heal",
+   "rarity": "unique",
+   "id": 121,
+   "base": "Ring",
+   "ranges": [
+    {
+     "text": "#% Mana stolen per hit",
+     "min": 4,
+     "max": 7
+    },
+    {
+     "text": "Replenish Life +#",
+     "min": 5,
+     "max": 8
+    }
+   ]
+  },
+  {
+   "name": "The Stone of Jordan",
+   "rarity": "unique",
+   "id": 122,
+   "base": "Ring"
+  },
+  {
+   "name": "Amulet of the Viper",
+   "rarity": "unique",
+   "id": 123,
+   "base": "Top of the Horadric Staff"
+  },
+  {
+   "name": "Staff of Kings",
+   "rarity": "unique",
+   "id": 124,
+   "base": "Shaft of the Horadric Staff"
+  },
+  {
+   "name": "Horadric Staff",
+   "rarity": "unique",
+   "id": 125,
+   "base": "Horadric Staff"
+  },
+  {
+   "name": "Hell Forge Hammer",
+   "rarity": "unique",
+   "id": 126,
+   "base": "Hell Forge Hammer"
+  },
+  {
+   "name": "Khalim's Flail",
+   "rarity": "unique",
+   "id": 127,
+   "base": "Khalim's Flail"
+  },
+  {
+   "name": "Khalim's Will",
+   "rarity": "unique",
+   "id": 128,
+   "base": "Khalim's Will"
+  },
+  {
+   "name": "Coldkill",
+   "rarity": "unique",
+   "id": 129,
+   "base": "Hatchet",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 190
+    }
+   ]
+  },
+  {
+   "name": "Butcher's Pupil",
+   "rarity": "unique",
+   "id": 130,
+   "base": "Cleaver",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Islestrike",
+   "rarity": "unique",
+   "id": 131,
+   "base": "Twin Axe",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 170,
+     "max": 190
+    }
+   ]
+  },
+  {
+   "name": "Pompeii's Wrath",
+   "rarity": "unique",
+   "id": 132,
+   "base": "Crowbill",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 140,
+     "max": 170
+    }
+   ]
+  },
+  {
+   "name": "Guardian Naga",
+   "rarity": "unique",
+   "id": 133,
+   "base": "Naga",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 180
+    }
+   ]
+  },
+  {
+   "name": "Warlord's Trust",
+   "rarity": "unique",
+   "id": 134,
+   "base": "Military Axe"
+  },
+  {
+   "name": "Spellsteel",
+   "rarity": "unique",
+   "id": 135,
+   "base": "Bearded Axe",
+   "ranges": [
+    {
+     "text": "Magic Damage Reduced by #",
+     "min": 12,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Stormrider",
+   "rarity": "unique",
+   "id": 136,
+   "base": "Tabar"
+  },
+  {
+   "name": "Boneslayer Blade",
+   "rarity": "unique",
+   "id": 137,
+   "base": "Gothic Axe",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 180,
+     "max": 220
+    }
+   ]
+  },
+  {
+   "name": "The Minotaur",
+   "rarity": "unique",
+   "id": 138,
+   "base": "Ancient Axe",
+   "ranges": [
+    {
+     "text": "+# to Strength",
+     "min": 15,
+     "max": 20
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 140,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Suicide Branch",
+   "rarity": "unique",
+   "id": 139,
+   "base": "Burnt Wand"
+  },
+  {
+   "name": "Carin Shard",
+   "rarity": "unique",
+   "id": 140,
+   "base": "Petrified Wand"
+  },
+  {
+   "name": "Arm of King Leoric",
+   "rarity": "unique",
+   "id": 141,
+   "base": "Tomb Wand"
+  },
+  {
+   "name": "Blackhand Key",
+   "rarity": "unique",
+   "id": 142,
+   "base": "Grave Wand"
+  },
+  {
+   "name": "Dark Clan Crusher",
+   "rarity": "unique",
+   "id": 143,
+   "base": "Cudgel",
+   "ranges": [
+    {
+     "text": "#% Bonus to Attack Rating",
+     "min": 20,
+     "max": 25
+    }
+   ]
+  },
+  {
+   "name": "Zakarum's Hand",
+   "rarity": "unique",
+   "id": 144,
+   "base": "Rune Scepter",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 180,
+     "max": 220
+    }
+   ]
+  },
+  {
+   "name": "The Fetid Sprinkler",
+   "rarity": "unique",
+   "id": 145,
+   "base": "Holy Water Sprinkler",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 160,
+     "max": 190
+    },
+    {
+     "text": "+# to Attack Rating",
+     "min": 150,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Hand of Blessed Light",
+   "rarity": "unique",
+   "id": 146,
+   "base": "Divine Scepter",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 130,
+     "max": 160
+    }
+   ]
+  },
+  {
+   "name": "Fleshrender",
+   "rarity": "unique",
+   "id": 147,
+   "base": "Barbed Club",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 130,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Sureshrill Frost",
+   "rarity": "unique",
+   "id": 148,
+   "base": "Flanged Mace",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 180
+    }
+   ]
+  },
+  {
+   "name": "Moonfall",
+   "rarity": "unique",
+   "id": 149,
+   "base": "Jagged Star",
+   "ranges": [
+    {
+     "text": "Magic Damage Reduced by #",
+     "min": 9,
+     "max": 12
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 120,
+     "max": 150
+    }
+   ]
+  },
+  {
+   "name": "Baezil's Vortex",
+   "rarity": "unique",
+   "id": 150,
+   "base": "Knout",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 160,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Earthshaker",
+   "rarity": "unique",
+   "id": 151,
+   "base": "Battle Hammer"
+  },
+  {
+   "name": "Bloodtree Stump",
+   "rarity": "unique",
+   "id": 152,
+   "base": "War Club",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 180,
+     "max": 220
+    }
+   ]
+  },
+  {
+   "name": "The Gavel of Pain",
+   "rarity": "unique",
+   "id": 153,
+   "base": "Martel de Fer",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 130,
+     "max": 160
+    }
+   ]
+  },
+  {
+   "name": "Bloodletter",
+   "rarity": "unique",
+   "id": 154,
+   "base": "Gladius",
+   "ranges": [
+    {
+     "text": "+# to Blade Mastery ([Class] only)",
+     "min": 2,
+     "max": 4
+    },
+    {
+     "text": "+# to Whirlwind ([Class] only)",
+     "min": 1,
+     "max": 3
+    }
+   ]
+  },
+  {
+   "name": "Coldsteel Eye",
+   "rarity": "unique",
+   "id": 155,
+   "base": "Cutlass",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 200,
+     "max": 250
+    }
+   ]
+  },
+  {
+   "name": "Hexfire",
+   "rarity": "unique",
+   "id": 156,
+   "base": "Shamshir",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 140,
+     "max": 160
+    }
+   ]
+  },
+  {
+   "name": "Blade of Ali Baba",
+   "rarity": "unique",
+   "id": 157,
+   "base": "Tulwar",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 60,
+     "max": 120
+    },
+    {
+     "text": "+# to Dexterity",
+     "min": 5,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Ginther's Rift",
+   "rarity": "unique",
+   "id": 158,
+   "base": "Dimensional Blade",
+   "ranges": [
+    {
+     "text": "Magic Damage Reduced by #",
+     "min": 7,
+     "max": 12
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 100,
+     "max": 150
+    }
+   ]
+  },
+  {
+   "name": "Headstriker",
+   "rarity": "unique",
+   "id": 159,
+   "base": "Battle Sword"
+  },
+  {
+   "name": "Plague Bearer",
+   "rarity": "unique",
+   "id": 160,
+   "base": "Rune Sword"
+  },
+  {
+   "name": "The Atlantean",
+   "rarity": "unique",
+   "id": 161,
+   "base": "Ancient Sword",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 200,
+     "max": 250
+    }
+   ]
+  },
+  {
+   "name": "Crainte Vomir",
+   "rarity": "unique",
+   "id": 162,
+   "base": "Espandon",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 160,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Bing Sz Wang",
+   "rarity": "unique",
+   "id": 163,
+   "base": "Dacian Falx",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 130,
+     "max": 160
+    }
+   ]
+  },
+  {
+   "name": "The Vile Husk",
+   "rarity": "unique",
+   "id": 164,
+   "base": "Tusk Sword",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Cloudcrack",
+   "rarity": "unique",
+   "id": 165,
+   "base": "Gothic Sword",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Todesfaelle Flamme",
+   "rarity": "unique",
+   "id": 166,
+   "base": "Zweihander",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 120,
+     "max": 160
+    }
+   ]
+  },
+  {
+   "name": "Swordguard",
+   "rarity": "unique",
+   "id": 167,
+   "base": "Executioner Sword",
+   "ranges": [
+    {
+     "text": "All Resistances +#",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 170,
+     "max": 180
+    }
+   ]
+  },
+  {
+   "name": "Spineripper",
+   "rarity": "unique",
+   "id": 168,
+   "base": "Poignard",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 200,
+     "max": 240
+    }
+   ]
+  },
+  {
+   "name": "Heart Carver",
+   "rarity": "unique",
+   "id": 169,
+   "base": "Rondel",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 190,
+     "max": 240
+    }
+   ]
+  },
+  {
+   "name": "Blackbog's Sharp",
+   "rarity": "unique",
+   "id": 170,
+   "base": "Cinquedeas"
+  },
+  {
+   "name": "Stormspike",
+   "rarity": "unique",
+   "id": 171,
+   "base": "Stiletto"
+  },
+  {
+   "name": "The Impaler",
+   "rarity": "unique",
+   "id": 172,
+   "base": "War Spear",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 140,
+     "max": 170
+    }
+   ]
+  },
+  {
+   "name": "Kelpie Snare",
+   "rarity": "unique",
+   "id": 173,
+   "base": "Fuscina",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 140,
+     "max": 180
+    }
+   ]
+  },
+  {
+   "name": "Soulfeast Tine",
+   "rarity": "unique",
+   "id": 174,
+   "base": "War Fork",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 190
+    },
+    {
+     "text": "+# to Attack Rating",
+     "min": 150,
+     "max": 250
+    }
+   ]
+  },
+  {
+   "name": "Hone Sundan",
+   "rarity": "unique",
+   "id": 175,
+   "base": "Yari",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 160,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Spire of Honor",
+   "rarity": "unique",
+   "id": 176,
+   "base": "Lance",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "The Meat Scraper",
+   "rarity": "unique",
+   "id": 177,
+   "base": "Lochaber Axe",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Blackleach Blade",
+   "rarity": "unique",
+   "id": 178,
+   "base": "Bill",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 100,
+     "max": 140
+    }
+   ]
+  },
+  {
+   "name": "Athena's Wrath",
+   "rarity": "unique",
+   "id": 179,
+   "base": "Battle Scythe",
+   "ranges": [
+    {
+     "text": "+# to Druid Skill Levels",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 180
+    }
+   ]
+  },
+  {
+   "name": "Pierre Tombale Couant",
+   "rarity": "unique",
+   "id": 180,
+   "base": "Partizan",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 160,
+     "max": 220
+    },
+    {
+     "text": "+# to Attack Rating",
+     "min": 100,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Husoldal Evo",
+   "rarity": "unique",
+   "id": 181,
+   "base": "Bec-de-Corbin",
+   "ranges": [
+    {
+     "text": "+# to Attack Rating",
+     "min": 200,
+     "max": 250
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 160,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Grim's Burning Dead",
+   "rarity": "unique",
+   "id": 182,
+   "base": "Grim Scythe",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 140,
+     "max": 180
+    },
+    {
+     "text": "+# to Attack Rating",
+     "min": 200,
+     "max": 250
+    }
+   ]
+  },
+  {
+   "name": "Razorswitch",
+   "rarity": "unique",
+   "id": 183,
+   "base": "Jo Staff"
+  },
+  {
+   "name": "Ribcracker",
+   "rarity": "unique",
+   "id": 184,
+   "base": "Quarterstaff",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 200,
+     "max": 300
+    }
+   ]
+  },
+  {
+   "name": "Chromatic Ire",
+   "rarity": "unique",
+   "id": 185,
+   "base": "Cedar Staff",
+   "ranges": [
+    {
+     "text": "All Resistances +#",
+     "min": 20,
+     "max": 40
+    },
+    {
+     "text": "Increase Maximum Life #%",
+     "min": 20,
+     "max": 25
+    }
+   ]
+  },
+  {
+   "name": "Warpspear",
+   "rarity": "unique",
+   "id": 186,
+   "base": "Gothic Staff"
+  },
+  {
+   "name": "Skull Collector",
+   "rarity": "unique",
+   "id": 187,
+   "base": "Rune Staff"
+  },
+  {
+   "name": "Skystrike",
+   "rarity": "unique",
+   "id": 188,
+   "base": "Edge Bow",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Riphook",
+   "rarity": "unique",
+   "id": 189,
+   "base": "Razor Bow",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 180,
+     "max": 220
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 7,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "name": "Kuko Shakaku",
+   "rarity": "unique",
+   "id": 190,
+   "base": "Cedar Bow",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 180
+    }
+   ]
+  },
+  {
+   "name": "Endlesshail",
+   "rarity": "unique",
+   "id": 191,
+   "base": "Double Bow",
+   "ranges": [
+    {
+     "text": "+# to Strafe ([Class] only)",
+     "min": 3,
+     "max": 5
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 180,
+     "max": 220
+    }
+   ]
+  },
+  {
+   "name": "Witchwild String",
+   "rarity": "unique",
+   "id": 192,
+   "base": "Short Siege Bow",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 170
+    }
+   ]
+  },
+  {
+   "name": "Cliffkiller",
+   "rarity": "unique",
+   "id": 193,
+   "base": "Large Siege Bow",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 190,
+     "max": 230
+    },
+    {
+     "text": "+# to Minimum Damage",
+     "min": 5,
+     "max": 10
+    },
+    {
+     "text": "+# to Maximum Damage",
+     "min": 20,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Magewrath",
+   "rarity": "unique",
+   "id": 194,
+   "base": "Rune Bow",
+   "ranges": [
+    {
+     "text": "Magic Damage Reduced by #",
+     "min": 9,
+     "max": 13
+    },
+    {
+     "text": "+# to Attack Rating",
+     "min": 200,
+     "max": 250
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 120,
+     "max": 150
+    }
+   ]
+  },
+  {
+   "name": "Goldstrike Arch",
+   "rarity": "unique",
+   "id": 195,
+   "base": "Gothic Bow",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 200,
+     "max": 250
+    },
+    {
+     "text": "#% Bonus to Attack Rating",
+     "min": 100,
+     "max": 150
+    },
+    {
+     "text": "+#% Damage to Undead",
+     "min": 100,
+     "max": 200
+    },
+    {
+     "text": "+#% Damage to Demons",
+     "min": 100,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Langer Briser",
+   "rarity": "unique",
+   "id": 196,
+   "base": "Arbalest",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 170,
+     "max": 200
+    },
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 30,
+     "max": 60
+    },
+    {
+     "text": "+# to Maximum Damage",
+     "min": 10,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Pus Spitter",
+   "rarity": "unique",
+   "id": 197,
+   "base": "Siege Crossbow",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 220
+    }
+   ]
+  },
+  {
+   "name": "Buriza-Do Kyanon",
+   "rarity": "unique",
+   "id": 198,
+   "base": "Ballista",
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 75,
+     "max": 150
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Demon Machine",
+   "rarity": "unique",
+   "id": 199,
+   "base": "Chu-Ko-Nu"
+  },
+  {
+   "name": "Peasant Crown",
+   "rarity": "unique",
+   "id": 201,
+   "base": "War Hat",
+   "ranges": [
+    {
+     "text": "Replenish Life +#",
+     "min": 6,
+     "max": 12
+    }
+   ]
+  },
+  {
+   "name": "Rockstopper",
+   "rarity": "unique",
+   "id": 202,
+   "base": "Sallet",
+   "ranges": [
+    {
+     "text": "Lightning Resist +#%",
+     "min": 20,
+     "max": 40
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 160,
+     "max": 220
+    },
+    {
+     "text": "Fire Resist +#%",
+     "min": 20,
+     "max": 50
+    },
+    {
+     "text": "Cold Resist +#%",
+     "min": 20,
+     "max": 40
+    }
+   ]
+  },
+  {
+   "name": "Stealskull",
+   "rarity": "unique",
+   "id": 203,
+   "base": "Casque",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 200,
+     "max": 240
+    },
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 30,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Darksight Helm",
+   "rarity": "unique",
+   "id": 204,
+   "base": "Basinet",
+   "ranges": [
+    {
+     "text": "Fire Resist +#%",
+     "min": 20,
+     "max": 40
+    }
+   ]
+  },
+  {
+   "name": "Valkyrie Wing",
+   "rarity": "unique",
+   "id": 205,
+   "base": "Winged Helm",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 150,
+     "max": 200
+    },
+    {
+     "text": "+# to Amazon Skill Levels",
+     "min": 1,
+     "max": 2
+    },
+    {
+     "text": "+# to Mana after each Kill",
+     "min": 2,
+     "max": 4
+    }
+   ]
+  },
+  {
+   "name": "Crown of Thieves",
+   "rarity": "unique",
+   "id": 206,
+   "base": "Grand Crown",
+   "ranges": [
+    {
+     "text": "#% Life stolen per hit",
+     "min": 9,
+     "max": 12
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 160,
+     "max": 200
+    },
+    {
+     "text": "#% Extra Gold from Monsters",
+     "min": 80,
+     "max": 100
+    }
+   ]
+  },
+  {
+   "name": "Blackhorn's Face",
+   "rarity": "unique",
+   "id": 207,
+   "base": "Death Mask",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 180,
+     "max": 220
+    }
+   ]
+  },
+  {
+   "name": "Vampire Gaze",
+   "rarity": "unique",
+   "id": 208,
+   "base": "Grim Helm",
+   "ranges": [
+    {
+     "text": "#% Mana stolen per hit",
+     "min": 6,
+     "max": 8
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 6,
+     "max": 8
+    },
+    {
+     "text": "Physical Damage Received Reduced by #%",
+     "min": 15,
+     "max": 20
+    },
+    {
+     "text": "Magic Damage Reduced by #",
+     "min": 10,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "The Spirit Shroud",
+   "rarity": "unique",
+   "id": 209,
+   "base": "Ghost Armor",
+   "ranges": [
+    {
+     "text": "Magic Damage Reduced by #",
+     "min": 7,
+     "max": 11
+    }
+   ]
+  },
+  {
+   "name": "Skin of the Vipermagi",
+   "rarity": "unique",
+   "id": 210,
+   "base": "Serpentskin Armor",
+   "ranges": [
+    {
+     "text": "All Resistances +#",
+     "min": 20,
+     "max": 35
+    },
+    {
+     "text": "Magic Damage Reduced by #",
+     "min": 9,
+     "max": 13
+    }
+   ]
+  },
+  {
+   "name": "Skin of the Flayed One",
+   "rarity": "unique",
+   "id": 211,
+   "base": "Demonhide Armor",
+   "ranges": [
+    {
+     "text": "Replenish Life +#",
+     "min": 15,
+     "max": 25
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 5,
+     "max": 7
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 150,
+     "max": 190
+    }
+   ]
+  },
+  {
+   "name": "Iron Pelt",
+   "rarity": "unique",
+   "id": 212,
+   "base": "Trellised Armor",
+   "ranges": [
+    {
+     "text": "Magic Damage Reduced by #",
+     "min": 10,
+     "max": 16
+    },
+    {
+     "text": "Damage Reduced by #",
+     "min": 15,
+     "max": 20
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 50,
+     "max": 100
+    }
+   ]
+  },
+  {
+   "name": "Spirit Forge",
+   "rarity": "unique",
+   "id": 213,
+   "base": "Linked Mail",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 120,
+     "max": 160
+    }
+   ]
+  },
+  {
+   "name": "Crow Caw",
+   "rarity": "unique",
+   "id": 214,
+   "base": "Tigulated Mail",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 150,
+     "max": 180
+    }
+   ]
+  },
+  {
+   "name": "Shaftstop",
+   "rarity": "unique",
+   "id": 215,
+   "base": "Mesh Armor",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 180,
+     "max": 220
+    }
+   ]
+  },
+  {
+   "name": "Duriel's Shell",
+   "rarity": "unique",
+   "id": 216,
+   "base": "Cuirass",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 160,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Skullder's Ire",
+   "rarity": "unique",
+   "id": 217,
+   "base": "Russet Armor",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 160,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Guardian Angel",
+   "rarity": "unique",
+   "id": 218,
+   "base": "Templar Coat",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 180,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Toothrow",
+   "rarity": "unique",
+   "id": 219,
+   "base": "Sharktooth Armor",
+   "ranges": [
+    {
+     "text": "Attacker Takes Damage of #",
+     "min": 20,
+     "max": 40
+    },
+    {
+     "text": "+# Defense",
+     "min": 40,
+     "max": 60
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 160,
+     "max": 220
+    }
+   ]
+  },
+  {
+   "name": "Atma's Wail",
+   "rarity": "unique",
+   "id": 220,
+   "base": "Embossed Plate",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 120,
+     "max": 160
+    }
+   ]
+  },
+  {
+   "name": "Black Hades",
+   "rarity": "unique",
+   "id": 221,
+   "base": "Chaos Armor",
+   "ranges": [
+    {
+     "text": "+# to Attack Rating against Demons",
+     "min": 200,
+     "max": 250
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 140,
+     "max": 200
+    },
+    {
+     "text": "+#% Damage to Demons",
+     "min": 30,
+     "max": 60
+    }
+   ]
+  },
+  {
+   "name": "Corpsemourn",
+   "rarity": "unique",
+   "id": 222,
+   "base": "Ornate Plate",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 150,
+     "max": 180
+    }
+   ]
+  },
+  {
+   "name": "Que-Hegan's Wisdom",
+   "rarity": "unique",
+   "id": 223,
+   "base": "Mage Plate",
+   "ranges": [
+    {
+     "text": "Magic Damage Reduced by #",
+     "min": 6,
+     "max": 10
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 140,
+     "max": 160
+    }
+   ]
+  },
+  {
+   "name": "Visceratuant",
+   "rarity": "unique",
+   "id": 224,
+   "base": "Defender",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 100,
+     "max": 150
+    }
+   ]
+  },
+  {
+   "name": "Moser's Blessed Circle",
+   "rarity": "unique",
+   "id": 225,
+   "base": "Round Shield",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 180,
+     "max": 220
+    }
+   ]
+  },
+  {
+   "name": "Stormchaser",
+   "rarity": "unique",
+   "id": 226,
+   "base": "Scutum",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 160,
+     "max": 220
+    }
+   ]
+  },
+  {
+   "name": "Tiamat's Rebuke",
+   "rarity": "unique",
+   "id": 227,
+   "base": "Dragon Shield",
+   "ranges": [
+    {
+     "text": "All Resistances +#",
+     "min": 25,
+     "max": 35
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 140,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Gerke's Sanctuary",
+   "rarity": "unique",
+   "id": 228,
+   "base": "Pavise",
+   "ranges": [
+    {
+     "text": "Damage Reduced by #",
+     "min": 11,
+     "max": 16
+    },
+    {
+     "text": "Magic Damage Reduced by #",
+     "min": 14,
+     "max": 18
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 180,
+     "max": 240
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 20,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Radament's Sphere",
+   "rarity": "unique",
+   "id": 229,
+   "base": "Ancient Shield",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 160,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Lidless Wall",
+   "rarity": "unique",
+   "id": 230,
+   "base": "Grim Shield",
+   "ranges": [
+    {
+     "text": "+# to Mana after each Kill",
+     "min": 3,
+     "max": 5
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 80,
+     "max": 130
+    }
+   ]
+  },
+  {
+   "name": "Lance Guard",
+   "rarity": "unique",
+   "id": 231,
+   "base": "Barbed Shield",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 70,
+     "max": 120
+    }
+   ]
+  },
+  {
+   "name": "Venom Grip",
+   "rarity": "unique",
+   "id": 232,
+   "base": "Demonhide Gloves",
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 15,
+     "max": 25
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 130,
+     "max": 160
+    }
+   ]
+  },
+  {
+   "name": "Gravepalm",
+   "rarity": "unique",
+   "id": 233,
+   "base": "Sharkskin Gloves",
+   "ranges": [
+    {
+     "text": "+#% Damage to Undead",
+     "min": 100,
+     "max": 200
+    },
+    {
+     "text": "+# to Attack Rating against Undead",
+     "min": 100,
+     "max": 200
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 140,
+     "max": 180
+    }
+   ]
+  },
+  {
+   "name": "Ghoulhide",
+   "rarity": "unique",
+   "id": 234,
+   "base": "Heavy Bracers",
+   "ranges": [
+    {
+     "text": "#% Mana stolen per hit",
+     "min": 4,
+     "max": 5
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 150,
+     "max": 190
+    }
+   ]
+  },
+  {
+   "name": "Lava Gout",
+   "rarity": "unique",
+   "id": 235,
+   "base": "Battle Gauntlets",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 150,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Hellmouth",
+   "rarity": "unique",
+   "id": 236,
+   "base": "War Gauntlets",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 150,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Infernostride",
+   "rarity": "unique",
+   "id": 237,
+   "base": "Demonhide Boots",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 120,
+     "max": 150
+    },
+    {
+     "text": "#% Extra Gold from Monsters",
+     "min": 40,
+     "max": 70
+    }
+   ]
+  },
+  {
+   "name": "Waterwalk",
+   "rarity": "unique",
+   "id": 238,
+   "base": "Sharkskin Boots",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 180,
+     "max": 210
+    },
+    {
+     "text": "+# to Life",
+     "min": 45,
+     "max": 65
+    }
+   ]
+  },
+  {
+   "name": "Silkweave",
+   "rarity": "unique",
+   "id": 239,
+   "base": "Mesh Boots",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 150,
+     "max": 190
+    }
+   ]
+  },
+  {
+   "name": "War Traveler",
+   "rarity": "unique",
+   "id": 240,
+   "base": "Battle Boots",
+   "ranges": [
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 30,
+     "max": 50
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 150,
+     "max": 190
+    },
+    {
+     "text": "Attacker Takes Damage of #",
+     "min": 5,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "name": "Gore Rider",
+   "rarity": "unique",
+   "id": 241,
+   "base": "War Boots",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 160,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "String of Ears",
+   "rarity": "unique",
+   "id": 242,
+   "base": "Demonhide Sash",
+   "ranges": [
+    {
+     "text": "Magic Damage Reduced by #",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "Physical Damage Received Reduced by #%",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 6,
+     "max": 8
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 150,
+     "max": 180
+    }
+   ]
+  },
+  {
+   "name": "Razortail",
+   "rarity": "unique",
+   "id": 243,
+   "base": "Sharkskin Belt",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 120,
+     "max": 150
+    }
+   ]
+  },
+  {
+   "name": "Gloom's Trap",
+   "rarity": "unique",
+   "id": 244,
+   "base": "Mesh Belt",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 120,
+     "max": 150
+    }
+   ]
+  },
+  {
+   "name": "Snowclash",
+   "rarity": "unique",
+   "id": 245,
+   "base": "Battle Belt",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 130,
+     "max": 170
+    }
+   ]
+  },
+  {
+   "name": "Thundergod's Vigor",
+   "rarity": "unique",
+   "id": 246,
+   "base": "War Belt",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 160,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Harlequin Crest",
+   "rarity": "unique",
+   "id": 248,
+   "base": "Shako"
+  },
+  {
+   "name": "Veil of Steel",
+   "rarity": "unique",
+   "id": 249,
+   "base": "Spired Helm"
+  },
+  {
+   "name": "The Gladiator's Bane",
+   "rarity": "unique",
+   "id": 250,
+   "base": "Wire Fleece",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 150,
+     "max": 200
+    },
+    {
+     "text": "Magic Damage Reduced by #",
+     "min": 15,
+     "max": 20
+    },
+    {
+     "text": "Damage Reduced by #",
+     "min": 15,
+     "max": 20
+    }
+   ]
+  },
+  {
+   "name": "Arkaine's Valor",
+   "rarity": "unique",
+   "id": 251,
+   "base": "Balrog Skin",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 150,
+     "max": 180
+    },
+    {
+     "text": "+# to All Skills",
+     "min": 1,
+     "max": 2
+    },
+    {
+     "text": "Damage Reduced by #",
+     "min": 10,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Blackoak Shield",
+   "rarity": "unique",
+   "id": 252,
+   "base": "Luna",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 160,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Stormshield",
+   "rarity": "unique",
+   "id": 253,
+   "base": "Monarch"
+  },
+  {
+   "name": "Hellslayer",
+   "rarity": "unique",
+   "id": 254,
+   "base": "Decapitator"
+  },
+  {
+   "name": "Messerschmidt's Reaver",
+   "rarity": "unique",
+   "id": 255,
+   "base": "Champion Axe"
+  },
+  {
+   "name": "Baranar's Star",
+   "rarity": "unique",
+   "id": 256,
+   "base": "Devil Star"
+  },
+  {
+   "name": "Schaefer's Hammer",
+   "rarity": "unique",
+   "id": 257,
+   "base": "Legendary Mallet",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 100,
+     "max": 130
+    }
+   ]
+  },
+  {
+   "name": "The Cranium Basher",
+   "rarity": "unique",
+   "id": 258,
+   "base": "Thunder Maul",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 200,
+     "max": 240
+    }
+   ]
+  },
+  {
+   "name": "Lightsabre",
+   "rarity": "unique",
+   "id": 259,
+   "base": "Phase Blade",
+   "ranges": [
+    {
+     "text": "#% Mana stolen per hit",
+     "min": 5,
+     "max": 7
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Doombringer",
+   "rarity": "unique",
+   "id": 260,
+   "base": "Champion Sword",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 180,
+     "max": 250
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 5,
+     "max": 7
+    }
+   ]
+  },
+  {
+   "name": "The Grandfather",
+   "rarity": "unique",
+   "id": 261,
+   "base": "Colossus Blade",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 250
+    }
+   ]
+  },
+  {
+   "name": "Wizardspike",
+   "rarity": "unique",
+   "id": 262,
+   "base": "Bone Knife"
+  },
+  {
+   "name": "Constricting Ring",
+   "rarity": "unique",
+   "id": 263,
+   "base": "Ring"
+  },
+  {
+   "name": "Stormspire",
+   "rarity": "unique",
+   "id": 264,
+   "base": "Giant Thresher",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 250
+    }
+   ]
+  },
+  {
+   "name": "Eaglehorn",
+   "rarity": "unique",
+   "id": 265,
+   "base": "Crusader Bow"
+  },
+  {
+   "name": "Windforce",
+   "rarity": "unique",
+   "id": 266,
+   "base": "Hydra Bow",
+   "ranges": [
+    {
+     "text": "#% Mana stolen per hit",
+     "min": 6,
+     "max": 8
+    }
+   ]
+  },
+  {
+   "name": "Bul-Kathos' Wedding Band",
+   "rarity": "unique",
+   "id": 268,
+   "base": "Ring",
+   "ranges": [
+    {
+     "text": "#% Life stolen per hit",
+     "min": 3,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "name": "The Cat's Eye",
+   "rarity": "unique",
+   "id": 269,
+   "base": "Amulet"
+  },
+  {
+   "name": "The Rising Sun",
+   "rarity": "unique",
+   "id": 270,
+   "base": "Amulet"
+  },
+  {
+   "name": "Crescent Moon",
+   "rarity": "unique",
+   "id": 271,
+   "base": "Amulet",
+   "ranges": [
+    {
+     "text": "#% Mana stolen per hit",
+     "min": 11,
+     "max": 15
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 3,
+     "max": 6
+    }
+   ]
+  },
+  {
+   "name": "Mara's Kaleidoscope",
+   "rarity": "unique",
+   "id": 272,
+   "base": "Amulet",
+   "ranges": [
+    {
+     "text": "All Resistances +#",
+     "min": 20,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Atma's Scarab",
+   "rarity": "unique",
+   "id": 273,
+   "base": "Amulet"
+  },
+  {
+   "name": "Dwarf Star",
+   "rarity": "unique",
+   "id": 274,
+   "base": "Ring",
+   "ranges": [
+    {
+     "text": "Magic Damage Reduced by #",
+     "min": 12,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Raven Frost",
+   "rarity": "unique",
+   "id": 275,
+   "base": "Ring",
+   "ranges": [
+    {
+     "text": "+# to Dexterity",
+     "min": 15,
+     "max": 20
+    },
+    {
+     "text": "+# to Attack Rating",
+     "min": 150,
+     "max": 250
+    }
+   ]
+  },
+  {
+   "name": "Highlord's Wrath",
+   "rarity": "unique",
+   "id": 276,
+   "base": "Amulet"
+  },
+  {
+   "name": "Saracen's Chance",
+   "rarity": "unique",
+   "id": 277,
+   "base": "Amulet",
+   "ranges": [
+    {
+     "text": "All Resistances +#",
+     "min": 15,
+     "max": 25
+    }
+   ]
+  },
+  {
+   "name": "Arreat's Face",
+   "rarity": "unique",
+   "id": 279,
+   "base": "Slayer Guard",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 150,
+     "max": 200
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 3,
+     "max": 6
+    }
+   ]
+  },
+  {
+   "name": "Homunculus",
+   "rarity": "unique",
+   "id": 280,
+   "base": "Hierophant Trophy",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 150,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Titan's Revenge",
+   "rarity": "unique",
+   "id": 281,
+   "base": "Ceremonial Javelin",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 200
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 5,
+     "max": 9
+    }
+   ]
+  },
+  {
+   "name": "Lycander's Aim",
+   "rarity": "unique",
+   "id": 282,
+   "base": "Ceremonial Bow",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 200
+    },
+    {
+     "text": "#% Mana stolen per hit",
+     "min": 5,
+     "max": 8
+    }
+   ]
+  },
+  {
+   "name": "Lycander's Flank",
+   "rarity": "unique",
+   "id": 283,
+   "base": "Ceremonial Pike",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 200
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 5,
+     "max": 9
+    }
+   ]
+  },
+  {
+   "name": "The Oculus",
+   "rarity": "unique",
+   "id": 284,
+   "base": "Swirling Crystal"
+  },
+  {
+   "name": "Herald of Zakarum",
+   "rarity": "unique",
+   "id": 285,
+   "base": "Gilded Shield",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 150,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Bartuc's Cut-Throat",
+   "rarity": "unique",
+   "id": 286,
+   "base": "Greater Talons",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 200
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 5,
+     "max": 9
+    }
+   ]
+  },
+  {
+   "name": "Jalal's Mane",
+   "rarity": "unique",
+   "id": 287,
+   "base": "Totemic Mask",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 150,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "The Scalper",
+   "rarity": "unique",
+   "id": 288,
+   "base": "Francisca",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 200
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 4,
+     "max": 6
+    }
+   ]
+  },
+  {
+   "name": "Bloodmoon",
+   "rarity": "unique",
+   "id": 289,
+   "base": "Elegant Blade",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 210,
+     "max": 260
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "+# Life after each Kill",
+     "min": 7,
+     "max": 13
+    }
+   ]
+  },
+  {
+   "name": "Djinn Slayer",
+   "rarity": "unique",
+   "id": 290,
+   "base": "Ataghan",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 190,
+     "max": 240
+    },
+    {
+     "text": "+#% Damage to Demons",
+     "min": 100,
+     "max": 150
+    },
+    {
+     "text": "+# to Attack Rating against Demons",
+     "min": 200,
+     "max": 300
+    },
+    {
+     "text": "+# Lightning Absorb",
+     "min": 3,
+     "max": 7
+    },
+    {
+     "text": "#% Mana stolen per hit",
+     "min": 3,
+     "max": 6
+    },
+    {
+     "text": "Socketed (#)",
+     "min": 1,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "name": "Deathbit",
+   "rarity": "unique",
+   "id": 291,
+   "base": "Battle Dart",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 130,
+     "max": 180
+    },
+    {
+     "text": "+# to Attack Rating",
+     "min": 200,
+     "max": 450
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 7,
+     "max": 9
+    },
+    {
+     "text": "#% Mana stolen per hit",
+     "min": 4,
+     "max": 6
+    }
+   ]
+  },
+  {
+   "name": "Warshrike",
+   "rarity": "unique",
+   "id": 292,
+   "base": "Winged Knife",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 200,
+     "max": 250
+    }
+   ]
+  },
+  {
+   "name": "Gut Siphon",
+   "rarity": "unique",
+   "id": 293,
+   "base": "Demon Crossbow",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 160,
+     "max": 220
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 12,
+     "max": 18
+    }
+   ]
+  },
+  {
+   "name": "Razor's Edge",
+   "rarity": "unique",
+   "id": 294,
+   "base": "Tomahawk",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 175,
+     "max": 225
+    }
+   ]
+  },
+  {
+   "name": "Gore Ripper",
+   "rarity": "unique",
+   "id": 295
+  },
+  {
+   "name": "Demon Limb",
+   "rarity": "unique",
+   "id": 296,
+   "base": "Tyrant Club",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 180,
+     "max": 230
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 7,
+     "max": 13
+    },
+    {
+     "text": "Fire Resist +#%",
+     "min": 15,
+     "max": 20
+    }
+   ]
+  },
+  {
+   "name": "Steel Shade",
+   "rarity": "unique",
+   "id": 297,
+   "base": "Armet",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 100,
+     "max": 130
+    },
+    {
+     "text": "+# Fire Absorb",
+     "min": 5,
+     "max": 11
+    },
+    {
+     "text": "#% Mana stolen per hit",
+     "min": 4,
+     "max": 8
+    },
+    {
+     "text": "Replenish Life +#",
+     "min": 10,
+     "max": 18
+    }
+   ]
+  },
+  {
+   "name": "Tomb Reaver",
+   "rarity": "unique",
+   "id": 298,
+   "base": "Cryptic Axe",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 200,
+     "max": 280
+    },
+    {
+     "text": "+#% Damage to Undead",
+     "min": 150,
+     "max": 230
+    },
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 50,
+     "max": 80
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 30,
+     "max": 50
+    },
+    {
+     "text": "+# to Attack Rating against Undead",
+     "min": 250,
+     "max": 350
+    },
+    {
+     "text": "+# Life after each Kill",
+     "min": 10,
+     "max": 14
+    },
+    {
+     "text": "Socketed (#)",
+     "min": 1,
+     "max": 3
+    }
+   ]
+  },
+  {
+   "name": "Death's Web",
+   "rarity": "unique",
+   "id": 299,
+   "base": "Unearthed Wand",
+   "ranges": [
+    {
+     "text": "-#% to Enemy Poison Resistance",
+     "min": 40,
+     "max": 50
+    },
+    {
+     "text": "+# Life after each Kill",
+     "min": 7,
+     "max": 12
+    },
+    {
+     "text": "+# to Mana after each Kill",
+     "min": 7,
+     "max": 12
+    },
+    {
+     "text": "+# to [Class Skill Tab] Skills",
+     "min": 1,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "name": "Nature's Peace",
+   "rarity": "unique",
+   "id": 300,
+   "base": "Ring",
+   "ranges": [
+    {
+     "text": "Damage Reduced by #",
+     "min": 7,
+     "max": 11
+    },
+    {
+     "text": "Poison Resist +#%",
+     "min": 20,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Azurewrath",
+   "rarity": "unique",
+   "id": 301,
+   "base": "Phase Blade",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 230,
+     "max": 270
+    },
+    {
+     "text": "Level # Sanctuary Aura When Equipped",
+     "min": 10,
+     "max": 13
+    },
+    {
+     "text": "+# to all Attributes",
+     "min": 5,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "name": "Seraph's Hymn",
+   "rarity": "unique",
+   "id": 302,
+   "base": "Amulet",
+   "ranges": [
+    {
+     "text": "+# to [Class Skill Tab] Skills",
+     "min": 1,
+     "max": 2
+    },
+    {
+     "text": "+#% Damage to Demons",
+     "min": 25,
+     "max": 50
+    },
+    {
+     "text": "+#% Damage to Undead",
+     "min": 25,
+     "max": 50
+    },
+    {
+     "text": "+# to Attack Rating against Demons",
+     "min": 150,
+     "max": 250
+    },
+    {
+     "text": "+# to Attack Rating against Undead",
+     "min": 150,
+     "max": 250
+    }
+   ]
+  },
+  {
+   "name": "Zakarum's Salvation",
+   "rarity": "unique",
+   "id": 303
+  },
+  {
+   "name": "Fleshripper",
+   "rarity": "unique",
+   "id": 304,
+   "base": "Fanged Knife",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 200,
+     "max": 300
+    }
+   ]
+  },
+  {
+   "name": "Odium",
+   "rarity": "unique",
+   "id": 305
+  },
+  {
+   "name": "Horizon's Tornado",
+   "rarity": "unique",
+   "id": 306,
+   "base": "Scourge",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 230,
+     "max": 280
+    }
+   ]
+  },
+  {
+   "name": "Stone Crusher",
+   "rarity": "unique",
+   "id": 307,
+   "base": "Legendary Mallet",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 280,
+     "max": 320
+    },
+    {
+     "text": "+# to Strength",
+     "min": 20,
+     "max": 30
+    },
+    {
+     "text": "Damage +#",
+     "min": 10,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Jade Talon",
+   "rarity": "unique",
+   "id": 308,
+   "base": "Wrist Sword",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 190,
+     "max": 240
+    },
+    {
+     "text": "#% Mana stolen per hit",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 40,
+     "max": 50
+    },
+    {
+     "text": "+# to [Class Skill Tab] Skills",
+     "min": 1,
+     "max": 2
+    },
+    {
+     "text": "+# to [Class Skill Tab] Skills",
+     "min": 1,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "name": "Shadow Dancer",
+   "rarity": "unique",
+   "id": 309,
+   "base": "Myrmidon Greaves",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 70,
+     "max": 100
+    },
+    {
+     "text": "+# to Dexterity",
+     "min": 15,
+     "max": 25
+    },
+    {
+     "text": "+# to [Class Skill Tab] Skills",
+     "min": 1,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "name": "Cerebus' Bite",
+   "rarity": "unique",
+   "id": 310,
+   "base": "Blood Spirit",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 130,
+     "max": 140
+    },
+    {
+     "text": "+# to [Class Skill Tab] Skills",
+     "min": 2,
+     "max": 4
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 7,
+     "max": 10
+    },
+    {
+     "text": "#% Bonus to Attack Rating",
+     "min": 60,
+     "max": 120
+    },
+    {
+     "text": "+# to Feral Rage ([Class] only)",
+     "min": 1,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "name": "Tyrael's Might",
+   "rarity": "unique",
+   "id": 311,
+   "base": "Sacred Armor",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 120,
+     "max": 150
+    },
+    {
+     "text": "+#% Damage to Demons",
+     "min": 50,
+     "max": 100
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 20,
+     "max": 30
+    },
+    {
+     "text": "+# to Strength",
+     "min": 20,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Soul Drainer",
+   "rarity": "unique",
+   "id": 312,
+   "base": "Vambraces",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 90,
+     "max": 120
+    },
+    {
+     "text": "#% Mana stolen per hit",
+     "min": 4,
+     "max": 7
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 4,
+     "max": 7
+    }
+   ]
+  },
+  {
+   "name": "Rune Master",
+   "rarity": "unique",
+   "id": 313,
+   "base": "Ettin Axe",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 220,
+     "max": 270
+    },
+    {
+     "text": "Socketed (#)",
+     "min": 3,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "name": "Death Cleaver",
+   "rarity": "unique",
+   "id": 314,
+   "base": "Berserker Axe",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 230,
+     "max": 280
+    },
+    {
+     "text": "+# Life after each Kill",
+     "min": 6,
+     "max": 9
+    }
+   ]
+  },
+  {
+   "name": "Executioner's Justice",
+   "rarity": "unique",
+   "id": 315,
+   "base": "Glorious Axe",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 240,
+     "max": 290
+    }
+   ]
+  },
+  {
+   "name": "Stoneraven",
+   "rarity": "unique",
+   "id": 316,
+   "base": "Matriarchal Spear",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 230,
+     "max": 280
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 30,
+     "max": 50
+    },
+    {
+     "text": "+# Defense",
+     "min": 400,
+     "max": 600
+    },
+    {
+     "text": "+# to [Class Skill Tab] Skills",
+     "min": 1,
+     "max": 3
+    }
+   ]
+  },
+  {
+   "name": "Leviathan",
+   "rarity": "unique",
+   "id": 317,
+   "base": "Kraken Shell",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 170,
+     "max": 200
+    },
+    {
+     "text": "+# Defense",
+     "min": 100,
+     "max": 150
+    },
+    {
+     "text": "Physical Damage Received Reduced by #%",
+     "min": 15,
+     "max": 25
+    },
+    {
+     "text": "+# to Strength",
+     "min": 40,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Larzuk's Champion",
+   "rarity": "unique",
+   "id": 318
+  },
+  {
+   "name": "Wisp Projector",
+   "rarity": "unique",
+   "id": 319,
+   "base": "Ring",
+   "ranges": [
+    {
+     "text": "Lightning Absorb +#%",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 10,
+     "max": 20
+    }
+   ]
+  },
+  {
+   "name": "Gargoyle's Bite",
+   "rarity": "unique",
+   "id": 320,
+   "base": "Winged Harpoon",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 180,
+     "max": 230
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 9,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Lacerator",
+   "rarity": "unique",
+   "id": 321,
+   "base": "Winged Axe",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 210
+    }
+   ]
+  },
+  {
+   "name": "Mang Song's Lesson",
+   "rarity": "unique",
+   "id": 322,
+   "base": "Archon Staff",
+   "ranges": [
+    {
+     "text": "-#% to Enemy Fire Resistance",
+     "min": 7,
+     "max": 15
+    },
+    {
+     "text": "-#% to Enemy Lightning Resistance",
+     "min": 7,
+     "max": 15
+    },
+    {
+     "text": "-#% to Enemy Cold Resistance",
+     "min": 7,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Viperfork",
+   "rarity": "unique",
+   "id": 323,
+   "base": "Mancatcher",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 190,
+     "max": 240
+    },
+    {
+     "text": "+# to Attack Rating",
+     "min": 200,
+     "max": 250
+    },
+    {
+     "text": "Poison Resist +#%",
+     "min": 30,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Ethereal Edge",
+   "rarity": "unique",
+   "id": 324,
+   "base": "Silver-edged Axe",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 180
+    },
+    {
+     "text": "+# Fire Absorb",
+     "min": 10,
+     "max": 12
+    },
+    {
+     "text": "+#% Damage to Demons",
+     "min": 150,
+     "max": 200
+    },
+    {
+     "text": "+# Life after each Demon Kill",
+     "min": 5,
+     "max": 10
+    },
+    {
+     "text": "+# to Attack Rating",
+     "min": 270,
+     "max": 350
+    }
+   ]
+  },
+  {
+   "name": "Demonhorn's Edge",
+   "rarity": "unique",
+   "id": 325,
+   "base": "Destroyer Helm",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 120,
+     "max": 160
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 3,
+     "max": 6
+    },
+    {
+     "text": "Attacker Takes Damage of #",
+     "min": 55,
+     "max": 77
+    },
+    {
+     "text": "+# to [Class Skill Tab] Skills",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "text": "+# to [Class Skill Tab] Skills",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "text": "+# to [Class Skill Tab] Skills",
+     "min": 1,
+     "max": 3
+    }
+   ]
+  },
+  {
+   "name": "The Reaper's Toll",
+   "rarity": "unique",
+   "id": 326,
+   "base": "Thresher",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 190,
+     "max": 240
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 11,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Spirit Keeper",
+   "rarity": "unique",
+   "id": 327,
+   "base": "Earth Spirit",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 170,
+     "max": 190
+    },
+    {
+     "text": "+# Lightning Absorb",
+     "min": 9,
+     "max": 14
+    },
+    {
+     "text": "Fire Resist +#%",
+     "min": 30,
+     "max": 40
+    },
+    {
+     "text": "Cold Absorb +#%",
+     "min": 15,
+     "max": 25
+    },
+    {
+     "text": "+# to Druid Skill Levels",
+     "min": 1,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "name": "Hellrack",
+   "rarity": "unique",
+   "id": 328,
+   "base": "Colossus Crossbow",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 180,
+     "max": 230
+    },
+    {
+     "text": "#% Bonus to Attack Rating",
+     "min": 100,
+     "max": 150
+    }
+   ]
+  },
+  {
+   "name": "Alma Negra",
+   "rarity": "unique",
+   "id": 329,
+   "base": "Sacred Rondache",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 180,
+     "max": 210
+    },
+    {
+     "text": "+# to Paladin Skill Levels",
+     "min": 1,
+     "max": 2
+    },
+    {
+     "text": "Magic Damage Reduced by #",
+     "min": 5,
+     "max": 9
+    },
+    {
+     "text": "#% Bonus to Attack Rating",
+     "min": 40,
+     "max": 75
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 40,
+     "max": 75
+    }
+   ]
+  },
+  {
+   "name": "Darkforce Spawn",
+   "rarity": "unique",
+   "id": 330,
+   "base": "Bloodlord Skull",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 140,
+     "max": 180
+    },
+    {
+     "text": "+# to [Class Skill Tab] Skills",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "text": "+# to [Class Skill Tab] Skills",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "text": "+# to [Class Skill Tab] Skills",
+     "min": 1,
+     "max": 3
+    }
+   ]
+  },
+  {
+   "name": "Widowmaker",
+   "rarity": "unique",
+   "id": 331,
+   "base": "Ward Bow",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 200
+    },
+    {
+     "text": "+# to Guided Arrow",
+     "min": 3,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "name": "Blood Raven's Charge",
+   "rarity": "unique",
+   "id": 332,
+   "base": "Matriarchal Bow",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 180,
+     "max": 230
+    },
+    {
+     "text": "#% Bonus to Attack Rating",
+     "min": 200,
+     "max": 300
+    },
+    {
+     "text": "+# to [Class Skill Tab] Skills",
+     "min": 2,
+     "max": 4
+    }
+   ]
+  },
+  {
+   "name": "Ghostflame",
+   "rarity": "unique",
+   "id": 333,
+   "base": "Legend Spike",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 190,
+     "max": 240
+    },
+    {
+     "text": "#% Mana stolen per hit",
+     "min": 10,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Shadow Killer",
+   "rarity": "unique",
+   "id": 334,
+   "base": "Battle Cestus",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 170,
+     "max": 220
+    },
+    {
+     "text": "+# to Mana after each Kill",
+     "min": 10,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Gimmershred",
+   "rarity": "unique",
+   "id": 335,
+   "base": "Flying Axe",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 160,
+     "max": 210
+    }
+   ]
+  },
+  {
+   "name": "Griffon's Eye",
+   "rarity": "unique",
+   "id": 336,
+   "base": "Diadem",
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 100,
+     "max": 200
+    },
+    {
+     "text": "+#% to Lightning Skill Damage",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "-#% to Enemy Lightning Resistance",
+     "min": 15,
+     "max": 20
+    }
+   ]
+  },
+  {
+   "name": "Windhammer",
+   "rarity": "unique",
+   "id": 337,
+   "base": "Ogre Maul",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 180,
+     "max": 230
+    }
+   ]
+  },
+  {
+   "name": "Thunderstroke",
+   "rarity": "unique",
+   "id": 338,
+   "base": "Matriarchal Javelin",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 200
+    },
+    {
+     "text": "+# to [Class Skill Tab] Skills",
+     "min": 2,
+     "max": 4
+    }
+   ]
+  },
+  {
+   "name": "Giant Maimer",
+   "rarity": "unique",
+   "id": 339
+  },
+  {
+   "name": "Demon's Arch",
+   "rarity": "unique",
+   "id": 340,
+   "base": "Balrog Spear",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 160,
+     "max": 210
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 6,
+     "max": 12
+    }
+   ]
+  },
+  {
+   "name": "Boneflame",
+   "rarity": "unique",
+   "id": 341,
+   "base": "Succubus Skull",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 120,
+     "max": 150
+    },
+    {
+     "text": "+# to Necromancer Skill Levels",
+     "min": 2,
+     "max": 3
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 20,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Steel Pillar",
+   "rarity": "unique",
+   "id": 342,
+   "base": "War Pike",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 210,
+     "max": 260
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 50,
+     "max": 80
+    }
+   ]
+  },
+  {
+   "name": "Nightwing's Veil",
+   "rarity": "unique",
+   "id": 343,
+   "base": "Spired Helm",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 90,
+     "max": 120
+    },
+    {
+     "text": "+# to Dexterity",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "+# Cold Absorb",
+     "min": 5,
+     "max": 9
+    },
+    {
+     "text": "+#% to Cold Skill Damage",
+     "min": 8,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Crown of Ages",
+   "rarity": "unique",
+   "id": 344,
+   "base": "Corona",
+   "ranges": [
+    {
+     "text": "All Resistances +#",
+     "min": 20,
+     "max": 30
+    },
+    {
+     "text": "+# Defense",
+     "min": 100,
+     "max": 150
+    },
+    {
+     "text": "Physical Damage Received Reduced by #%",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "Socketed (#)",
+     "min": 1,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "name": "Andariel's Visage",
+   "rarity": "unique",
+   "id": 345,
+   "base": "Demonhead",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 100,
+     "max": 150
+    },
+    {
+     "text": "+# to Strength",
+     "min": 25,
+     "max": 30
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 8,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "name": "Darkfear",
+   "rarity": "unique",
+   "id": 346,
+   "base": "Armet"
+  },
+  {
+   "name": "Dragonscale",
+   "rarity": "unique",
+   "id": 347,
+   "base": "Zakarum Shield",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 170,
+     "max": 200
+    },
+    {
+     "text": "Fire Absorb +#%",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "+# to Strength",
+     "min": 15,
+     "max": 25
+    }
+   ]
+  },
+  {
+   "name": "Steel Carapace",
+   "rarity": "unique",
+   "id": 348,
+   "base": "Shadow Plate",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 190,
+     "max": 220
+    },
+    {
+     "text": "Damage Reduced by #",
+     "min": 9,
+     "max": 14
+    },
+    {
+     "text": "Cold Resist +#%",
+     "min": 40,
+     "max": 60
+    },
+    {
+     "text": "Regenerate Mana #%",
+     "min": 10,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Medusa's Gaze",
+   "rarity": "unique",
+   "id": 349,
+   "base": "Aegis",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 150,
+     "max": 180
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 5,
+     "max": 9
+    },
+    {
+     "text": "Cold Resist +#%",
+     "min": 40,
+     "max": 80
+    }
+   ]
+  },
+  {
+   "name": "Ravenlore",
+   "rarity": "unique",
+   "id": 350,
+   "base": "Sky Spirit",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 120,
+     "max": 150
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 15,
+     "max": 25
+    },
+    {
+     "text": "+# to Energy",
+     "min": 20,
+     "max": 30
+    },
+    {
+     "text": "-#% to Enemy Fire Resistance",
+     "min": 10,
+     "max": 20
+    }
+   ]
+  },
+  {
+   "name": "Boneshade",
+   "rarity": "unique",
+   "id": 351,
+   "base": "Lich Wand",
+   "ranges": [
+    {
+     "text": "+# to Teeth ([Class] only)",
+     "min": 4,
+     "max": 5
+    },
+    {
+     "text": "+# to Bone Armor ([Class] only)",
+     "min": 4,
+     "max": 5
+    },
+    {
+     "text": "+# to Bone Spear ([Class] only)",
+     "min": 2,
+     "max": 3
+    },
+    {
+     "text": "+# to Bone Spirit ([Class] only)",
+     "min": 1,
+     "max": 2
+    },
+    {
+     "text": "+# to Bone Wall ([Class] only)",
+     "min": 2,
+     "max": 3
+    }
+   ]
+  },
+  {
+   "name": "Nethercrow",
+   "rarity": "unique",
+   "id": 352
+  },
+  {
+   "name": "Flamebellow",
+   "rarity": "unique",
+   "id": 353,
+   "base": "Balrog Blade",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 170,
+     "max": 240
+    },
+    {
+     "text": "Fire Absorb +#%",
+     "min": 20,
+     "max": 30
+    },
+    {
+     "text": "+# to Strength",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "+# to Vitality",
+     "min": 5,
+     "max": 10
+    },
+    {
+     "text": "+# to Inferno",
+     "min": 12,
+     "max": 18
+    }
+   ]
+  },
+  {
+   "name": "Death's Fathom",
+   "rarity": "unique",
+   "id": 354,
+   "base": "Dimensional Shard",
+   "ranges": [
+    {
+     "text": "+#% to Cold Skill Damage",
+     "min": 15,
+     "max": 30
+    },
+    {
+     "text": "Fire Resist +#%",
+     "min": 25,
+     "max": 40
+    },
+    {
+     "text": "Lightning Resist +#%",
+     "min": 25,
+     "max": 40
+    }
+   ]
+  },
+  {
+   "name": "Wolfhowl",
+   "rarity": "unique",
+   "id": 355,
+   "base": "Fury Visor",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 120,
+     "max": 150
+    },
+    {
+     "text": "+# to [Class Skill Tab] Skills",
+     "min": 2,
+     "max": 3
+    },
+    {
+     "text": "+# to Strength",
+     "min": 8,
+     "max": 15
+    },
+    {
+     "text": "+# to Dexterity",
+     "min": 8,
+     "max": 15
+    },
+    {
+     "text": "+# to Vitality",
+     "min": 8,
+     "max": 15
+    },
+    {
+     "text": "+# to Wearwolf",
+     "min": 3,
+     "max": 6
+    },
+    {
+     "text": "+# to Shape Shifting",
+     "min": 3,
+     "max": 6
+    },
+    {
+     "text": "+# to Feral Rage",
+     "min": 3,
+     "max": 6
+    }
+   ]
+  },
+  {
+   "name": "Spirit Ward",
+   "rarity": "unique",
+   "id": 356,
+   "base": "Ward",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 130,
+     "max": 180
+    },
+    {
+     "text": "+# Cold Absorb",
+     "min": 6,
+     "max": 11
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 30,
+     "max": 40
+    },
+    {
+     "text": "#% Increased Chance of Blocking",
+     "min": 20,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Kira's Guardian",
+   "rarity": "unique",
+   "id": 357,
+   "base": "Tiara",
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 50,
+     "max": 120
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 50,
+     "max": 70
+    }
+   ]
+  },
+  {
+   "name": "Ormus' Robes",
+   "rarity": "unique",
+   "id": 358,
+   "base": "Dusk Shroud",
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "+#% to Fire Skill Damage",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "+#% to Cold Skill Damage",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "+#% to Lightning Skill Damage",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "Regenerate Mana #%",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "+# to Unsummon ([Class] only)",
+     "min": 36,
+     "max": 60
+    }
+   ]
+  },
+  {
+   "name": "Gheed's Fortune",
+   "rarity": "unique",
+   "id": 359,
+   "base": "Grand Charm",
+   "ranges": [
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 20,
+     "max": 40
+    },
+    {
+     "text": "#% Extra Gold from Monsters",
+     "min": 80,
+     "max": 160
+    },
+    {
+     "text": "Reduces all Vendor Prices #%",
+     "min": 10,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Stormlash",
+   "rarity": "unique",
+   "id": 360,
+   "base": "Scourge",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 240,
+     "max": 300
+    },
+    {
+     "text": "+# Lightning Absorb",
+     "min": 3,
+     "max": 9
+    }
+   ]
+  },
+  {
+   "name": "Halaberd's Reign",
+   "rarity": "unique",
+   "id": 361,
+   "base": "Conqueror Crown",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 140,
+     "max": 170
+    },
+    {
+     "text": "Replenish Life +#",
+     "min": 15,
+     "max": 23
+    },
+    {
+     "text": "+# to Battle Orders ([Class] only)",
+     "min": 1,
+     "max": 2
+    },
+    {
+     "text": "+# to Battle Command ([Class] only)",
+     "min": 1,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "name": "Warriv's Warder",
+   "rarity": "unique",
+   "id": 362
+  },
+  {
+   "name": "Spike Thorn",
+   "rarity": "unique",
+   "id": 363,
+   "base": "Blade Barrier",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 120,
+     "max": 150
+    },
+    {
+     "text": "Physical Damage Received Reduced by #%",
+     "min": 15,
+     "max": 20
+    }
+   ]
+  },
+  {
+   "name": "Dracul's Grasp",
+   "rarity": "unique",
+   "id": 364,
+   "base": "Vampirebone Gloves",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 90,
+     "max": 120
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 7,
+     "max": 10
+    },
+    {
+     "text": "+# Life after each Kill",
+     "min": 5,
+     "max": 10
+    },
+    {
+     "text": "+# to Strength",
+     "min": 10,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Frostwind",
+   "rarity": "unique",
+   "id": 365,
+   "base": "Cryptic Sword",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 180,
+     "max": 230
+    },
+    {
+     "text": "Cold Absorb +#%",
+     "min": 7,
+     "max": 15
+    },
+    {
+     "text": "+# to Arctic Blast",
+     "min": 7,
+     "max": 14
+    }
+   ]
+  },
+  {
+   "name": "Templar's Might",
+   "rarity": "unique",
+   "id": 366,
+   "base": "Sacred Armor",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 170,
+     "max": 220
+    },
+    {
+     "text": "+# Defense vs. Missile",
+     "min": 250,
+     "max": 300
+    },
+    {
+     "text": "+# Maximum Stamina",
+     "min": 40,
+     "max": 50
+    },
+    {
+     "text": "+# to Strength",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "+# to Vitality",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "+# to [Class Skill Tab] Skills",
+     "min": 1,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "name": "Eschuta's Temper",
+   "rarity": "unique",
+   "id": 367,
+   "base": "Eldritch Orb",
+   "ranges": [
+    {
+     "text": "+# to Sorceress Skill Levels",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "text": "+#% to Fire Skill Damage",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "+#% to Lightning Skill Damage",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "+# to Energy",
+     "min": 20,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Firelizard's Talons",
+   "rarity": "unique",
+   "id": 368,
+   "base": "Feral Claws",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 200,
+     "max": 270
+    },
+    {
+     "text": "+# to [Class Skill Tab] Skills",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "text": "Fire Resist +#%",
+     "min": 40,
+     "max": 70
+    },
+    {
+     "text": "+# to Wake of Fire Sentry ([Class] only)",
+     "min": 1,
+     "max": 2
+    },
+    {
+     "text": "+# to Inferno Sentry ([Class] only)",
+     "min": 1,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "name": "Sandstorm Trek",
+   "rarity": "unique",
+   "id": 369,
+   "base": "Scarabshell Boots",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 140,
+     "max": 170
+    },
+    {
+     "text": "Poison Resist +#%",
+     "min": 40,
+     "max": 70
+    },
+    {
+     "text": "+# to Strength",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "+# to Vitality",
+     "min": 10,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Marrowwalk",
+   "rarity": "unique",
+   "id": 370,
+   "base": "Boneweave Boots",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 170,
+     "max": 200
+    },
+    {
+     "text": "+# to Strength",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "+# to Skeleton Mastery ([Class] only)",
+     "min": 1,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "name": "Heaven's Light",
+   "rarity": "unique",
+   "id": 371,
+   "base": "Mighty Scepter",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 250,
+     "max": 300
+    },
+    {
+     "text": "+# Life after each Demon Kill",
+     "min": 15,
+     "max": 20
+    },
+    {
+     "text": "Socketed (#)",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "text": "+# to Paladin Skill Levels",
+     "min": 2,
+     "max": 3
+    }
+   ]
+  },
+  {
+   "name": "Merman's Sprocket",
+   "rarity": "unique",
+   "id": 372
+  },
+  {
+   "name": "Arachnid Mesh",
+   "rarity": "unique",
+   "id": 373,
+   "base": "Spiderweb Sash",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 90,
+     "max": 120
+    }
+   ]
+  },
+  {
+   "name": "Nosferatu's Coil",
+   "rarity": "unique",
+   "id": 374,
+   "base": "Vampirefang Belt",
+   "ranges": [
+    {
+     "text": "#% Life stolen per hit",
+     "min": 5,
+     "max": 7
+    }
+   ]
+  },
+  {
+   "name": "Metalgrid",
+   "rarity": "unique",
+   "id": 375,
+   "base": "Amulet",
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 300,
+     "max": 350
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 25,
+     "max": 35
+    },
+    {
+     "text": "+# to Attack Rating",
+     "min": 400,
+     "max": 450
+    }
+   ]
+  },
+  {
+   "name": "Verdungo's Hearty Cord",
+   "rarity": "unique",
+   "id": 376,
+   "base": "Mithril Coil",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 90,
+     "max": 140
+    },
+    {
+     "text": "+# to Vitality",
+     "min": 30,
+     "max": 40
+    },
+    {
+     "text": "+# Maximum Stamina",
+     "min": 100,
+     "max": 120
+    },
+    {
+     "text": "Physical Damage Received Reduced by #%",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "Replenish Life +#",
+     "min": 10,
+     "max": 13
+    }
+   ]
+  },
+  {
+   "name": "Siggard's Stealth",
+   "rarity": "unique",
+   "id": 377
+  },
+  {
+   "name": "Carrion Wind",
+   "rarity": "unique",
+   "id": 378,
+   "base": "Ring",
+   "ranges": [
+    {
+     "text": "+# Defense vs. Missile",
+     "min": 100,
+     "max": 160
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 6,
+     "max": 9
+    }
+   ]
+  },
+  {
+   "name": "Giant Skull",
+   "rarity": "unique",
+   "id": 379,
+   "base": "Bone Visage",
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 250,
+     "max": 320
+    },
+    {
+     "text": "+# to Strength",
+     "min": 25,
+     "max": 35
+    },
+    {
+     "text": "Socketed (#)",
+     "min": 1,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "name": "Astreon's Iron Ward",
+   "rarity": "unique",
+   "id": 380,
+   "base": "Caduceus",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 240,
+     "max": 290
+    },
+    {
+     "text": "#% Bonus to Attack Rating",
+     "min": 150,
+     "max": 200
+    },
+    {
+     "text": "Damage Reduced by #",
+     "min": 4,
+     "max": 7
+    },
+    {
+     "text": "Damage +#",
+     "min": 40,
+     "max": 85
+    },
+    {
+     "text": "+# to [Class Skill Tab] Skills",
+     "min": 2,
+     "max": 4
+    }
+   ]
+  },
+  {
+   "name": "Annihilus",
+   "rarity": "unique",
+   "id": 381,
+   "base": "Small Charm",
+   "ranges": [
+    {
+     "text": "+# to all Attributes",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "+#% to Experience Gained",
+     "min": 5,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "name": "Arioc's Needle",
+   "rarity": "unique",
+   "id": 382,
+   "base": "Hyperion Spear",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 180,
+     "max": 230
+    },
+    {
+     "text": "+# to All Skills",
+     "min": 2,
+     "max": 4
+    }
+   ]
+  },
+  {
+   "name": "Cranebeak",
+   "rarity": "unique",
+   "id": 383,
+   "base": "War Spike",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 240,
+     "max": 300
+    },
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 20,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Nord's Tenderizer",
+   "rarity": "unique",
+   "id": 384,
+   "base": "Truncheon",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 270,
+     "max": 330
+    },
+    {
+     "text": "Freezes Target +#",
+     "min": 2,
+     "max": 4
+    },
+    {
+     "text": "#% Bonus to Attack Rating",
+     "min": 150,
+     "max": 180
+    },
+    {
+     "text": "Cold Absorb +#%",
+     "min": 5,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Earth Shifter",
+   "rarity": "unique",
+   "id": 385,
+   "base": "Thunder Maul",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 250,
+     "max": 300
+    }
+   ]
+  },
+  {
+   "name": "Wraith Flight",
+   "rarity": "unique",
+   "id": 386,
+   "base": "Ghost Glaive",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 150,
+     "max": 190
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 9,
+     "max": 13
+    }
+   ]
+  },
+  {
+   "name": "Bonehew",
+   "rarity": "unique",
+   "id": 387,
+   "base": "Ogre Axe",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 270,
+     "max": 320
+    }
+   ]
+  },
+  {
+   "name": "Ondal's Wisdom",
+   "rarity": "unique",
+   "id": 388,
+   "base": "Elder Staff",
+   "ranges": [
+    {
+     "text": "+# to Energy",
+     "min": 40,
+     "max": 50
+    },
+    {
+     "text": "+# to All Skills",
+     "min": 2,
+     "max": 4
+    },
+    {
+     "text": "+# Defense",
+     "min": 450,
+     "max": 550
+    },
+    {
+     "text": "Magic Damage Reduced by #",
+     "min": 5,
+     "max": 8
+    }
+   ]
+  },
+  {
+   "name": "The Redeemer",
+   "rarity": "unique",
+   "id": 389,
+   "base": "Mighty Scepter",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 250,
+     "max": 300
+    },
+    {
+     "text": "+#% Damage to Demons",
+     "min": 200,
+     "max": 250
+    },
+    {
+     "text": "+# to Redemption ([Class] only)",
+     "min": 2,
+     "max": 4
+    },
+    {
+     "text": "+# to Holy Bolt ([Class] only)",
+     "min": 2,
+     "max": 4
+    },
+    {
+     "text": "Damage +#",
+     "min": 60,
+     "max": 120
+    }
+   ]
+  },
+  {
+   "name": "Head Hunter's Glory",
+   "rarity": "unique",
+   "id": 390,
+   "base": "Troll Nest",
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 320,
+     "max": 420
+    },
+    {
+     "text": "+# Defense vs. Missile",
+     "min": 300,
+     "max": 350
+    },
+    {
+     "text": "Poison Resist +#%",
+     "min": 30,
+     "max": 40
+    },
+    {
+     "text": "Socketed (#)",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "text": "Fire Resist +#%",
+     "min": 20,
+     "max": 30
+    },
+    {
+     "text": "+# Life after each Kill",
+     "min": 5,
+     "max": 7
+    }
+   ]
+  },
+  {
+   "name": "Steelrend",
+   "rarity": "unique",
+   "id": 391,
+   "base": "Ogre Gauntlets",
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 170,
+     "max": 210
+    },
+    {
+     "text": "+# to Strength",
+     "min": 15,
+     "max": 20
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 30,
+     "max": 60
+    }
+   ]
+  },
+  {
+   "name": "Rainbow Facet",
+   "rarity": "unique",
+   "id": 392,
+   "base": "Jewel",
+   "ranges": [
+    {
+     "text": "-#% to Enemy Lightning Resistance",
+     "min": 3,
+     "max": 5
+    },
+    {
+     "text": "+#% to Lightning Skill Damage",
+     "min": 3,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "name": "Rainbow Facet",
+   "rarity": "unique",
+   "id": 393,
+   "base": "Jewel",
+   "ranges": [
+    {
+     "text": "-#% to Enemy Cold Resistance",
+     "min": 3,
+     "max": 5
+    },
+    {
+     "text": "+#% to Cold Skill Damage",
+     "min": 3,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "name": "Rainbow Facet",
+   "rarity": "unique",
+   "id": 394,
+   "base": "Jewel",
+   "ranges": [
+    {
+     "text": "-#% to Enemy Fire Resistance",
+     "min": 3,
+     "max": 5
+    },
+    {
+     "text": "+#% to Fire Skill Damage",
+     "min": 3,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "name": "Rainbow Facet",
+   "rarity": "unique",
+   "id": 395,
+   "base": "Jewel",
+   "ranges": [
+    {
+     "text": "-#% to Enemy Poison Resistance",
+     "min": 3,
+     "max": 5
+    },
+    {
+     "text": "+#% to Poison Skill Damage",
+     "min": 3,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "name": "Rainbow Facet",
+   "rarity": "unique",
+   "id": 396,
+   "base": "Jewel",
+   "ranges": [
+    {
+     "text": "-#% to Enemy Lightning Resistance",
+     "min": 3,
+     "max": 5
+    },
+    {
+     "text": "+#% to Lightning Skill Damage",
+     "min": 3,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "name": "Rainbow Facet",
+   "rarity": "unique",
+   "id": 397,
+   "base": "Jewel",
+   "ranges": [
+    {
+     "text": "-#% to Enemy Cold Resistance",
+     "min": 3,
+     "max": 5
+    },
+    {
+     "text": "+#% to Cold Skill Damage",
+     "min": 3,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "name": "Rainbow Facet",
+   "rarity": "unique",
+   "id": 398,
+   "base": "Jewel",
+   "ranges": [
+    {
+     "text": "-#% to Enemy Fire Resistance",
+     "min": 3,
+     "max": 5
+    },
+    {
+     "text": "+#% to Fire Skill Damage",
+     "min": 3,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "name": "Rainbow Facet",
+   "rarity": "unique",
+   "id": 399,
+   "base": "Jewel",
+   "ranges": [
+    {
+     "text": "-#% to Enemy Poison Resistance",
+     "min": 3,
+     "max": 5
+    },
+    {
+     "text": "+#% to Poison Skill Damage",
+     "min": 3,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "name": "Hellfire Torch",
+   "rarity": "unique",
+   "id": 400,
+   "base": "Large Charm",
+   "ranges": [
+    {
+     "text": "+# to [Class] Skill Levels",
+     "min": 0,
+     "max": 7
+    },
+    {
+     "text": "+# to all Attributes",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 10,
+     "max": 20
+    }
+   ]
+  },
+  {
+   "name": "Cold Rupture",
+   "rarity": "unique",
+   "id": 401,
+   "base": "Grand Charm",
+   "ranges": [
+    {
+     "text": "Cold Resist +#%",
+     "min": 70,
+     "max": 90
+    }
+   ]
+  },
+  {
+   "name": "Flame Rift",
+   "rarity": "unique",
+   "id": 402,
+   "base": "Grand Charm",
+   "ranges": [
+    {
+     "text": "Fire Resist +#%",
+     "min": 70,
+     "max": 90
+    }
+   ]
+  },
+  {
+   "name": "Crack of the Heavens",
+   "rarity": "unique",
+   "id": 403,
+   "base": "Grand Charm",
+   "ranges": [
+    {
+     "text": "Lightning Resist +#%",
+     "min": 70,
+     "max": 90
+    }
+   ]
+  },
+  {
+   "name": "Rotting Fissure",
+   "rarity": "unique",
+   "id": 404,
+   "base": "Grand Charm",
+   "ranges": [
+    {
+     "text": "Poison Resist +#%",
+     "min": 70,
+     "max": 90
+    }
+   ]
+  },
+  {
+   "name": "Bone Break",
+   "rarity": "unique",
+   "id": 405,
+   "base": "Grand Charm",
+   "ranges": [
+    {
+     "text": "Physical Damage Received Reduced by #%",
+     "min": 10,
+     "max": 20
+    }
+   ]
+  },
+  {
+   "name": "Black Cleft",
+   "rarity": "unique",
+   "id": 406,
+   "base": "Grand Charm",
+   "ranges": [
+    {
+     "text": "Magic Resist +#%",
+     "min": 45,
+     "max": 65
+    }
+   ]
+  },
+  {
+   "name": "Ars Al'Diabolos",
+   "rarity": "unique",
+   "id": 408,
+   "base": "Blasphemous Grimoire",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 170,
+     "max": 200
+    },
+    {
+     "text": "+#% to Fire Skill Damage",
+     "min": 15,
+     "max": 25
+    },
+    {
+     "text": "+# to Light Radius",
+     "min": 5,
+     "max": 10
+    },
+    {
+     "text": "+# to Mana after each Kill",
+     "min": 5,
+     "max": 10
+    },
+    {
+     "text": "Fire Resist +#%",
+     "min": 20,
+     "max": 30
+    },
+    {
+     "text": "+# to Apocalypse ([Class] only)",
+     "min": 3,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "name": "Ars Tor'Baalos",
+   "rarity": "unique",
+   "id": 409,
+   "base": "Blasphemous Compendium",
+   "ranges": [
+    {
+     "text": "+# to Demonic Mastery ([Class] only)",
+     "min": 2,
+     "max": 3
+    },
+    {
+     "text": "+# to Blood Boil ([Class] only)",
+     "min": 2,
+     "max": 4
+    },
+    {
+     "text": "+# to Engorge ([Class] only)",
+     "min": 2,
+     "max": 3
+    },
+    {
+     "text": "+# to Consume ([Class] only)",
+     "min": 2,
+     "max": 3
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 120,
+     "max": 150
+    },
+    {
+     "text": "Physical Damage Received Reduced by #%",
+     "min": 5,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "name": "Ars Dul'Mephistos",
+   "rarity": "unique",
+   "id": 410,
+   "base": "Occult Tome",
+   "ranges": [
+    {
+     "text": "+#% Faster Cast Rate",
+     "min": 20,
+     "max": 30
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 70,
+     "max": 115
+    },
+    {
+     "text": "#% Bonus to Attack Rating",
+     "min": 50,
+     "max": 70
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 140,
+     "max": 170
+    },
+    {
+     "text": "-#% to Enemy Magic Resistance",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 10,
+     "max": 25
+    }
+   ]
+  },
+  {
+   "name": "Measured Wrath",
+   "rarity": "unique",
+   "id": 411,
+   "base": "Burnt Text",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 130,
+     "max": 180
+    },
+    {
+     "text": "+# to Summon Tainted ([Class] only)",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "text": "+# to Ring of Fire ([Class] only)",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "text": "+# to Flame Wave ([Class] only)",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "text": "+# to Vitality",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "+# Life after each Kill",
+     "min": 3,
+     "max": 5
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 20,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Dreadfang",
+   "rarity": "unique",
+   "id": 412,
+   "base": "Legend Sword",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 133,
+     "max": 166
+    },
+    {
+     "text": "#% Mana stolen per hit",
+     "min": 3,
+     "max": 6
+    }
+   ]
+  },
+  {
+   "name": "Wraithstep",
+   "rarity": "unique",
+   "id": 413,
+   "base": "Mirrored Boots",
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 40,
+     "max": 60
+    },
+    {
+     "text": "+# to Dexterity",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "+# to Energy",
+     "min": 10,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Bloodpact Shard",
+   "rarity": "unique",
+   "id": 414,
+   "base": "Mithril Point",
+   "ranges": [
+    {
+     "text": "Increase Maximum Life #%",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "+# to Blood Oath ([Class] only)",
+     "min": 2,
+     "max": 3
+    },
+    {
+     "text": "+# to Blood Boil ([Class] only)",
+     "min": 2,
+     "max": 3
+    },
+    {
+     "text": "+# to Bind Demon ([Class] only)",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 20,
+     "max": 35
+    }
+   ]
+  },
+  {
+   "name": "Sling",
+   "rarity": "unique",
+   "id": 415,
+   "base": "Ring",
+   "ranges": [
+    {
+     "text": "-#% to Enemy Magic Resistance",
+     "min": 3,
+     "max": 5
+    },
+    {
+     "text": "+# to Energy",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 10,
+     "max": 20
+    }
+   ]
+  },
+  {
+   "name": "Opalvein",
+   "rarity": "unique",
+   "id": 416,
+   "base": "Ring",
+   "ranges": [
+    {
+     "text": "All Resistances +#",
+     "min": 6,
+     "max": 8
+    },
+    {
+     "text": "+# Life after each Kill",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "text": "+# to Mana after each Kill",
+     "min": 1,
+     "max": 3
+    }
+   ]
+  },
+  {
+   "name": "Entropy Locket",
+   "rarity": "unique",
+   "id": 417,
+   "base": "Amulet",
+   "ranges": [
+    {
+     "text": "+#% to Magic Skill Damage",
+     "min": 5,
+     "max": 10
+    },
+    {
+     "text": "+#% Faster Cast Rate",
+     "min": 5,
+     "max": 10
+    },
+    {
+     "text": "Lightning Resist +#%",
+     "min": 25,
+     "max": 40
+    },
+    {
+     "text": "Increase Maximum Mana #%",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "Magic Damage Reduced by #",
+     "min": 8,
+     "max": 12
+    }
+   ]
+  },
+  {
+   "name": "Gheed's Wager",
+   "rarity": "unique",
+   "id": 418,
+   "base": "Troll Belt",
+   "ranges": [
+    {
+     "text": "+#% Faster Cast Rate",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "+#% Faster Hit Recovery",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "+#% Faster Run/Walk",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 90,
+     "max": 150
+    },
+    {
+     "text": "-#% to Enemy Magic Resistance",
+     "min": 3,
+     "max": 7
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 5,
+     "max": 15
+    },
+    {
+     "text": "#% Extra Gold from Monsters",
+     "min": 44,
+     "max": 75
+    }
+   ]
+  },
+  {
+   "name": "Hellwarden's Will",
+   "rarity": "unique",
+   "id": 419,
+   "base": "Death Mask",
+   "ranges": [
+    {
+     "text": "-#% to Enemy Fire Resistance",
+     "min": 5,
+     "max": 8
+    },
+    {
+     "text": "-#% to Enemy Magic Resistance",
+     "min": 5,
+     "max": 8
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 150,
+     "max": 215
+    },
+    {
+     "text": "+# to Mana after each Kill",
+     "min": 4,
+     "max": 6
+    }
+   ]
+  },
+  {
+   "name": "Defender's Bile",
+   "rarity": "unique",
+   "id": 420,
+   "base": "Jewel",
+   "ranges": [
+    {
+     "text": "+#% to Poison Skill Damage",
+     "min": 5,
+     "max": 10
+    },
+    {
+     "text": "-#% to Enemy Poison Resistance",
+     "min": 5,
+     "max": 10
+    },
+    {
+     "text": "+#% to Experience Gained",
+     "min": 3,
+     "max": 5
+    },
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 15,
+     "max": 35
+    },
+    {
+     "text": "#% Extra Gold from Monsters",
+     "min": 25,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Guardian's Thunder",
+   "rarity": "unique",
+   "id": 421,
+   "base": "Jewel",
+   "ranges": [
+    {
+     "text": "+#% to Lightning Skill Damage",
+     "min": 5,
+     "max": 10
+    },
+    {
+     "text": "-#% to Enemy Lightning Resistance",
+     "min": 5,
+     "max": 10
+    },
+    {
+     "text": "+#% to Experience Gained",
+     "min": 3,
+     "max": 5
+    },
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 15,
+     "max": 35
+    },
+    {
+     "text": "#% Extra Gold from Monsters",
+     "min": 25,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Protector's Frost",
+   "rarity": "unique",
+   "id": 422,
+   "base": "Jewel",
+   "ranges": [
+    {
+     "text": "+#% to Cold Skill Damage",
+     "min": 5,
+     "max": 10
+    },
+    {
+     "text": "-#% to Enemy Cold Resistance",
+     "min": 5,
+     "max": 10
+    },
+    {
+     "text": "+#% to Experience Gained",
+     "min": 3,
+     "max": 5
+    },
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 15,
+     "max": 35
+    },
+    {
+     "text": "#% Extra Gold from Monsters",
+     "min": 25,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Defender's Fire",
+   "rarity": "unique",
+   "id": 423,
+   "base": "Jewel",
+   "ranges": [
+    {
+     "text": "+#% to Fire Skill Damage",
+     "min": 5,
+     "max": 10
+    },
+    {
+     "text": "-#% to Enemy Fire Resistance",
+     "min": 5,
+     "max": 10
+    },
+    {
+     "text": "+#% to Experience Gained",
+     "min": 3,
+     "max": 5
+    },
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 15,
+     "max": 35
+    },
+    {
+     "text": "#% Extra Gold from Monsters",
+     "min": 25,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Protector's Stone",
+   "rarity": "unique",
+   "id": 424,
+   "base": "Jewel",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 30,
+     "max": 50
+    },
+    {
+     "text": "-#% to Enemy Physical Damage Resistance",
+     "min": 5,
+     "max": 10
+    },
+    {
+     "text": "+#% to Experience Gained",
+     "min": 3,
+     "max": 5
+    },
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 15,
+     "max": 35
+    },
+    {
+     "text": "#% Extra Gold from Monsters",
+     "min": 25,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Guardian's Light",
+   "rarity": "unique",
+   "id": 425,
+   "base": "Jewel",
+   "ranges": [
+    {
+     "text": "+#% to Magic Skill Damage",
+     "min": 5,
+     "max": 10
+    },
+    {
+     "text": "-#% to Enemy Magic Resistance",
+     "min": 5,
+     "max": 10
+    },
+    {
+     "text": "+#% to Experience Gained",
+     "min": 3,
+     "max": 5
+    },
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 15,
+     "max": 35
+    },
+    {
+     "text": "#% Extra Gold from Monsters",
+     "min": 25,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Latent Cold Rupture",
+   "rarity": "unique",
+   "id": 426,
+   "base": "Grand Charm",
+   "ranges": [
+    {
+     "text": "Cold Resist +#%",
+     "min": 70,
+     "max": 90
+    }
+   ]
+  },
+  {
+   "name": "Renewed Cold Rupture",
+   "rarity": "unique",
+   "id": 427,
+   "base": "Grand Charm"
+  },
+  {
+   "name": "Latent Flame Rift",
+   "rarity": "unique",
+   "id": 428,
+   "base": "Grand Charm",
+   "ranges": [
+    {
+     "text": "Fire Resist +#%",
+     "min": 70,
+     "max": 90
+    }
+   ]
+  },
+  {
+   "name": "Latent Crack of the Heavens",
+   "rarity": "unique",
+   "id": 429,
+   "base": "Grand Charm",
+   "ranges": [
+    {
+     "text": "Lightning Resist +#%",
+     "min": 70,
+     "max": 90
+    }
+   ]
+  },
+  {
+   "name": "Latent Rotting Fissure",
+   "rarity": "unique",
+   "id": 430,
+   "base": "Grand Charm",
+   "ranges": [
+    {
+     "text": "Poison Resist +#%",
+     "min": 70,
+     "max": 90
+    }
+   ]
+  },
+  {
+   "name": "Latent Bone Break",
+   "rarity": "unique",
+   "id": 431,
+   "base": "Grand Charm",
+   "ranges": [
+    {
+     "text": "Physical Damage Received Reduced by #%",
+     "min": 10,
+     "max": 20
+    }
+   ]
+  },
+  {
+   "name": "Latent Black Cleft",
+   "rarity": "unique",
+   "id": 432,
+   "base": "Grand Charm",
+   "ranges": [
+    {
+     "text": "Magic Resist +#%",
+     "min": 45,
+     "max": 65
+    }
+   ]
+  },
+  {
+   "name": "Renewed Flame Rift",
+   "rarity": "unique",
+   "id": 433,
+   "base": "Grand Charm"
+  },
+  {
+   "name": "Renewed Crack of the Heavens",
+   "rarity": "unique",
+   "id": 434,
+   "base": "Grand Charm"
+  },
+  {
+   "name": "Renewed Rotting Fissure",
+   "rarity": "unique",
+   "id": 435,
+   "base": "Grand Charm"
+  },
+  {
+   "name": "Renewed Bone Break",
+   "rarity": "unique",
+   "id": 436,
+   "base": "Grand Charm"
+  },
+  {
+   "name": "Renewed Black Cleft",
+   "rarity": "unique",
+   "id": 437,
+   "base": "Grand Charm"
+  },
+  {
+   "name": "Civerb's Ward",
+   "rarity": "set",
+   "id": 10000,
+   "base": "Large Shield"
+  },
+  {
+   "name": "Civerb's Icon",
+   "rarity": "set",
+   "id": 10001,
+   "base": "Amulet"
+  },
+  {
+   "name": "Civerb's Cudgel",
+   "rarity": "set",
+   "id": 10002,
+   "base": "Grand Scepter",
+   "ranges": [
+    {
+     "text": "+# to Maximum Damage",
+     "min": 17,
+     "max": 23
+    }
+   ]
+  },
+  {
+   "name": "Hsarus' Iron Heel",
+   "rarity": "set",
+   "id": 10003,
+   "base": "Chain Boots"
+  },
+  {
+   "name": "Hsarus' Iron Fist",
+   "rarity": "set",
+   "id": 10004,
+   "base": "Buckler"
+  },
+  {
+   "name": "Hsarus' Iron Stay",
+   "rarity": "set",
+   "id": 10005,
+   "base": "Belt"
+  },
+  {
+   "name": "Cleglaw's Tooth",
+   "rarity": "set",
+   "id": 10006,
+   "base": "Long Sword"
+  },
+  {
+   "name": "Cleglaw's Claw",
+   "rarity": "set",
+   "id": 10007,
+   "base": "Small Shield"
+  },
+  {
+   "name": "Cleglaw's Pincers",
+   "rarity": "set",
+   "id": 10008,
+   "base": "Chain Gloves"
+  },
+  {
+   "name": "Iratha's Collar",
+   "rarity": "set",
+   "id": 10009,
+   "base": "Amulet"
+  },
+  {
+   "name": "Iratha's Cuff",
+   "rarity": "set",
+   "id": 10010,
+   "base": "Light Gauntlets"
+  },
+  {
+   "name": "Iratha's Coil",
+   "rarity": "set",
+   "id": 10011,
+   "base": "Crown"
+  },
+  {
+   "name": "Iratha's Cord",
+   "rarity": "set",
+   "id": 10012,
+   "base": "Heavy Belt"
+  },
+  {
+   "name": "Isenhart's Lightbrand",
+   "rarity": "set",
+   "id": 10013,
+   "base": "Broad Sword"
+  },
+  {
+   "name": "Isenhart's Parry",
+   "rarity": "set",
+   "id": 10014,
+   "base": "Gothic Shield"
+  },
+  {
+   "name": "Isenhart's Case",
+   "rarity": "set",
+   "id": 10015,
+   "base": "Breast Plate"
+  },
+  {
+   "name": "Isenhart's Horns",
+   "rarity": "set",
+   "id": 10016,
+   "base": "Full Helm"
+  },
+  {
+   "name": "Vidala's Barb",
+   "rarity": "set",
+   "id": 10017,
+   "base": "Long Battle Bow"
+  },
+  {
+   "name": "Vidala's Fetlock",
+   "rarity": "set",
+   "id": 10018,
+   "base": "Light Plated Boots"
+  },
+  {
+   "name": "Vidala's Ambush",
+   "rarity": "set",
+   "id": 10019,
+   "base": "Leather Armor"
+  },
+  {
+   "name": "Vidala's Snare",
+   "rarity": "set",
+   "id": 10020,
+   "base": "Amulet"
+  },
+  {
+   "name": "Milabrega's Orb",
+   "rarity": "set",
+   "id": 10021,
+   "base": "Kite Shield"
+  },
+  {
+   "name": "Milabrega's Rod",
+   "rarity": "set",
+   "id": 10022,
+   "base": "War Scepter"
+  },
+  {
+   "name": "Milabrega's Diadem",
+   "rarity": "set",
+   "id": 10023,
+   "base": "Crown"
+  },
+  {
+   "name": "Milabrega's Robe",
+   "rarity": "set",
+   "id": 10024,
+   "base": "Ancient Armor"
+  },
+  {
+   "name": "Cathan's Rule",
+   "rarity": "set",
+   "id": 10025,
+   "base": "Battle Staff"
+  },
+  {
+   "name": "Cathan's Mesh",
+   "rarity": "set",
+   "id": 10026,
+   "base": "Chain Mail"
+  },
+  {
+   "name": "Cathan's Visage",
+   "rarity": "set",
+   "id": 10027,
+   "base": "Mask"
+  },
+  {
+   "name": "Cathan's Sigil",
+   "rarity": "set",
+   "id": 10028,
+   "base": "Amulet"
+  },
+  {
+   "name": "Cathan's Seal",
+   "rarity": "set",
+   "id": 10029,
+   "base": "Ring"
+  },
+  {
+   "name": "Tancred's Crowbill",
+   "rarity": "set",
+   "id": 10030,
+   "base": "Military Pick"
+  },
+  {
+   "name": "Tancred's Spine",
+   "rarity": "set",
+   "id": 10031,
+   "base": "Full Plate Mail"
+  },
+  {
+   "name": "Tancred's Hobnails",
+   "rarity": "set",
+   "id": 10032,
+   "base": "Boots"
+  },
+  {
+   "name": "Tancred's Weird",
+   "rarity": "set",
+   "id": 10033,
+   "base": "Amulet"
+  },
+  {
+   "name": "Tancred's Skull",
+   "rarity": "set",
+   "id": 10034,
+   "base": "Bone Helm"
+  },
+  {
+   "name": "Sigon's Gage",
+   "rarity": "set",
+   "id": 10035,
+   "base": "Gauntlets"
+  },
+  {
+   "name": "Sigon's Visor",
+   "rarity": "set",
+   "id": 10036,
+   "base": "Great Helm"
+  },
+  {
+   "name": "Sigon's Shelter",
+   "rarity": "set",
+   "id": 10037,
+   "base": "Gothic Plate"
+  },
+  {
+   "name": "Sigon's Sabot",
+   "rarity": "set",
+   "id": 10038,
+   "base": "Greaves"
+  },
+  {
+   "name": "Sigon's Wrap",
+   "rarity": "set",
+   "id": 10039,
+   "base": "Plated Belt"
+  },
+  {
+   "name": "Sigon's Guard",
+   "rarity": "set",
+   "id": 10040,
+   "base": "Tower Shield"
+  },
+  {
+   "name": "Infernal Cranium",
+   "rarity": "set",
+   "id": 10041,
+   "base": "Cap"
+  },
+  {
+   "name": "Infernal Torch",
+   "rarity": "set",
+   "id": 10042,
+   "base": "Grim Wand"
+  },
+  {
+   "name": "Infernal Sign",
+   "rarity": "set",
+   "id": 10043,
+   "base": "Heavy Belt"
+  },
+  {
+   "name": "Berserker's Headgear",
+   "rarity": "set",
+   "id": 10044,
+   "base": "Helm"
+  },
+  {
+   "name": "Berserker's Hauberk",
+   "rarity": "set",
+   "id": 10045,
+   "base": "Splint Mail"
+  },
+  {
+   "name": "Berserker's Hatchet",
+   "rarity": "set",
+   "id": 10046,
+   "base": "Double Axe"
+  },
+  {
+   "name": "Death's Hand",
+   "rarity": "set",
+   "id": 10047,
+   "base": "Leather Gloves"
+  },
+  {
+   "name": "Death's Guard",
+   "rarity": "set",
+   "id": 10048,
+   "base": "Sash"
+  },
+  {
+   "name": "Death's Touch",
+   "rarity": "set",
+   "id": 10049,
+   "base": "War Sword"
+  },
+  {
+   "name": "Angelic Sickle",
+   "rarity": "set",
+   "id": 10050,
+   "base": "Sabre"
+  },
+  {
+   "name": "Angelic Mantle",
+   "rarity": "set",
+   "id": 10051,
+   "base": "Ring Mail"
+  },
+  {
+   "name": "Angelic Halo",
+   "rarity": "set",
+   "id": 10052,
+   "base": "Ring"
+  },
+  {
+   "name": "Angelic Wings",
+   "rarity": "set",
+   "id": 10053,
+   "base": "Amulet"
+  },
+  {
+   "name": "Arctic Horn",
+   "rarity": "set",
+   "id": 10054,
+   "base": "Short War Bow"
+  },
+  {
+   "name": "Arctic Furs",
+   "rarity": "set",
+   "id": 10055,
+   "base": "Quilted Armor",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 275,
+     "max": 325
+    }
+   ]
+  },
+  {
+   "name": "Arctic Binding",
+   "rarity": "set",
+   "id": 10056,
+   "base": "Light Belt"
+  },
+  {
+   "name": "Arctic Mitts",
+   "rarity": "set",
+   "id": 10057,
+   "base": "Light Gauntlets"
+  },
+  {
+   "name": "Arcanna's Sign",
+   "rarity": "set",
+   "id": 10058,
+   "base": "Amulet"
+  },
+  {
+   "name": "Arcanna's Deathwand",
+   "rarity": "set",
+   "id": 10059,
+   "base": "War Staff"
+  },
+  {
+   "name": "Arcanna's Head",
+   "rarity": "set",
+   "id": 10060,
+   "base": "Skull Cap"
+  },
+  {
+   "name": "Arcanna's Flesh",
+   "rarity": "set",
+   "id": 10061,
+   "base": "Light Plate"
+  },
+  {
+   "name": "Natalya's Totem",
+   "rarity": "set",
+   "id": 10062,
+   "base": "Grim Helm",
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 135,
+     "max": 175
+    },
+    {
+     "text": "+# to Dexterity",
+     "min": 20,
+     "max": 30
+    },
+    {
+     "text": "+# to Strength",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 10,
+     "max": 20
+    }
+   ]
+  },
+  {
+   "name": "Natalya's Mark",
+   "rarity": "set",
+   "id": 10063,
+   "base": "Scissors Suwayyah"
+  },
+  {
+   "name": "Natalya's Shadow",
+   "rarity": "set",
+   "id": 10064,
+   "base": "Loricated Mail",
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 150,
+     "max": 225
+    },
+    {
+     "text": "Socketed (#)",
+     "min": 1,
+     "max": 3
+    }
+   ]
+  },
+  {
+   "name": "Natalya's Soul",
+   "rarity": "set",
+   "id": 10065,
+   "base": "Mesh Boots",
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 75,
+     "max": 125
+    },
+    {
+     "text": "Cold Resist +#%",
+     "min": 15,
+     "max": 25
+    },
+    {
+     "text": "Lightning Resist +#%",
+     "min": 15,
+     "max": 25
+    }
+   ]
+  },
+  {
+   "name": "Aldur's Stony Gaze",
+   "rarity": "set",
+   "id": 10066,
+   "base": "Hunter's Guise",
+   "ranges": [
+    {
+     "text": "Cold Resist +#%",
+     "min": 40,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Aldur's Deception",
+   "rarity": "set",
+   "id": 10067,
+   "base": "Shadow Plate",
+   "ranges": [
+    {
+     "text": "Lightning Resist +#%",
+     "min": 40,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Aldur's Rhythm",
+   "rarity": "set",
+   "id": 10068,
+   "base": "Jagged Star",
+   "ranges": [
+    {
+     "text": "Socketed (#)",
+     "min": 2,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "name": "Aldur's Advance",
+   "rarity": "set",
+   "id": 10069,
+   "base": "Battle Boots",
+   "ranges": [
+    {
+     "text": "Fire Resist +#%",
+     "min": 40,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Immortal King's Will",
+   "rarity": "set",
+   "id": 10070,
+   "base": "Avenger Guard",
+   "ranges": [
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 25,
+     "max": 40
+    }
+   ]
+  },
+  {
+   "name": "Immortal King's Soul Cage",
+   "rarity": "set",
+   "id": 10071,
+   "base": "Sacred Armor"
+  },
+  {
+   "name": "Immortal King's Detail",
+   "rarity": "set",
+   "id": 10072,
+   "base": "War Belt"
+  },
+  {
+   "name": "Immortal King's Forge",
+   "rarity": "set",
+   "id": 10073,
+   "base": "War Gauntlets"
+  },
+  {
+   "name": "Immortal King's Pillar",
+   "rarity": "set",
+   "id": 10074,
+   "base": "War Boots"
+  },
+  {
+   "name": "Immortal King's Stone Crusher",
+   "rarity": "set",
+   "id": 10075,
+   "base": "Ogre Maul",
+   "ranges": [
+    {
+     "text": "#% Chance of Crushing Blow",
+     "min": 35,
+     "max": 40
+    }
+   ]
+  },
+  {
+   "name": "Tal Rasha's Fine-Spun Cloth",
+   "rarity": "set",
+   "id": 10076,
+   "base": "Mesh Belt",
+   "ranges": [
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 10,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Tal Rasha's Adjudication",
+   "rarity": "set",
+   "id": 10077,
+   "base": "Amulet"
+  },
+  {
+   "name": "Tal Rasha's Lidless Eye",
+   "rarity": "set",
+   "id": 10078,
+   "base": "Swirling Crystal",
+   "ranges": [
+    {
+     "text": "+# to Fire Mastery ([Class] only)",
+     "min": 1,
+     "max": 2
+    },
+    {
+     "text": "+# to Lightning Mastery ([Class] only)",
+     "min": 1,
+     "max": 2
+    },
+    {
+     "text": "+# to Cold Mastery ([Class] only)",
+     "min": 1,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "name": "Tal Rasha's Guardianship",
+   "rarity": "set",
+   "id": 10079,
+   "base": "Lacquered Plate"
+  },
+  {
+   "name": "Tal Rasha's Horadric Crest",
+   "rarity": "set",
+   "id": 10080,
+   "base": "Death Mask"
+  },
+  {
+   "name": "Griswold's Valor",
+   "rarity": "set",
+   "id": 10081,
+   "base": "Corona",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 50,
+     "max": 75
+    },
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 20,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Griswold's Heart",
+   "rarity": "set",
+   "id": 10082,
+   "base": "Ornate Plate"
+  },
+  {
+   "name": "Griswold's Redemption",
+   "rarity": "set",
+   "id": 10083,
+   "base": "Caduceus",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 200,
+     "max": 240
+    },
+    {
+     "text": "Socketed (#)",
+     "min": 3,
+     "max": 4
+    }
+   ]
+  },
+  {
+   "name": "Griswold's Honor",
+   "rarity": "set",
+   "id": 10084,
+   "base": "Vortex Shield"
+  },
+  {
+   "name": "Trang-Oul's Guise",
+   "rarity": "set",
+   "id": 10085,
+   "base": "Bone Visage",
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 80,
+     "max": 100
+    }
+   ]
+  },
+  {
+   "name": "Trang-Oul's Scales",
+   "rarity": "set",
+   "id": 10086,
+   "base": "Chaos Armor"
+  },
+  {
+   "name": "Trang-Oul's Wing",
+   "rarity": "set",
+   "id": 10087,
+   "base": "Cantor Trophy",
+   "ranges": [
+    {
+     "text": "Fire Resist +#%",
+     "min": 38,
+     "max": 45
+    }
+   ]
+  },
+  {
+   "name": "Trang-Oul's Claws",
+   "rarity": "set",
+   "id": 10088,
+   "base": "Heavy Bracers"
+  },
+  {
+   "name": "Trang-Oul's Girth",
+   "rarity": "set",
+   "id": 10089,
+   "base": "Troll Belt",
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 75,
+     "max": 100
+    },
+    {
+     "text": "+# to Mana",
+     "min": 25,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "M'avina's True Sight",
+   "rarity": "set",
+   "id": 10090,
+   "base": "Diadem"
+  },
+  {
+   "name": "M'avina's Embrace",
+   "rarity": "set",
+   "id": 10091,
+   "base": "Kraken Shell",
+   "ranges": [
+    {
+     "text": "Magic Damage Reduced by #",
+     "min": 5,
+     "max": 12
+    }
+   ]
+  },
+  {
+   "name": "M'avina's Icy Clutch",
+   "rarity": "set",
+   "id": 10092,
+   "base": "Battle Gauntlets",
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 45,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "M'avina's Tenet",
+   "rarity": "set",
+   "id": 10093,
+   "base": "Sharkskin Belt"
+  },
+  {
+   "name": "M'avina's Caster",
+   "rarity": "set",
+   "id": 10094,
+   "base": "Grand Matron Bow"
+  },
+  {
+   "name": "Telling of Beads",
+   "rarity": "set",
+   "id": 10095,
+   "base": "Amulet",
+   "ranges": [
+    {
+     "text": "Poison Resist +#%",
+     "min": 35,
+     "max": 50
+    },
+    {
+     "text": "Attacker Takes Damage of #",
+     "min": 8,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "name": "Laying of Hands",
+   "rarity": "set",
+   "id": 10096,
+   "base": "Bramble Mitts"
+  },
+  {
+   "name": "Rite of Passage",
+   "rarity": "set",
+   "id": 10097,
+   "base": "Demonhide Boots",
+   "ranges": [
+    {
+     "text": "+# Maximum Stamina",
+     "min": 15,
+     "max": 25
+    }
+   ]
+  },
+  {
+   "name": "Dark Adherent",
+   "rarity": "set",
+   "id": 10098,
+   "base": "Dusk Shroud",
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 305,
+     "max": 415
+    }
+   ]
+  },
+  {
+   "name": "Credendum",
+   "rarity": "set",
+   "id": 10099,
+   "base": "Mithril Coil"
+  },
+  {
+   "name": "Dangoon's Teaching",
+   "rarity": "set",
+   "id": 10100,
+   "base": "Reinforced Mace"
+  },
+  {
+   "name": "Taebaek's Glory",
+   "rarity": "set",
+   "id": 10101,
+   "base": "Ward"
+  },
+  {
+   "name": "Haemosu's Adamant",
+   "rarity": "set",
+   "id": 10102,
+   "base": "Cuirass"
+  },
+  {
+   "name": "Ondal's Almighty",
+   "rarity": "set",
+   "id": 10103,
+   "base": "Spired Helm"
+  },
+  {
+   "name": "Guillaume's Face",
+   "rarity": "set",
+   "id": 10104,
+   "base": "Winged Helm"
+  },
+  {
+   "name": "Wilhelm's Pride",
+   "rarity": "set",
+   "id": 10105,
+   "base": "Battle Belt"
+  },
+  {
+   "name": "Magnus' Skin",
+   "rarity": "set",
+   "id": 10106,
+   "base": "Sharkskin Gloves"
+  },
+  {
+   "name": "Whitstan's Guard",
+   "rarity": "set",
+   "id": 10107,
+   "base": "Round Shield"
+  },
+  {
+   "name": "Hwanin's Splendor",
+   "rarity": "set",
+   "id": 10108,
+   "base": "Grand Crown"
+  },
+  {
+   "name": "Hwanin's Refuge",
+   "rarity": "set",
+   "id": 10109,
+   "base": "Tigulated Mail"
+  },
+  {
+   "name": "Hwanin's Blessing",
+   "rarity": "set",
+   "id": 10110,
+   "base": "Belt"
+  },
+  {
+   "name": "Hwanin's Justice",
+   "rarity": "set",
+   "id": 10111,
+   "base": "Bill"
+  },
+  {
+   "name": "Sazabi's Cobalt Redeemer",
+   "rarity": "set",
+   "id": 10112,
+   "base": "Cryptic Sword"
+  },
+  {
+   "name": "Sazabi's Ghost Liberator",
+   "rarity": "set",
+   "id": 10113,
+   "base": "Balrog Skin",
+   "ranges": [
+    {
+     "text": "+# to Life",
+     "min": 50,
+     "max": 75
+    }
+   ]
+  },
+  {
+   "name": "Sazabi's Mental Sheath",
+   "rarity": "set",
+   "id": 10114,
+   "base": "Basinet",
+   "ranges": [
+    {
+     "text": "Fire Resist +#%",
+     "min": 15,
+     "max": 20
+    },
+    {
+     "text": "Lightning Resist +#%",
+     "min": 15,
+     "max": 20
+    }
+   ]
+  },
+  {
+   "name": "Bul-Kathos' Sacred Charge",
+   "rarity": "set",
+   "id": 10115,
+   "base": "Colossus Blade"
+  },
+  {
+   "name": "Bul-Kathos' Tribal Guardian",
+   "rarity": "set",
+   "id": 10116,
+   "base": "Mythical Sword"
+  },
+  {
+   "name": "Cow King's Horns",
+   "rarity": "set",
+   "id": 10117,
+   "base": "War Hat"
+  },
+  {
+   "name": "Cow King's Hide",
+   "rarity": "set",
+   "id": 10118,
+   "base": "Studded Leather"
+  },
+  {
+   "name": "Cow King's Hooves",
+   "rarity": "set",
+   "id": 10119,
+   "base": "Heavy Boots",
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 25,
+     "max": 35
+    }
+   ]
+  },
+  {
+   "name": "Naj's Puzzler",
+   "rarity": "set",
+   "id": 10120,
+   "base": "Elder Staff"
+  },
+  {
+   "name": "Naj's Light Plate",
+   "rarity": "set",
+   "id": 10121,
+   "base": "Hellforge Plate"
+  },
+  {
+   "name": "Naj's Circlet",
+   "rarity": "set",
+   "id": 10122,
+   "base": "Circlet"
+  },
+  {
+   "name": "Sander's Paragon",
+   "rarity": "set",
+   "id": 10123,
+   "base": "Cap"
+  },
+  {
+   "name": "Sander's Riprap",
+   "rarity": "set",
+   "id": 10124,
+   "base": "Heavy Boots"
+  },
+  {
+   "name": "Sander's Taboo",
+   "rarity": "set",
+   "id": 10125,
+   "base": "Heavy Gloves",
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 20,
+     "max": 25
+    }
+   ]
+  },
+  {
+   "name": "Sander's Superstition",
+   "rarity": "set",
+   "id": 10126,
+   "base": "Bone Wand"
+  },
+  {
+   "name": "Warlord's Conquest",
+   "rarity": "set",
+   "id": 10127,
+   "base": "Gauntlets"
+  },
+  {
+   "name": "Warlord's Lust",
+   "rarity": "set",
+   "id": 10128,
+   "base": "Great Helm"
+  },
+  {
+   "name": "Warlord's Mantle",
+   "rarity": "set",
+   "id": 10129,
+   "base": "Full Plate Mail"
+  },
+  {
+   "name": "Warlord's Crushers",
+   "rarity": "set",
+   "id": 10130,
+   "base": "Greaves"
+  },
+  {
+   "name": "Warlord's Authority",
+   "rarity": "set",
+   "id": 10131,
+   "base": "Plated Belt"
+  },
+  {
+   "name": "Bane's Oathmaker",
+   "rarity": "set",
+   "id": 10132,
+   "base": "Kris"
+  },
+  {
+   "name": "Bane's Wraithskin",
+   "rarity": "set",
+   "id": 10133,
+   "base": "Hard Leather Armor"
+  },
+  {
+   "name": "Bane's Authority",
+   "rarity": "set",
+   "id": 10134,
+   "base": "Light Belt"
+  },
+  {
+   "name": "Horazon's Countenance",
+   "rarity": "set",
+   "id": 10135,
+   "base": "Demonhead",
+   "ranges": [
+    {
+     "text": "+# to Strength",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "Magic Damage Reduced by #",
+     "min": 7,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "name": "Horazon's Dominion",
+   "rarity": "set",
+   "id": 10136,
+   "base": "Russet Armor",
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 75,
+     "max": 100
+    },
+    {
+     "text": "+# to Mana",
+     "min": 75,
+     "max": 100
+    },
+    {
+     "text": "Cold Resist +#%",
+     "min": 15,
+     "max": 25
+    },
+    {
+     "text": "Fire Resist +#%",
+     "min": 15,
+     "max": 25
+    },
+    {
+     "text": "Lightning Resist +#%",
+     "min": 15,
+     "max": 25
+    }
+   ]
+  },
+  {
+   "name": "Horazon's Hold",
+   "rarity": "set",
+   "id": 10137,
+   "base": "Demonhide Gloves",
+   "ranges": [
+    {
+     "text": "+# to Attack Rating",
+     "min": 95,
+     "max": 150
+    },
+    {
+     "text": "+# to Dexterity",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "+# to Life",
+     "min": 30,
+     "max": 40
+    }
+   ]
+  },
+  {
+   "name": "Horazon's Legacy",
+   "rarity": "set",
+   "id": 10138,
+   "base": "Mirrored Boots",
+   "ranges": [
+    {
+     "text": "+# to Strength",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "+# to Dexterity",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "Magic Resist +#%",
+     "min": 20,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Horazon's Secrets",
+   "rarity": "set",
+   "id": 10139,
+   "base": "Occult Codex",
+   "ranges": [
+    {
+     "text": "+# to Vitality",
+     "min": 20,
+     "max": 30
+    },
+    {
+     "text": "+# to Life",
+     "min": 30,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Ancients' Pledge",
+   "rarity": "runeword",
+   "id": 20001,
+   "runes": [
+    "Ral",
+    "Ort",
+    "Tal"
+   ]
+  },
+  {
+   "name": "Authority",
+   "rarity": "runeword",
+   "id": 20003,
+   "runes": [
+    "Hel",
+    "Shael",
+    "Ral"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 40,
+     "max": 60
+    }
+   ]
+  },
+  {
+   "name": "Beast",
+   "rarity": "runeword",
+   "id": 20004,
+   "runes": [
+    "Ber",
+    "Tir",
+    "Um",
+    "Mal",
+    "Lum"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 240,
+     "max": 270
+    },
+    {
+     "text": "+# to Strength",
+     "min": 25,
+     "max": 40
+    }
+   ]
+  },
+  {
+   "name": "Black",
+   "rarity": "runeword",
+   "id": 20006,
+   "runes": [
+    "Thul",
+    "Io",
+    "Nef"
+   ]
+  },
+  {
+   "name": "Bone",
+   "rarity": "runeword",
+   "id": 20008,
+   "runes": [
+    "Sol",
+    "Um",
+    "Um"
+   ],
+   "ranges": [
+    {
+     "text": "+# to Mana",
+     "min": 100,
+     "max": 150
+    }
+   ]
+  },
+  {
+   "name": "Bramble",
+   "rarity": "runeword",
+   "id": 20009,
+   "runes": [
+    "Ral",
+    "Ohm",
+    "Sur",
+    "Eth"
+   ],
+   "ranges": [
+    {
+     "text": "Level # Thorns Aura When Equipped",
+     "min": 15,
+     "max": 21
+    },
+    {
+     "text": "+#% to Poison Skill Damage",
+     "min": 25,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Brand",
+   "rarity": "runeword",
+   "id": 20010,
+   "runes": [
+    "Jah",
+    "Lo",
+    "Mal",
+    "Gul"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 260,
+     "max": 340
+    },
+    {
+     "text": "+#% Damage to Demons",
+     "min": 280,
+     "max": 330
+    }
+   ]
+  },
+  {
+   "name": "Breath of the Dying",
+   "rarity": "runeword",
+   "id": 20011,
+   "runes": [
+    "Vex",
+    "Hel",
+    "El",
+    "Eld",
+    "Zod",
+    "Eth"
+   ],
+   "ranges": [
+    {
+     "text": "#% Life stolen per hit",
+     "min": 12,
+     "max": 15
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 350,
+     "max": 400
+    }
+   ]
+  },
+  {
+   "name": "Call to Arms",
+   "rarity": "runeword",
+   "id": 20013,
+   "runes": [
+    "Amn",
+    "Ral",
+    "Mal",
+    "Ist",
+    "Ohm"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 200,
+     "max": 240
+    },
+    {
+     "text": "+# to Battle Command",
+     "min": 2,
+     "max": 6
+    },
+    {
+     "text": "+# to Battle Orders",
+     "min": 1,
+     "max": 6
+    },
+    {
+     "text": "+# to Battle Cry",
+     "min": 1,
+     "max": 4
+    }
+   ]
+  },
+  {
+   "name": "Chains of Honor",
+   "rarity": "runeword",
+   "id": 20014,
+   "runes": [
+    "Dol",
+    "Um",
+    "Ber",
+    "Ist"
+   ]
+  },
+  {
+   "name": "Chaos",
+   "rarity": "runeword",
+   "id": 20016,
+   "runes": [
+    "Fal",
+    "Ohm",
+    "Um"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 240,
+     "max": 290
+    }
+   ]
+  },
+  {
+   "name": "Crescent Moon",
+   "rarity": "runeword",
+   "id": 20017,
+   "runes": [
+    "Shael",
+    "Um",
+    "Tir"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 180,
+     "max": 220
+    },
+    {
+     "text": "+# Magic Absorb",
+     "min": 9,
+     "max": 11
+    }
+   ]
+  },
+  {
+   "name": "Death",
+   "rarity": "runeword",
+   "id": 20020,
+   "runes": [
+    "Hel",
+    "El",
+    "Vex",
+    "Ort",
+    "Gul"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 300,
+     "max": 385
+    }
+   ]
+  },
+  {
+   "name": "Delirium",
+   "rarity": "runeword",
+   "id": 20022,
+   "runes": [
+    "Lem",
+    "Ist",
+    "Io"
+   ]
+  },
+  {
+   "name": "Destruction",
+   "rarity": "runeword",
+   "id": 20025,
+   "runes": [
+    "Vex",
+    "Lo",
+    "Ber",
+    "Jah",
+    "Ko"
+   ]
+  },
+  {
+   "name": "Doom",
+   "rarity": "runeword",
+   "id": 20026,
+   "runes": [
+    "Hel",
+    "Ohm",
+    "Um",
+    "Lo",
+    "Cham"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 280,
+     "max": 320
+    },
+    {
+     "text": "-#% to Enemy Cold Resistance",
+     "min": 40,
+     "max": 60
+    }
+   ]
+  },
+  {
+   "name": "Dragon",
+   "rarity": "runeword",
+   "id": 20027,
+   "runes": [
+    "Sur",
+    "Lo",
+    "Sol"
+   ],
+   "ranges": [
+    {
+     "text": "+# to all Attributes",
+     "min": 3,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "name": "Dream",
+   "rarity": "runeword",
+   "id": 20029,
+   "runes": [
+    "Io",
+    "Jah",
+    "Pul"
+   ],
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 150,
+     "max": 220
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 5,
+     "max": 20
+    },
+    {
+     "text": "+#% Faster Hit Recovery",
+     "min": 20,
+     "max": 30
+    },
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 12,
+     "max": 25
+    }
+   ]
+  },
+  {
+   "name": "Duress",
+   "rarity": "runeword",
+   "id": 20030,
+   "runes": [
+    "Shael",
+    "Um",
+    "Thul"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 10,
+     "max": 20
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 150,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Edge",
+   "rarity": "runeword",
+   "id": 20031,
+   "runes": [
+    "Tir",
+    "Tal",
+    "Amn"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Damage to Demons",
+     "min": 320,
+     "max": 380
+    },
+    {
+     "text": "+# to all Attributes",
+     "min": 5,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "name": "Enigma",
+   "rarity": "runeword",
+   "id": 20033,
+   "runes": [
+    "Jah",
+    "Ith",
+    "Ber"
+   ],
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 750,
+     "max": 775
+    }
+   ]
+  },
+  {
+   "name": "Enlightenment",
+   "rarity": "runeword",
+   "id": 20034,
+   "runes": [
+    "Pul",
+    "Ral",
+    "Sol"
+   ]
+  },
+  {
+   "name": "Eternity",
+   "rarity": "runeword",
+   "id": 20036,
+   "runes": [
+    "Amn",
+    "Ber",
+    "Ist",
+    "Sol",
+    "Sur"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 260,
+     "max": 310
+    }
+   ]
+  },
+  {
+   "name": "Exile",
+   "rarity": "runeword",
+   "id": 20037,
+   "runes": [
+    "Vex",
+    "Ohm",
+    "Ist",
+    "Dol"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 220,
+     "max": 260
+    },
+    {
+     "text": "Level # Defiance Aura When Equipped",
+     "min": 13,
+     "max": 16
+    }
+   ]
+  },
+  {
+   "name": "Faith",
+   "rarity": "runeword",
+   "id": 20038,
+   "runes": [
+    "Ohm",
+    "Jah",
+    "Lem",
+    "Eld"
+   ],
+   "ranges": [
+    {
+     "text": "Level # Fanaticism Aura When Equipped",
+     "min": 12,
+     "max": 15
+    },
+    {
+     "text": "+# to All Skills",
+     "min": 1,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "name": "Famine",
+   "rarity": "runeword",
+   "id": 20039,
+   "runes": [
+    "Fal",
+    "Ohm",
+    "Ort",
+    "Jah"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 270,
+     "max": 320
+    }
+   ]
+  },
+  {
+   "name": "Flickering Flame",
+   "rarity": "runeword",
+   "id": 20040,
+   "runes": [
+    "Nef",
+    "Pul",
+    "Vex"
+   ],
+   "ranges": [
+    {
+     "text": "Level # Resist Fire Aura When Equipped",
+     "min": 4,
+     "max": 8
+    },
+    {
+     "text": "-#% to Enemy Fire Resistance",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "+# to Mana",
+     "min": 50,
+     "max": 75
+    }
+   ]
+  },
+  {
+   "name": "Fortitude",
+   "rarity": "runeword",
+   "id": 20041,
+   "runes": [
+    "El",
+    "Sol",
+    "Dol",
+    "Lo"
+   ],
+   "ranges": [
+    {
+     "text": "+# to Life (Based on Character Level)",
+     "min": 8,
+     "max": 12
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 25,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Fury",
+   "rarity": "runeword",
+   "id": 20044,
+   "runes": [
+    "Jah",
+    "Gul",
+    "Eth"
+   ]
+  },
+  {
+   "name": "Gloom",
+   "rarity": "runeword",
+   "id": 20045,
+   "runes": [
+    "Fal",
+    "Um",
+    "Pul"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 170,
+     "max": 230
+    }
+   ]
+  },
+  {
+   "name": "Grief",
+   "rarity": "runeword",
+   "id": 20047,
+   "runes": [
+    "Eth",
+    "Tir",
+    "Lo",
+    "Mal",
+    "Ral"
+   ],
+   "ranges": [
+    {
+     "text": "Damage +#",
+     "min": 340,
+     "max": 400
+    },
+    {
+     "text": "+#% Increased Attack Speed",
+     "min": 30,
+     "max": 40
+    },
+    {
+     "text": "-#% to Enemy Poison Resistance",
+     "min": 20,
+     "max": 25
+    },
+    {
+     "text": "+# Life after each Kill",
+     "min": 10,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Hand of Justice",
+   "rarity": "runeword",
+   "id": 20048,
+   "runes": [
+    "Sur",
+    "Cham",
+    "Amn",
+    "Lo"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 280,
+     "max": 330
+    }
+   ]
+  },
+  {
+   "name": "Harmony",
+   "rarity": "runeword",
+   "id": 20049,
+   "runes": [
+    "Tir",
+    "Ith",
+    "Sol",
+    "Ko"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 200,
+     "max": 275
+    },
+    {
+     "text": "+# to Valkyrie",
+     "min": 2,
+     "max": 6
+    }
+   ]
+  },
+  {
+   "name": "Heart of the Oak",
+   "rarity": "runeword",
+   "id": 20051,
+   "runes": [
+    "Ko",
+    "Vex",
+    "Pul",
+    "Thul"
+   ],
+   "ranges": [
+    {
+     "text": "All Resistances +#",
+     "min": 30,
+     "max": 40
+    }
+   ]
+  },
+  {
+   "name": "Holy Thunder",
+   "rarity": "runeword",
+   "id": 20054,
+   "runes": [
+    "Eth",
+    "Ral",
+    "Ort",
+    "Tal"
+   ]
+  },
+  {
+   "name": "Honor",
+   "rarity": "runeword",
+   "id": 20055,
+   "runes": [
+    "Amn",
+    "El",
+    "Ith",
+    "Tir",
+    "Sol"
+   ]
+  },
+  {
+   "name": "Ice",
+   "rarity": "runeword",
+   "id": 20059,
+   "runes": [
+    "Amn",
+    "Shael",
+    "Jah",
+    "Lo"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 140,
+     "max": 210
+    },
+    {
+     "text": "+#% to Cold Skill Damage",
+     "min": 25,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Infinity",
+   "rarity": "runeword",
+   "id": 20060,
+   "runes": [
+    "Ber",
+    "Mal",
+    "Ber",
+    "Ist"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 255,
+     "max": 325
+    },
+    {
+     "text": "-#% to Enemy Lightning Resistance",
+     "min": 45,
+     "max": 55
+    }
+   ]
+  },
+  {
+   "name": "Insight",
+   "rarity": "runeword",
+   "id": 20062,
+   "runes": [
+    "Ral",
+    "Tir",
+    "Tal",
+    "Sol"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 200,
+     "max": 260
+    },
+    {
+     "text": "#% Bonus to Attack Rating",
+     "min": 180,
+     "max": 250
+    },
+    {
+     "text": "+# to Critical Strike",
+     "min": 1,
+     "max": 6
+    },
+    {
+     "text": "Level # Meditation Aura When Equipped",
+     "min": 12,
+     "max": 17
+    }
+   ]
+  },
+  {
+   "name": "King's Grace",
+   "rarity": "runeword",
+   "id": 20065,
+   "runes": [
+    "Amn",
+    "Ral",
+    "Thul"
+   ]
+  },
+  {
+   "name": "Kingslayer",
+   "rarity": "runeword",
+   "id": 20066,
+   "runes": [
+    "Mal",
+    "Um",
+    "Gul",
+    "Fal"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 230,
+     "max": 270
+    }
+   ]
+  },
+  {
+   "name": "Last Wish",
+   "rarity": "runeword",
+   "id": 20069,
+   "runes": [
+    "Jah",
+    "Mal",
+    "Jah",
+    "Sur",
+    "Jah",
+    "Ber"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 330,
+     "max": 375
+    },
+    {
+     "text": "#% Chance of Crushing Blow",
+     "min": 40,
+     "max": 50
+    }
+   ]
+  },
+  {
+   "name": "Lawbringer",
+   "rarity": "runeword",
+   "id": 20071,
+   "runes": [
+    "Amn",
+    "Lem",
+    "Ko"
+   ],
+   "ranges": [
+    {
+     "text": "Level # Sanctuary Aura When Equipped",
+     "min": 16,
+     "max": 18
+    },
+    {
+     "text": "+# Defense vs. Missile",
+     "min": 200,
+     "max": 250
+    }
+   ]
+  },
+  {
+   "name": "Leaf",
+   "rarity": "runeword",
+   "id": 20072,
+   "runes": [
+    "Tir",
+    "Ral"
+   ]
+  },
+  {
+   "name": "Lionheart",
+   "rarity": "runeword",
+   "id": 20074,
+   "runes": [
+    "Hel",
+    "Lum",
+    "Fal"
+   ]
+  },
+  {
+   "name": "Lore",
+   "rarity": "runeword",
+   "id": 20075,
+   "runes": [
+    "Ort",
+    "Sol"
+   ]
+  },
+  {
+   "name": "Malice",
+   "rarity": "runeword",
+   "id": 20081,
+   "runes": [
+    "Ith",
+    "El",
+    "Eth"
+   ]
+  },
+  {
+   "name": "Melody",
+   "rarity": "runeword",
+   "id": 20082,
+   "runes": [
+    "Shael",
+    "Ko",
+    "Nef"
+   ]
+  },
+  {
+   "name": "Memory",
+   "rarity": "runeword",
+   "id": 20083,
+   "runes": [
+    "Lum",
+    "Io",
+    "Sol",
+    "Eth"
+   ]
+  },
+  {
+   "name": "Mist",
+   "rarity": "runeword",
+   "id": 20084,
+   "runes": [
+    "Cham",
+    "Shael",
+    "Gul",
+    "Thul",
+    "Ith"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 325,
+     "max": 375
+    },
+    {
+     "text": "Level # Concentration Aura When Equipped",
+     "min": 8,
+     "max": 12
+    }
+   ]
+  },
+  {
+   "name": "Myth",
+   "rarity": "runeword",
+   "id": 20087,
+   "runes": [
+    "Hel",
+    "Amn",
+    "Nef"
+   ]
+  },
+  {
+   "name": "Nadir",
+   "rarity": "runeword",
+   "id": 20088,
+   "runes": [
+    "Nef",
+    "Tir"
+   ]
+  },
+  {
+   "name": "Oath",
+   "rarity": "runeword",
+   "id": 20091,
+   "runes": [
+    "Shael",
+    "Pul",
+    "Mal",
+    "Lum"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 210,
+     "max": 340
+    },
+    {
+     "text": "+# Magic Absorb",
+     "min": 10,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Obedience",
+   "rarity": "runeword",
+   "id": 20092,
+   "runes": [
+    "Hel",
+    "Ko",
+    "Thul",
+    "Eth",
+    "Fal"
+   ],
+   "ranges": [
+    {
+     "text": "+# Defense",
+     "min": 200,
+     "max": 300
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 20,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Obsession",
+   "rarity": "runeword",
+   "id": 20094,
+   "runes": [
+    "Zod",
+    "Ist",
+    "Lem",
+    "Lum",
+    "Io",
+    "Nef"
+   ],
+   "ranges": [
+    {
+     "text": "All Resistances +#",
+     "min": 60,
+     "max": 70
+    },
+    {
+     "text": "Increase Maximum Life #%",
+     "min": 15,
+     "max": 25
+    },
+    {
+     "text": "Regenerate Mana #%",
+     "min": 15,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Passion",
+   "rarity": "runeword",
+   "id": 20095,
+   "runes": [
+    "Dol",
+    "Ort",
+    "Eld",
+    "Lem"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 160,
+     "max": 210
+    },
+    {
+     "text": "#% Bonus to Attack Rating",
+     "min": 50,
+     "max": 80
+    }
+   ]
+  },
+  {
+   "name": "Pattern",
+   "rarity": "runeword",
+   "id": 20097,
+   "runes": [
+    "Tal",
+    "Ort",
+    "Thul"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 40,
+     "max": 80
+    }
+   ]
+  },
+  {
+   "name": "Peace",
+   "rarity": "runeword",
+   "id": 20098,
+   "runes": [
+    "Shael",
+    "Thul",
+    "Amn"
+   ]
+  },
+  {
+   "name": "Voice of Reason",
+   "rarity": "runeword",
+   "id": 20099,
+   "runes": [
+    "Lem",
+    "Ko",
+    "El",
+    "Eld"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Damage to Demons",
+     "min": 220,
+     "max": 350
+    },
+    {
+     "text": "+#% Damage to Undead",
+     "min": 280,
+     "max": 300
+    }
+   ]
+  },
+  {
+   "name": "Phoenix",
+   "rarity": "runeword",
+   "id": 20103,
+   "runes": [
+    "Vex",
+    "Vex",
+    "Lo",
+    "Jah"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 350,
+     "max": 400
+    },
+    {
+     "text": "+# Defense vs. Missile",
+     "min": 350,
+     "max": 400
+    },
+    {
+     "text": "Level # Redemption Aura When Equipped",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "+# Fire Absorb",
+     "min": 15,
+     "max": 21
+    }
+   ]
+  },
+  {
+   "name": "Plague",
+   "rarity": "runeword",
+   "id": 20106,
+   "runes": [
+    "Cham",
+    "Shael",
+    "Um"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 220,
+     "max": 320
+    },
+    {
+     "text": "Level # Cleansing Aura When Equipped",
+     "min": 13,
+     "max": 17
+    },
+    {
+     "text": "+# to All Skills",
+     "min": 1,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "name": "Pride",
+   "rarity": "runeword",
+   "id": 20109,
+   "runes": [
+    "Cham",
+    "Sur",
+    "Io",
+    "Lo"
+   ],
+   "ranges": [
+    {
+     "text": "#% Bonus to Attack Rating",
+     "min": 260,
+     "max": 300
+    },
+    {
+     "text": "Level # Concentration Aura When Equipped",
+     "min": 16,
+     "max": 20
+    }
+   ]
+  },
+  {
+   "name": "Principle",
+   "rarity": "runeword",
+   "id": 20110,
+   "runes": [
+    "Ral",
+    "Gul",
+    "Eld"
+   ],
+   "ranges": [
+    {
+     "text": "+# to Life",
+     "min": 100,
+     "max": 150
+    }
+   ]
+  },
+  {
+   "name": "Prudence",
+   "rarity": "runeword",
+   "id": 20112,
+   "runes": [
+    "Mal",
+    "Tir"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 140,
+     "max": 170
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 25,
+     "max": 35
+    }
+   ]
+  },
+  {
+   "name": "Radiance",
+   "rarity": "runeword",
+   "id": 20116,
+   "runes": [
+    "Nef",
+    "Sol",
+    "Ith"
+   ]
+  },
+  {
+   "name": "Rain",
+   "rarity": "runeword",
+   "id": 20117,
+   "runes": [
+    "Ort",
+    "Mal",
+    "Ith"
+   ],
+   "ranges": [
+    {
+     "text": "+# to Mana",
+     "min": 100,
+     "max": 150
+    }
+   ]
+  },
+  {
+   "name": "Rhyme",
+   "rarity": "runeword",
+   "id": 20120,
+   "runes": [
+    "Shael",
+    "Eth"
+   ]
+  },
+  {
+   "name": "Rift",
+   "rarity": "runeword",
+   "id": 20121,
+   "runes": [
+    "Hel",
+    "Ko",
+    "Lem",
+    "Gul"
+   ],
+   "ranges": [
+    {
+     "text": "+# to all Attributes",
+     "min": 5,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "name": "Sanctuary",
+   "rarity": "runeword",
+   "id": 20122,
+   "runes": [
+    "Ko",
+    "Ko",
+    "Mal"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 130,
+     "max": 160
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 50,
+     "max": 70
+    }
+   ]
+  },
+  {
+   "name": "Silence",
+   "rarity": "runeword",
+   "id": 20126,
+   "runes": [
+    "Dol",
+    "Eld",
+    "Hel",
+    "Ist",
+    "Tir",
+    "Vex"
+   ]
+  },
+  {
+   "name": "Smoke",
+   "rarity": "runeword",
+   "id": 20128,
+   "runes": [
+    "Nef",
+    "Lum"
+   ]
+  },
+  {
+   "name": "Spirit",
+   "rarity": "runeword",
+   "id": 20130,
+   "runes": [
+    "Tal",
+    "Thul",
+    "Ort",
+    "Amn"
+   ],
+   "ranges": [
+    {
+     "text": "+# to Mana",
+     "min": 89,
+     "max": 112
+    },
+    {
+     "text": "+#% Faster Cast Rate",
+     "min": 25,
+     "max": 35
+    },
+    {
+     "text": "+# Magic Absorb",
+     "min": 3,
+     "max": 8
+    }
+   ]
+  },
+  {
+   "name": "Splendor",
+   "rarity": "runeword",
+   "id": 20131,
+   "runes": [
+    "Eth",
+    "Lum"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 60,
+     "max": 100
+    }
+   ]
+  },
+  {
+   "name": "Stealth",
+   "rarity": "runeword",
+   "id": 20133,
+   "runes": [
+    "Tal",
+    "Eth"
+   ]
+  },
+  {
+   "name": "Steel",
+   "rarity": "runeword",
+   "id": 20134,
+   "runes": [
+    "Tir",
+    "El"
+   ]
+  },
+  {
+   "name": "Stone",
+   "rarity": "runeword",
+   "id": 20137,
+   "runes": [
+    "Shael",
+    "Um",
+    "Pul",
+    "Lum"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 220,
+     "max": 260
+    }
+   ]
+  },
+  {
+   "name": "Strength",
+   "rarity": "runeword",
+   "id": 20139,
+   "runes": [
+    "Amn",
+    "Tir"
+   ]
+  },
+  {
+   "name": "Treachery",
+   "rarity": "runeword",
+   "id": 20148,
+   "runes": [
+    "Shael",
+    "Thul",
+    "Lem"
+   ]
+  },
+  {
+   "name": "Unbending Will",
+   "rarity": "runeword",
+   "id": 20151,
+   "runes": [
+    "Fal",
+    "Io",
+    "Ith",
+    "Eld",
+    "El",
+    "Hel"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Increased Attack Speed",
+     "min": 20,
+     "max": 30
+    },
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 300,
+     "max": 350
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 8,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "name": "Venom",
+   "rarity": "runeword",
+   "id": 20154,
+   "runes": [
+    "Tal",
+    "Dol",
+    "Mal"
+   ]
+  },
+  {
+   "name": "Void",
+   "rarity": "runeword",
+   "id": 20157,
+   "runes": [
+    "Thul",
+    "Zod",
+    "Ist"
+   ],
+   "ranges": [
+    {
+     "text": "+#% to Magic Skill Damage",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "+# to Abyss",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "text": "+# to all Attributes",
+     "min": 8,
+     "max": 12
+    }
+   ]
+  },
+  {
+   "name": "Wealth",
+   "rarity": "runeword",
+   "id": 20160,
+   "runes": [
+    "Lem",
+    "Ko",
+    "Tir"
+   ]
+  },
+  {
+   "name": "White",
+   "rarity": "runeword",
+   "id": 20162,
+   "runes": [
+    "Dol",
+    "Io"
+   ]
+  },
+  {
+   "name": "Wind",
+   "rarity": "runeword",
+   "id": 20163,
+   "runes": [
+    "Sur",
+    "El"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 120,
+     "max": 160
+    }
+   ]
+  },
+  {
+   "name": "Wisdom",
+   "rarity": "runeword",
+   "id": 20165,
+   "runes": [
+    "Pul",
+    "Ith",
+    "Eld"
+   ],
+   "ranges": [
+    {
+     "text": "#% Mana stolen per hit",
+     "min": 4,
+     "max": 8
+    },
+    {
+     "text": "#% Bonus to Attack Rating",
+     "min": 15,
+     "max": 25
+    }
+   ]
+  },
+  {
+   "name": "Wrath",
+   "rarity": "runeword",
+   "id": 20168,
+   "runes": [
+    "Pul",
+    "Lum",
+    "Ber",
+    "Mal"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Damage to Undead",
+     "min": 250,
+     "max": 300
+    }
+   ]
+  },
+  {
+   "name": "Zephyr",
+   "rarity": "runeword",
+   "id": 20170,
+   "runes": [
+    "Ort",
+    "Eth"
+   ]
+  },
+  {
+   "name": "Hysteria",
+   "rarity": "runeword",
+   "id": 20171,
+   "runes": [
+    "Shael",
+    "Ko",
+    "Eld"
+   ]
+  },
+  {
+   "name": "Mania",
+   "rarity": "runeword",
+   "id": 20172,
+   "runes": [
+    "Shael",
+    "Ko",
+    "Eld"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 180,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "name": "Mosaic",
+   "rarity": "runeword",
+   "id": 20173,
+   "runes": [
+    "Mal",
+    "Gul",
+    "Amn"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 200,
+     "max": 250
+    },
+    {
+     "text": "+#% to Fire Skill Damage",
+     "min": 8,
+     "max": 15
+    },
+    {
+     "text": "+#% to Cold Skill Damage",
+     "min": 8,
+     "max": 15
+    },
+    {
+     "text": "+#% to Lightning Skill Damage",
+     "min": 8,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Metamorphosis",
+   "rarity": "runeword",
+   "id": 20174,
+   "runes": [
+    "Io",
+    "Cham",
+    "Fal"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 50,
+     "max": 80
+    }
+   ]
+  },
+  {
+   "name": "Ground",
+   "rarity": "runeword",
+   "id": 20175,
+   "runes": [
+    "Shael",
+    "Io",
+    "Ort"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 75,
+     "max": 100
+    },
+    {
+     "text": "Lightning Resist +#%",
+     "min": 10,
+     "max": 30
+    },
+    {
+     "text": "Lightning Absorb +#%",
+     "min": 10,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Temper",
+   "rarity": "runeword",
+   "id": 20176,
+   "runes": [
+    "Shael",
+    "Io",
+    "Ral"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 75,
+     "max": 100
+    },
+    {
+     "text": "Fire Resist +#%",
+     "min": 10,
+     "max": 30
+    },
+    {
+     "text": "Fire Absorb +#%",
+     "min": 10,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Hearth",
+   "rarity": "runeword",
+   "id": 20177,
+   "runes": [
+    "Shael",
+    "Io",
+    "Thul"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 75,
+     "max": 100
+    },
+    {
+     "text": "Cold Resist +#%",
+     "min": 10,
+     "max": 30
+    },
+    {
+     "text": "Cold Absorb +#%",
+     "min": 10,
+     "max": 15
+    }
+   ]
+  },
+  {
+   "name": "Cure",
+   "rarity": "runeword",
+   "id": 20178,
+   "runes": [
+    "Shael",
+    "Io",
+    "Tal"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 75,
+     "max": 100
+    },
+    {
+     "text": "Poison Resist +#%",
+     "min": 10,
+     "max": 30
+    }
+   ]
+  },
+  {
+   "name": "Bulwark",
+   "rarity": "runeword",
+   "id": 20179,
+   "runes": [
+    "Shael",
+    "Io",
+    "Sol"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 75,
+     "max": 100
+    },
+    {
+     "text": "Physical Damage Received Reduced by #%",
+     "min": 10,
+     "max": 15
+    },
+    {
+     "text": "#% Life stolen per hit",
+     "min": 4,
+     "max": 6
+    }
+   ]
+  },
+  {
+   "name": "Coven",
+   "rarity": "runeword",
+   "id": 20180,
+   "runes": [
+    "Ist",
+    "Ral",
+    "Io"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 30,
+     "max": 50
+    },
+    {
+     "text": "#% Better Chance of Getting Magic Items",
+     "min": 1,
+     "max": 15
+    },
+    {
+     "text": "+# Life after each Kill",
+     "min": 1,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "name": "Vigilance",
+   "rarity": "runeword",
+   "id": 20181,
+   "runes": [
+    "Dol",
+    "Gul"
+   ],
+   "ranges": [
+    {
+     "text": "+# to Life",
+     "min": 20,
+     "max": 40
+    },
+    {
+     "text": "+# to Mana",
+     "min": 20,
+     "max": 40
+    },
+    {
+     "text": "All Resistances +#",
+     "min": 25,
+     "max": 35
+    },
+    {
+     "text": "+#% Enhanced Defense",
+     "min": 75,
+     "max": 100
+    }
+   ]
+  },
+  {
+   "name": "Ritual",
+   "rarity": "runeword",
+   "id": 20182,
+   "runes": [
+    "Amn",
+    "Shael",
+    "Ohm"
+   ],
+   "ranges": [
+    {
+     "text": "+#% Enhanced Damage",
+     "min": 200,
+     "max": 270
+    },
+    {
+     "text": "+#% Damage to Demons",
+     "min": 150,
+     "max": 250
+    },
+    {
+     "text": "#% Bonus to Attack Rating",
+     "min": 200,
+     "max": 260
+    },
+    {
+     "text": "+# Life after each Kill",
+     "min": 3,
+     "max": 5
+    }
+   ]
+  },
+  {
+   "name": "El Rune",
+   "rarity": "rune",
+   "code": "r01"
+  },
+  {
+   "name": "Eld Rune",
+   "rarity": "rune",
+   "code": "r02"
+  },
+  {
+   "name": "Tir Rune",
+   "rarity": "rune",
+   "code": "r03"
+  },
+  {
+   "name": "Nef Rune",
+   "rarity": "rune",
+   "code": "r04"
+  },
+  {
+   "name": "Eth Rune",
+   "rarity": "rune",
+   "code": "r05"
+  },
+  {
+   "name": "Ith Rune",
+   "rarity": "rune",
+   "code": "r06"
+  },
+  {
+   "name": "Tal Rune",
+   "rarity": "rune",
+   "code": "r07"
+  },
+  {
+   "name": "Ral Rune",
+   "rarity": "rune",
+   "code": "r08"
+  },
+  {
+   "name": "Ort Rune",
+   "rarity": "rune",
+   "code": "r09"
+  },
+  {
+   "name": "Thul Rune",
+   "rarity": "rune",
+   "code": "r10"
+  },
+  {
+   "name": "Amn Rune",
+   "rarity": "rune",
+   "code": "r11"
+  },
+  {
+   "name": "Sol Rune",
+   "rarity": "rune",
+   "code": "r12"
+  },
+  {
+   "name": "Shael Rune",
+   "rarity": "rune",
+   "code": "r13"
+  },
+  {
+   "name": "Dol Rune",
+   "rarity": "rune",
+   "code": "r14"
+  },
+  {
+   "name": "Hel Rune",
+   "rarity": "rune",
+   "code": "r15"
+  },
+  {
+   "name": "Io Rune",
+   "rarity": "rune",
+   "code": "r16"
+  },
+  {
+   "name": "Lum Rune",
+   "rarity": "rune",
+   "code": "r17"
+  },
+  {
+   "name": "Ko Rune",
+   "rarity": "rune",
+   "code": "r18"
+  },
+  {
+   "name": "Fal Rune",
+   "rarity": "rune",
+   "code": "r19"
+  },
+  {
+   "name": "Lem Rune",
+   "rarity": "rune",
+   "code": "r20"
+  },
+  {
+   "name": "Pul Rune",
+   "rarity": "rune",
+   "code": "r21"
+  },
+  {
+   "name": "Um Rune",
+   "rarity": "rune",
+   "code": "r22"
+  },
+  {
+   "name": "Mal Rune",
+   "rarity": "rune",
+   "code": "r23"
+  },
+  {
+   "name": "Ist Rune",
+   "rarity": "rune",
+   "code": "r24"
+  },
+  {
+   "name": "Gul Rune",
+   "rarity": "rune",
+   "code": "r25"
+  },
+  {
+   "name": "Vex Rune",
+   "rarity": "rune",
+   "code": "r26"
+  },
+  {
+   "name": "Ohm Rune",
+   "rarity": "rune",
+   "code": "r27"
+  },
+  {
+   "name": "Lo Rune",
+   "rarity": "rune",
+   "code": "r28"
+  },
+  {
+   "name": "Sur Rune",
+   "rarity": "rune",
+   "code": "r29"
+  },
+  {
+   "name": "Ber Rune",
+   "rarity": "rune",
+   "code": "r30"
+  },
+  {
+   "name": "Jah Rune",
+   "rarity": "rune",
+   "code": "r31"
+  },
+  {
+   "name": "Cham Rune",
+   "rarity": "rune",
+   "code": "r32"
+  },
+  {
+   "name": "Zod Rune",
+   "rarity": "rune",
+   "code": "r33"
+  }
+ ]
+}

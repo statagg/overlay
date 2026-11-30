@@ -1,0 +1,156 @@
+@font-face { font-family: 'Manrope'; font-style: normal; font-weight: 200 800; font-display: block;
+  src: url(../fonts/Manrope-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Manrope'; font-style: normal; font-weight: 200 800; font-display: block;
+  src: url(../fonts/Manrope-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 100 900; font-display: block;
+  src: url(../fonts/Inter-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 100 900; font-display: block;
+  src: url(../fonts/Inter-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: 'Inter'; font-style: italic; font-weight: 100 900; font-display: block;
+  src: url(../fonts/Inter-italic-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Inter'; font-style: italic; font-weight: 100 900; font-display: block;
+  src: url(../fonts/Inter-italic-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 400; font-display: block;
+  src: url(../fonts/IBMPlexMono-400-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 400; font-display: block;
+  src: url(../fonts/IBMPlexMono-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 600; font-display: block;
+  src: url(../fonts/IBMPlexMono-600-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 600; font-display: block;
+  src: url(../fonts/IBMPlexMono-600-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+body[data-skin="obsidian"] {
+  --pad: 16px;
+  --radius: 10px;
+  --card-bg: rgba(11,13,18,.88);
+  --frame: rgba(255,255,255,.08);
+  --grip-hover: linear-gradient(rgba(90,216,255,.07), rgba(90,216,255,0));
+  --popup-bg: rgba(17,20,27,.98);
+  --popup-radius: 8px;
+  --roll-lo: #ff6b6b; --roll-mid: #ffb347; --roll-hi: #00ff00;
+  font-family: 'Inter', system-ui, sans-serif; color: #e6e9ef; line-height: 1.45;
+
+  .card { box-shadow: inset 0 1px 0 rgba(255,255,255,.06); }
+
+  .btn { border: 1px solid rgba(255,255,255,.1); border-radius: 6px; background: rgba(255,255,255,.04);
+    color: #c9d1dc; font: 600 10px/1 'IBM Plex Mono', monospace; }
+  .btn.on { background: rgba(90,216,255,.16); border-color: rgba(90,216,255,.5); color: #5ad8ff; }
+
+  .tab { border: 1px solid rgba(255,255,255,.1); border-radius: 6px; background: rgba(255,255,255,.04);
+    color: #c9d1dc; font: 600 12px/1 'Inter', sans-serif; }
+  .tab.on { background: rgba(90,216,255,.16); border-color: rgba(90,216,255,.5); color: #5ad8ff; }
+  .btn.disabled, .tab.disabled { color: #555d6a; background: rgba(255,255,255,.02); }
+
+  .menu { border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,.45); font: 400 12.5px/1.2 'Inter', sans-serif; color: #e6e9ef; }
+  .mi { border-radius: 6px; }
+  .mi .mg { color: #c9d1dc; font: 600 10px/1 'IBM Plex Mono', monospace; }
+  .mi:not(.disabled):hover { background: rgba(255,255,255,.06); }
+  .mi.on .mg, .mi .mc { color: #5ad8ff; }
+  .mi.disabled, .mi.disabled .mg { color: #555d6a; }
+
+  .name { padding-left: 12px; border-left: 3px solid currentColor; font-family: 'Manrope', sans-serif; font-weight: 700;
+    font-size: calc(20px * var(--s)); line-height: 1.15; letter-spacing: -.01em; color: #e6e9ef; }
+  .name.unique { color: #d4b86a; } .name.set { color: #3ddc84; } .name.rare { color: #ffe66d; }
+  .name.magic { color: #7f8cff; } .name.craft { color: #ffb347; } .name.wiki-title { color: #5ad8ff; }
+  .name + * { margin-top: calc(8px * var(--s)); }
+  &[data-mode="item"] .panel { padding-top: 12px; }
+  &[data-mode="item"] .name { line-height: 1.1; }
+  .name + .scroll { margin-top: calc(4px * var(--s)); }
+  .sub, .mut { color: #8a93a3; }
+  .b { font-weight: 600; color: #ffffff; }
+  .h { font-family: 'Manrope', sans-serif; font-weight: 700; color: #e6e9ef; font-size: calc(11px * var(--s));
+    text-transform: uppercase; letter-spacing: .08em; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .conf { text-transform: none; letter-spacing: 0; font-weight: 400; font-family: 'Inter', sans-serif;
+    font-size: calc(12px * var(--s)); color: #8a93a3; display: inline-flex; align-items: center; gap: 8px; }
+  .tnote { font-family: 'Inter', sans-serif; font-size: calc(12px * var(--s)); color: #8a93a3; }
+  .meter { display: inline-flex; gap: 3px; }
+  .meter i { width: 12px; height: 6px; border-radius: 2px; background: rgba(255,255,255,.12); }
+  .meter i.on { background: #5ad8ff; }
+
+  .sec { display: flex; flex-direction: column; gap: calc(3px * var(--s)); padding: calc(8px * var(--s)) calc(10px * var(--s));
+    background: rgba(255,255,255,.03); border-radius: 8px; }
+  .sec.stats { background: none; padding: 0; }
+  .flow > :is(.basics, .sec), .flow > .sec + * { margin-top: calc(8px * var(--s)); }
+  .flow > .meta { margin-top: 0; }
+  .flow > .meta + .stats { margin-top: calc(6px * var(--s)); }
+  .rule { height: 1px; background: rgba(255,255,255,.08); margin-top: calc(8px * var(--s)); }
+  .rule + * { margin-top: calc(6px * var(--s)); }
+
+  .t-muted { color: #8a93a3; } .t-gold { color: #d4b86a; } .t-good { color: #3ddc84; }
+  .t-error { color: #ff6b6b; } .t-stat { color: #8d9bff; } .t-range { color: #5ad8ff; } .t-low { color: #ff6b6b; }
+  .t-unique { color: #d4b86a; } .t-rune { color: #ffb347; }
+  .txt { color: #e6e9ef; }
+  .lbls { color: #8d9bff; }
+  .ico { width: calc(16px * var(--s)); height: calc(16px * var(--s)); object-fit: contain; vertical-align: middle;
+    margin: -.15em 3px 0 0; }
+
+  .stat { color: #8d9bff; display: block; }
+  :is(.stat, .basics) .n { font-family: 'IBM Plex Mono', monospace; font-weight: 600; }
+  .rng { float: right; margin-left: 0; padding-left: 8px; color: #8a93a3; font-family: 'IBM Plex Mono', monospace; font-size: .9em; }
+  .note { margin-left: 8px; }
+  .bar { display: block; clear: both; height: 2px; background: rgba(255,255,255,.1); border-radius: 1px; margin: 4px 0 2px; position: relative; }
+  .bar::after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: var(--p); min-width: 3px; border-radius: 1px; background: #5ad8ff; }
+  :is(.stat, .basics):is(.lo, .mid, .max) .bar::after { background: var(--roll-bar); }
+  .bar.band::before { content: ""; position: absolute; left: var(--from); top: -1px; bottom: -1px; width: calc(var(--to) - var(--from));
+    min-width: 2px; border-radius: 1px; background: rgba(255,255,255,.28); }
+
+  .row { display: flex; align-items: center; flex-wrap: wrap; min-height: calc(18px * var(--s)); }
+  .pcs { display: inline-flex; align-items: center; gap: 2px; margin-left: auto; font-family: 'IBM Plex Mono', monospace; }
+  .pcs .b { font-weight: 600; color: #ffffff; }
+  .row.two { display: block; text-align: right; }
+  .row.two .pcs { display: inline; }
+  .market > .row.k-price:not(.two) > .pcs { margin-left: 0; }
+
+  .trow { display: flex; align-items: baseline; min-height: calc(18px * var(--s)); }
+  .date { flex: none; width: calc(44px * var(--s)); font-family: 'IBM Plex Mono', monospace; font-size: .9em; color: #8a93a3; }
+  .price { color: #ffffff; font-weight: 600; font-family: 'IBM Plex Mono', monospace; }
+  .price .b { font-weight: 600; color: #ffffff; }
+  .price > .r:not(:last-child, .head) { margin-right: 2px; }
+  .others { color: #8a93a3; margin-left: 6px; }
+  .sold { color: #3ddc84; margin-left: 8px; }
+  .vals { color: #8d9bff; margin-left: 8px; font-family: 'IBM Plex Mono', monospace; }
+  .q { color: #8a93a3; }
+  .relist { color: #8a93a3; margin-left: 6px; }
+  .trow > .up { margin-left: 6px; }
+
+  .panel.mini { padding: 12px 16px; gap: 10px; font-family: 'Manrope', sans-serif; font-weight: 600; color: #e6e9ef; }
+  .foot, .stz > .ntz { color: #8a93a3; font-size: calc(10px * var(--s)); }
+  .spin { width: calc(12px * var(--s)); height: calc(12px * var(--s)); border: 2px solid rgba(255,255,255,.12); border-top-color: #5ad8ff;
+    border-radius: 50%; animation: rot 1s linear infinite; flex: none; box-sizing: border-box; }
+  .mini .spin { width: 24px; height: 24px; }
+
+  .wh { font-family: 'Manrope', sans-serif; font-weight: 700; color: #e6e9ef; font-size: calc(11px * var(--s));
+    text-transform: uppercase; letter-spacing: .08em; }
+  .wt { font-family: 'Manrope', sans-serif; font-weight: 700; color: #e6e9ef; }
+  table.grid { font-variant-numeric: tabular-nums; }
+  table.grid th { font-weight: 600; color: #8a93a3; border-bottom: 1px solid rgba(255,255,255,.08); }
+  table.grid td { font-weight: 400; }
+  table.grid tr:nth-child(even) td { background: rgba(255,255,255,.03); }
+  .recipe .b { color: #ffffff; }
+  .obar { height: calc(4px * var(--s)); background: rgba(255,255,255,.1); border-radius: 2px; }
+  .obar i { background: #5ad8ff; border-radius: 2px; }
+  .op { font-family: 'IBM Plex Mono', monospace; font-weight: 600; color: #ffffff; }
+
+  .picker .arrow { color: #8a93a3; margin-left: 6px; }
+  .bases { box-shadow: 0 8px 24px rgba(0,0,0,.45); }
+  .bcol .mut.small { font-family: 'Manrope', sans-serif; font-weight: 700; }
+}
+
+body[data-skin="obsidian"] { --pb-gold: #d4b86a; --pb-ink: #e6e9ef; --pb-mute: #8a93a3; }
+body[data-skin="obsidian"] .pb-track { height: 2px; background: rgba(255,255,255,.1); }
+body[data-skin="obsidian"] .pb-box { top: calc(10px * var(--s)); height: calc(6px * var(--s)); border: 0; border-radius: 2px; background: rgba(255,255,255,.22); }
+body[data-skin="obsidian"] .pb-tick { width: 2px; background: #5ad8ff; box-shadow: 0 0 6px rgba(90,216,255,.6); }

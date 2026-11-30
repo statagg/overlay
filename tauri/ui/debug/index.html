@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stata.gg Overlay log</title>
+<style>
+:root {
+  --bg: #121417;
+  --bar: #1b1e23;
+  --line: #2a2e35;
+  --text: #c9ced6;
+  --dim: #6c7380;
+  --accent: #5aa9ff;
+  --warn: #e5b350;
+  --err: #ff6b6b;
+  color-scheme: dark;
+}
+html, body { background: var(--bg); }
+#loading {
+  position: fixed; inset: 0; z-index: 10;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--bg);
+}
+#loading div {
+  width: 28px; height: 28px; border-radius: 50%;
+  border: 3px solid var(--line); border-top-color: var(--accent);
+  animation: spin .8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+</style>
+<link rel="stylesheet" href="debug.css">
+</head>
+<body>
+<div id="loading" role="status" aria-label="Loading"><div></div></div>
+<script>setTimeout(() => document.getElementById('loading')?.remove(), 10000);</script>
+<nav id="tabs">
+  <button data-tab="log" class="on">Log</button>
+  <button data-tab="settings">Settings</button>
+</nav>
+<section id="tab-log" class="tab">
+  <header>
+    <div class="bar">
+      <input id="filter" type="search" placeholder="Filter (text, case ignored)" spellcheck="false" autocomplete="off">
+      <button id="copy" title="Copy the lines shown">Copy</button>
+      <button id="clear" title="Clear the view; the log file keeps everything">Clear view</button>
+      <button id="open" title="Open logs\stata-overlay.log">Open log file</button>
+    </div>
+    <div class="bar" id="tags"></div>
+  </header>
+  <main id="log"></main>
+  <button id="follow" hidden>Paused: new lines below. Follow</button>
+</section>
+<section id="tab-settings" class="tab" hidden>
+  <div class="settings">
+    <h2>Hotkeys</h2>
+    <p class="dim">They act while Diablo II: Resurrected is the active window, and the game doesn't get them
+      then; Close acts on any window but is kept from the game only when it closed something.
+      Record, then press the new combination. Saved to <code id="path"></code>; the overlay takes
+      them up within a few seconds.</p>
+    <div id="notes"></div>
+    <table id="keys">
+      <thead><tr><th>Action</th><th>What it does</th><th>Keys</th><th></th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <div class="bar">
+      <button id="reset-all" title="Every action back to its default (saved with Save)">Reset all</button>
+      <button id="save" class="primary">Save</button>
+      <span id="saved" class="dim"></span>
+    </div>
+    <h2>Captures</h2>
+    <label class="switch"><input id="save-captures" type="checkbox" checked> Save tooltip captures</label>
+    <p class="dim">Each item's tooltip, as a picture, in the <code>captures</code> folder beside the
+      overlay: attach a few to a bug report. Only the newest <span id="captures-kept">500</span> are
+      kept, older ones are deleted. Saved at once; the overlay takes it up within a few seconds.
+      <span id="captures-saved"></span></p>
+    <h2>Realm</h2>
+    <div class="bar realms" id="realms"></div>
+    <p class="dim">Where the panel's price is asked for: the realm your character plays in. Season 16
+      is the current softcore ladder. Saved at once; the overlay takes it up within a few seconds, for the
+      next item. <span id="realm-saved"></span></p>
+    <div class="bar">
+      <button id="logs-folder" title="Open the logs folder in Explorer">Open logs folder</button>
+    </div>
+  </div>
+</section>
+<script src="debug.js"></script>
+</body>
+</html>

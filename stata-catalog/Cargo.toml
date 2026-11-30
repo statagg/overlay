@@ -1,0 +1,12 @@
+[package]
+name = "stata-catalog"
+version = "0.1.0"
+edition = "2024"
+license = "AGPL-3.0-only"
+description = "stata.gg's catalog in the overlay: parses the catalog and matches tooltip lines to its templates as the server does"
+
+[dependencies]
+indexmap = { version = "2", features = ["serde"] }
+regex = "1.13.1"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

@@ -1,0 +1,64 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--text);
+  font: 12.5px/1.45 "Cascadia Mono", Consolas, "Courier New", monospace;
+}
+header { background: var(--bar); border-bottom: 1px solid var(--line); padding: 6px 8px; }
+.bar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.bar + .bar { margin-top: 6px; }
+input, button { font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 4px; }
+input { flex: 1; min-width: 160px; padding: 4px 8px; }
+input:focus { outline: none; border-color: var(--accent); }
+button { padding: 3px 10px; cursor: pointer; }
+button:hover { border-color: var(--dim); }
+#tags button { padding: 1px 8px; color: var(--dim); }
+#tags button.on { color: var(--bg); background: var(--accent); border-color: var(--accent); }
+main { flex: 1; overflow: auto; padding: 4px 0; }
+.row { padding: 0 8px; white-space: pre-wrap; word-break: break-word; }
+.row:hover { background: #1a1d22; }
+.row .t { color: var(--dim); margin-right: 1ch; user-select: none; }
+.row.warn { color: var(--warn); }
+.row.error { color: var(--err); }
+.row.mark { color: var(--accent); margin: 4px 0; }
+.row[hidden] { display: none; }
+#follow {
+  position: fixed; right: 16px; bottom: 12px;
+  background: var(--accent); color: var(--bg); border: none; font-weight: 600;
+}
+
+#tabs { display: flex; gap: 2px; background: var(--bar); padding: 6px 8px 0; border-bottom: 1px solid var(--line); }
+#tabs button { border-radius: 4px 4px 0 0; border-bottom: none; color: var(--dim); }
+#tabs button.on { color: var(--text); background: var(--bg); border-color: var(--line); }
+.tab { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.tab[hidden] { display: none; }
+
+.settings { flex: 1; min-height: 0; overflow: auto; padding: 8px 16px 16px; max-width: 1000px; }
+.settings h2 { font-size: 14px; margin: 6px 0; }
+.dim { color: var(--dim); }
+code { color: var(--text); }
+#notes p { color: var(--warn); margin: 4px 0; }
+#keys { border-collapse: collapse; width: 100%; margin: 10px 0; }
+#keys th { text-align: left; color: var(--dim); font-weight: normal; border-bottom: 1px solid var(--line); padding: 4px 8px; }
+#keys td { padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+#keys td.name { white-space: nowrap; }
+#keys td.what { color: var(--dim); }
+#keys td.keys { white-space: nowrap; min-width: 16ch; }
+#keys td.buttons { white-space: nowrap; text-align: right; }
+#keys td.buttons button + button { margin-left: 4px; }
+.combo { display: inline-block; padding: 1px 8px; border: 1px solid var(--line); border-radius: 4px; background: var(--bar); }
+.combo.changed { border-color: var(--accent); }
+tr.recording .combo { border-color: var(--warn); color: var(--warn); }
+.problem { font-size: 11.5px; margin-top: 4px; white-space: normal; }
+.problem.warn { color: var(--warn); }
+.problem.block { color: var(--err); }
+.switch { display: inline-flex; align-items: center; gap: 6px; margin: 6px 0 2px; cursor: pointer; }
+.settings h2 + .switch { margin-top: 0; }
+.realms .switch { margin: 0 12px 0 0; }
+.realms input { flex: none; min-width: 0; }
+.settings .bar + h2 { margin-top: 18px; }
+button.primary { color: var(--bg); background: var(--accent); border-color: var(--accent); font-weight: 600; }
+button:disabled { opacity: .45; cursor: default; }

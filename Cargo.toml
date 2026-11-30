@@ -1,0 +1,46 @@
+[workspace]
+members = [".", "tauri", "stata-client", "stata-catalog", "pixel-match"]
+default-members = [".", "tauri"]
+
+[package]
+name = "bazar-core"
+version = "0.1.0"
+edition = "2024"
+license = "AGPL-3.0-only"
+
+[dependencies]
+rdev = "0.5.3"
+screenshots = "0.8.10"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+reqwest = { version = "0.12", default-features = false }
+tokio = { version = "1", features = ["full"] }
+image = "0.24.9"
+chrono = "0.4"
+windows-sys = { version = "0.61.2", features = [
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_Foundation",
+    "Win32_System_Console",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_Threading",
+    "Win32_UI_Shell",
+    "Win32_System_Com",
+    "Win32_UI_Input_KeyboardAndMouse",
+] }
+ort = "2.0.0-rc.12"
+regex = "1.13.1"
+stata-client = { path = "stata-client" }
+stata-catalog = { path = "stata-catalog" }
+pixel-match = { path = "pixel-match" }
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.dev.package.stata-client]
+opt-level = 3
+
+[profile.dev.package.stata-catalog]
+opt-level = 3
+
+[profile.dev.package.pixel-match]
+opt-level = 3

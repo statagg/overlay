@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="180 60 280 420" role="img" aria-label="stata.gg">
+  <defs>
+    <linearGradient id="grad" x1="0" y1="70" x2="0" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#08A646"/>
+      <stop offset="12%" stop-color="#20A243"/>
+      <stop offset="23%" stop-color="#51AE38"/>
+      <stop offset="34%" stop-color="#8FB62B"/>
+      <stop offset="45%" stop-color="#C9BA17"/>
+      <stop offset="55%" stop-color="#ECB50F"/>
+      <stop offset="66%" stop-color="#E99616"/>
+      <stop offset="76%" stop-color="#D66721"/>
+      <stop offset="87%" stop-color="#C23524"/>
+      <stop offset="100%" stop-color="#B41C28"/>
+    </linearGradient>
+  </defs>
+  <polygon points="205,185 244,146 245,322 205,284" fill="url(#grad)"/>
+  <polygon points="269,123 307,123 307,320 269,353" fill="url(#grad)"/>
+  <polygon points="332,73 370,73 370,244 332,281" fill="url(#grad)"/>
+  <polygon points="394,144 433,144 433,210 394,210" fill="url(#grad)"/>
+  <polygon points="205,388 245,388 245,454 205,454" fill="url(#grad)"/>
+  <polygon points="269,396 307,359 307,454 269,454" fill="url(#grad)"/>
+  <polygon points="332,322 370,288 370,454 332,454" fill="url(#grad)"/>
+  <polygon points="394,267 433,305 433,411 394,448" fill="url(#grad)"/>
+</svg>

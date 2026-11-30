@@ -1,0 +1,12 @@
+/target
+tauri/gen
+stata-token.bin
+stata-token.partial
+logs/
+captures/
+stata-queue/
+looks-cache/
+overlay_settings.json
+tz-shown.json
+data/icons/
+.env
