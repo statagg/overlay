@@ -1454,7 +1454,7 @@ fn read_lines(
         };
         if fixed {
             in_header = false;
-        } else if in_header || is_header(line) || stash_hints().is_match(line) {
+        } else if in_header || is_header(line) || stash_hints().is_match(line) || !has_letter(line) {
             continue;
         } else if names_end_stats && !item.stats.is_empty() && lexicon::is_name(line) {
             break;
@@ -1464,7 +1464,7 @@ fn read_lines(
     }
     if in_header {
         item.stats = (lines.iter())
-            .filter(|l| !is_header(l) && !stash_hints().is_match(l))
+            .filter(|l| !is_header(l) && !stash_hints().is_match(l) && has_letter(l))
             .cloned()
             .collect();
     }
@@ -1474,6 +1474,10 @@ fn read_lines(
             *stat = cased;
         }
     }
+}
+
+fn has_letter(line: &str) -> bool {
+    line.bytes().any(|b| b.is_ascii_alphabetic())
 }
 
 fn read_tooltip(reader: &mut LineReader, img: &RgbaImage) -> Result<Vec<ReadLine>, Box<dyn Error>> {

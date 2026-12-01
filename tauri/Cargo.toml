@@ -1,6 +1,6 @@
 [package]
 name = "stata-overlay"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 license = "AGPL-3.0-only"
 description = "The Stata.gg overlay, version 0.1, its panel an HTML/CSS/JS page in eight skins, started with `cargo run -p stata-overlay` at the workspace root"

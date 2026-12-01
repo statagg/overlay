@@ -82,13 +82,41 @@ pub fn is_name(line: &str) -> bool {
 }
 
 fn is_rare_name(line: &str) -> bool {
-    static WORDS: OnceLock<(HashSet<String>, HashSet<String>)> = OnceLock::new();
-    let (prefixes, suffixes) = WORDS.get_or_init(|| {
-        let upper = |words: &[String]| words.iter().map(|w| w.to_uppercase()).collect();
-        (upper(&lexicon().rare_prefixes), upper(&lexicon().rare_suffixes))
-    });
+    let (prefixes, suffixes) = rare_words();
     line.split_once(' ')
         .is_some_and(|(prefix, suffix)| prefixes.contains(prefix) && suffixes.contains(suffix))
+}
+
+fn rare_words() -> &'static (HashSet<String>, HashSet<String>) {
+    static WORDS: OnceLock<(HashSet<String>, HashSet<String>)> = OnceLock::new();
+    WORDS.get_or_init(|| {
+        let upper = |words: &[String]| words.iter().map(|w| w.to_uppercase()).collect();
+        (upper(&lexicon().rare_prefixes), upper(&lexicon().rare_suffixes))
+    })
+}
+
+fn near_rare_name(line: &str) -> Option<String> {
+    let (prefixes, suffixes) = rare_words();
+    let (prefix, suffix) = line.split_once(' ')?;
+    if suffix.contains(' ') {
+        return None;
+    }
+    let only_near = |word: &str, words: &HashSet<String>| {
+        let mut near = words
+            .iter()
+            .filter(|w| bounded_distance(word.as_bytes(), w.as_bytes(), 1).is_some());
+        match (near.next(), near.next()) {
+            (Some(one), None) => Some(one.clone()),
+            _ => None,
+        }
+    };
+    if prefixes.contains(prefix) {
+        only_near(suffix, suffixes).map(|suffix| format!("{} {}", prefix, suffix))
+    } else if suffixes.contains(suffix) {
+        only_near(prefix, prefixes).map(|prefix| format!("{} {}", prefix, suffix))
+    } else {
+        None
+    }
 }
 
 pub fn display(line: &str) -> Option<String> {
@@ -150,7 +178,7 @@ pub fn snap(line: &str) -> String {
         {
             fill(&entry.text, &numbers)
         }
-        _ => line.to_string(),
+        _ => near_rare_name(line).unwrap_or_else(|| line.to_string()),
     }
 }
 

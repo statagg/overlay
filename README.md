@@ -236,7 +236,7 @@ It does not hold your sign-in, the sign-in code, or the sign-in links.
 <summary><b>Exactly what is sent to stata.gg</b></summary>
 
 Nothing is sent until you sign in. Every request carries the overlay's name and version
-(`User-Agent: stata-overlay/0.1.0 (windows)`), and after sign-in your sign-in token. The realm is always the
+(`User-Agent: stata-overlay/0.1.1 (windows)`), and after sign-in your sign-in token. The realm is always the
 one you picked in the tray: `mode`, `ladder` and `game` (which is `rotw`).
 
 **Signing in**
