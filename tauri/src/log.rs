@@ -17,6 +17,13 @@ use windows_sys::Win32::System::Console::{
     STD_OUTPUT_HANDLE, SetStdHandle, WriteConsoleW,
 };
 use windows_sys::Win32::System::Pipes::CreatePipe;
+#[cfg(target_arch = "x86_64")]
+use windows_sys::{
+    Wdk::System::Threading::{NtQueryInformationProcess, ProcessBasicInformation},
+    Win32::System::Threading::{
+        GetCurrentProcess, GetStartupInfoW, PROCESS_BASIC_INFORMATION, STARTUPINFOW,
+    },
+};
 
 pub const LOG_DIR: &str = "logs";
 pub const LOG_FILE: &str = r"logs\stata-overlay.log";
@@ -53,13 +60,16 @@ pub fn start(tee: Tee, to_file: bool) {
     let (file, appended) = if to_file { open_log(Path::new(LOG_DIR)) } else { (None, false) };
     let written = (file.as_ref()).and_then(|file| file.metadata().ok()).map_or(0, |meta| meta.len());
     *lock(&SINK) = Sink { file, tee, written };
+    #[cfg(target_arch = "x86_64")]
+    clear_shell_data();
     for (id, err) in [(STD_OUTPUT_HANDLE, false), (STD_ERROR_HANDLE, true)] {
         if let Some(read) = redirect(id) {
             let read = read as isize;
             let spawned = std::thread::Builder::new()
                 .name(if err { "log-stderr" } else { "log-stdout" }.into())
                 .spawn(move || read_lines(read as HANDLE));
-            if spawned.is_ok() {
+            let reached = err || !unsafe { GetStdHandle(id) }.is_null();
+            if spawned.is_ok() && reached {
                 READERS.fetch_add(1, Relaxed);
             }
         }
@@ -185,6 +195,37 @@ fn cut_line(text: &str) -> std::borrow::Cow<'_, str> {
         end -= 1;
     }
     format!("{}… ({} more bytes)", &text[..end], text.len() - end).into()
+}
+
+#[cfg(target_arch = "x86_64")]
+fn clear_shell_data() {
+    const STARTF_HASSHELLDATA: u32 = 0x400;
+    unsafe {
+        let mut startup: STARTUPINFOW = std::mem::zeroed();
+        GetStartupInfoW(&mut startup);
+        if startup.dwFlags & STARTF_HASSHELLDATA == 0 {
+            return;
+        }
+        let mut basic = PROCESS_BASIC_INFORMATION::default();
+        let status = NtQueryInformationProcess(
+            GetCurrentProcess(),
+            ProcessBasicInformation,
+            (&raw mut basic).cast(),
+            size_of::<PROCESS_BASIC_INFORMATION>() as u32,
+            std::ptr::null_mut(),
+        );
+        if status < 0 || basic.PebBaseAddress.is_null() {
+            return;
+        }
+        let params = (*basic.PebBaseAddress).ProcessParameters;
+        if params.is_null() {
+            return;
+        }
+        let flags = params.cast::<u8>().add(0xA4).cast::<u32>();
+        if *flags & STARTF_HASSHELLDATA != 0 {
+            *flags &= !STARTF_HASSHELLDATA;
+        }
+    }
 }
 
 fn redirect(id: STD_HANDLE) -> Option<HANDLE> {

@@ -6,25 +6,26 @@ mod market;
 pub mod pairing;
 mod prices;
 mod queue;
+mod reports;
 mod runes;
 pub mod store;
 mod tz;
+mod update;
 
 pub use client::{Outcome, Revoked, StataClient, StataHandle, WebLogin, revoke};
-pub use crop::{CropError, MAX_CROP_BYTES, MAX_CROP_SIDE, encode_crop};
-pub use currencies::{CurrenciesReply, CurrencyList, CurrencyValue};
+pub use crop::{MAX_CROP_BYTES, encode_crop};
+pub use currencies::{CurrenciesReply, CurrencyList};
 pub use looks::{Art, BaseLooks, Looks};
-pub use market::{
-    CurrencyPart, Market, MarketAsk, MarketItem, MarketReply, MarketRequest, MarketSale, MarketSummary, Matched, MedianSale,
-    Relisted,
-};
+pub use market::{CurrencyPart, Market, MarketItem, MarketReply, MarketRequest};
 pub use prices::{
-    Economy, FilledPrice, FillerPrice, ModelAnswer, PriceItem, PriceReply, PriceRequest, PriceScale, Prices, RunePrice,
-    ScaleAnchor, SocketedRolls,
+    Economy, FilledPrice, ModelAnswer, PriceItem, PriceReply, PriceRequest, PriceScale, Prices, RunePrice, ScaleAnchor,
+    SocketedRolls,
 };
 pub use queue::clear_queue;
-pub use runes::{RuneList, RuneRate, RunesReply};
+pub use reports::{MAX_NOTE_CHARS, ReadReport, Refusal, Report, ReportKind, Reported, Trigger};
+pub use runes::{RuneList, RunesReply};
 pub use tz::{TzAlert, TzZone};
+pub use update::{Version, latest_release};
 
 use serde::{Deserialize, Serialize};
 
@@ -39,6 +40,8 @@ pub struct Item {
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub look_score: Option<f32>,
     pub economy: Economy,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub capture: Option<serde_json::Value>,
 }
 
 impl Item {

@@ -1,4 +1,4 @@
-use crate::amounts::{Piece, amount, unit_label};
+use crate::amounts::{Piece, amount};
 use crate::currency_list::{PAUSED, REFUSED};
 use crate::realm::Realm;
 use stata_client::{RuneList, RunesReply};
@@ -179,16 +179,6 @@ impl Ladder {
             _ => pieces.insert(0, Piece::Text("~".to_string())),
         }
         Some(pieces)
-    }
-
-    pub fn text(&self, x: f64) -> Option<String> {
-        let text: String = (self.pieces(x)?.into_iter())
-            .map(|p| match p {
-                Piece::Text(text) => text,
-                Piece::Unit(name) => unit_label(&name),
-            })
-            .collect();
-        Some(text)
     }
 }
 

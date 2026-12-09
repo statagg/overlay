@@ -37,6 +37,7 @@ pub struct Ui {
     last: Option<serde_json::Value>,
     seq: u64,
     chimed: Option<String>,
+    pub update: crate::update::Notice,
     runes_shown: bool,
 }
 
@@ -156,6 +157,7 @@ impl Bridge {
                 last: None,
                 seq: 0,
                 chimed: None,
+                update: Default::default(),
                 runes_shown: false,
             }),
             wake: Mutex::new(Wake::default()),
@@ -312,13 +314,18 @@ impl Bridge {
             ui.win.drag_from = None;
             ui.win.moved_for = view.generation;
         }
-        let value = match serde_json::to_value(&view) {
+        let mut value = match serde_json::to_value(&view) {
             Ok(value) => value,
             Err(e) => {
                 eprintln!("[Tauri] The view didn't serialize: {e}");
                 return;
             }
         };
+        if let Some(notice) = crate::update::view(&ui.update, view.mode)
+            && let Some(object) = value.as_object_mut()
+        {
+            object.insert("update".into(), notice);
+        }
         let fresh = (ui.last.as_ref() != Some(&value)).then(|| {
             ui.seq += 1;
             ui.win.sent_at = Instant::now();

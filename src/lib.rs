@@ -1,12 +1,14 @@
 pub mod affixes;
 pub mod amounts;
 pub mod app;
+pub mod capture;
+pub mod capture_record;
 pub mod captures;
 pub mod catalog;
 pub mod currency_list;
 pub mod filler;
 pub mod hotkeys;
-pub mod lexicon;
+pub use reader::lexicon;
 pub mod market_api;
 pub mod looks;
 pub mod ocr;

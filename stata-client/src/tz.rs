@@ -41,15 +41,15 @@ struct AlertJson {
     zones: Vec<ZoneJson>,
     starts_at: String,
     ends_at: String,
-    #[allow(dead_code)]
-    url: String,
+    #[serde(rename = "url")]
+    _url: String,
     starred: Option<bool>,
 }
 
 #[derive(Deserialize)]
 struct ZoneJson {
-    #[allow(dead_code)]
-    key: String,
+    #[serde(rename = "key")]
+    _key: String,
     name: String,
     act: Option<u8>,
 }

@@ -7,6 +7,7 @@ mod crash;
 mod focus;
 mod log;
 mod tray;
+mod update;
 mod viewer;
 mod webview2;
 mod window;
@@ -125,6 +126,7 @@ fn main() {
             let bridge = Bridge::new(app.handle().clone(), hwnd, win.scale_factor().unwrap_or(1.0));
             app.manage(bridge.clone());
             bridge.start_threads();
+            update::start(bridge.clone());
             tray::build(app.handle())?;
             let handle = app.handle().clone();
             std::thread::spawn(move || {

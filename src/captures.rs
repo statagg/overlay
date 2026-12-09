@@ -13,10 +13,6 @@ pub fn saving() -> bool {
     SAVING.load(Relaxed)
 }
 
-pub fn setting_in(text: &str) -> bool {
-    crate::hotkeys::settings_object(text).is_ok_and(|object| on_in(&object))
-}
-
 fn on_in(object: &Map<String, Value>) -> bool {
     !matches!(object.get(SETTING), Some(Value::Bool(false)))
 }
@@ -71,25 +67,32 @@ pub fn save_value(path: &Path, key: &str, value: Value) -> Result<(), String> {
     std::fs::rename(&new, path).map_err(|e| format!("{}: {e}", path.display()))
 }
 
-pub fn save(jpeg: &[u8]) {
+pub fn save(jpeg: &[u8]) -> Option<std::path::PathBuf> {
     if !saving() {
-        return;
+        return None;
     }
     if let Err(e) = std::fs::create_dir_all(DIR) {
         eprintln!("Failed to make {DIR}/: {e}");
-        return;
+        return None;
     }
     let timestamp = chrono::Local::now().format("%Y%m%d_%H%M%S").to_string();
     let filename = format!("{DIR}/capture_{timestamp}.jpg");
-    match std::fs::write(&filename, jpeg) {
-        Ok(()) => println!("Tooltip picture saved to {}", filename),
-        Err(e) => eprintln!("Failed to save tooltip picture {}: {}", filename, e),
-    }
+    let written = match std::fs::write(&filename, jpeg) {
+        Ok(()) => {
+            println!("Tooltip picture saved to {}", filename);
+            Some(filename.into())
+        }
+        Err(e) => {
+            eprintln!("Failed to save tooltip picture {}: {}", filename, e);
+            None
+        }
+    };
     std::thread::spawn(|| match prune(Path::new(DIR), KEPT) {
         Ok(0) => {}
         Ok(deleted) => println!("[Captures] {deleted} older captures deleted (the newest {KEPT} kept)"),
         Err(e) => eprintln!("[Captures] {DIR}/ not tidied: {e}"),
     });
+    written
 }
 
 pub fn is_capture(name: &str) -> bool {

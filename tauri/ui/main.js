@@ -12,6 +12,8 @@ let icons = {};
 
 const COPY_GLYPH = '<svg viewBox="0 0 14 14"><rect x="1.5" y="4.5" width="8" height="8" rx="1.5"/><rect x="4.5" y="1.5" width="8" height="8" rx="1.5"/></svg>';
 
+const FLAG_GLYPH = '<svg viewBox="0 0 14 14"><path d="M3 12.5V2M3 2.5h7.5L9 5l1.5 2.5H3"/></svg>';
+
 const GLYPHS = {
   copy: COPY_GLYPH,
   copy_tooltip: COPY_GLYPH,
@@ -24,6 +26,8 @@ const GLYPHS = {
   fixed: '<svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="3.5"/><path d="M7 1.5v3M7 9.5v3M1.5 7h3M9.5 7h3"/></svg>',
   pin: '<svg viewBox="0 0 14 14"><path d="M5 2h4l-.5 3.5 2 1.5v1h-7V7l2-1.5zM7 8v4"/></svg>',
   close: '<svg viewBox="0 0 14 14"><path d="M3 3l8 8M11 3l-8 8"/></svg>',
+  report: FLAG_GLYPH,
+  auto_reports: FLAG_GLYPH,
   tz: '<svg viewBox="0 0 14 14"><path d="M3.5 10V6.5a3.5 3.5 0 0 1 7 0V10l1 1.5h-9zM5.8 12.5a1.3 1.3 0 0 0 2.4 0"/></svg>',
   more: '<svg class="dots" viewBox="0 0 14 14"><circle cx="2.8" cy="7" r="1.25"/><circle cx="7" cy="7" r="1.25"/><circle cx="11.2" cy="7" r="1.25"/></svg>',
 };
@@ -501,6 +505,22 @@ function pairing(p) {
   return h + '</div>';
 }
 
+function reportDialog(r) {
+  let h = `<div class="report" role="dialog"${attr('aria-label', r.title)}><div class="b">${esc(r.title)}</div>`;
+  h += `<div class="small t-muted">${esc(r.intro)}</div>`;
+  h += r.goes.map(g => `<div class="small rgoes">${esc(g)}</div>`).join('');
+  h += r.note ? `<div class="rnote t-gold">${esc(r.note)}</div>` : `<div class="small t-muted">${esc(r.note_hint)}</div>`;
+  h += '<div class="rbtns">' + r.buttons.map(b => `<button class="tab${b.enabled ? '' : ' disabled'}" data-id="${esc(b.id)}" data-box`
+    + `${attr('title', b.hint)}${off(b.enabled)}>${esc(b.label)}</button>`).join('') + '</div>';
+  return h + '</div>';
+}
+
+function updateNotice(u) {
+  return `<div class="update" role="status"><span class="tz-title t-gold">${esc(u.title)}</span><div class="rbtns">`
+    + u.buttons.map(b => `<button class="tab" data-id="${esc(b.id)}" data-box${attr('title', b.hint)}>${esc(b.label)}</button>`).join('')
+    + '</div></div>';
+}
+
 const MOVABLE = ['item', 'wiki'];
 
 function html(v) {
@@ -516,12 +536,14 @@ function html(v) {
     case 'wiki': parts = wiki(v.wiki); break;
   }
   if (parts) h += `${parts[0]}<div class="scroll"><div class="flow">${parts[1]}</div></div>`;
-  if (v.status.length || v.pairing || v.footer || v.next_tz) h += '<div class="rule"></div>';
-  const shareTz = v.next_tz && !v.footer && !v.pairing && v.status.length > 0;
+  if (v.status.length || v.pairing || v.report || v.update || v.footer || v.next_tz) h += '<div class="rule"></div>';
+  const shareTz = v.next_tz && !v.footer && !v.pairing && !v.report && !v.update && v.status.length > 0;
   const rows = v.status.map(l => line(l));
   const last = shareTz ? rows.pop() : '';
   h += rows.join('');
+  if (v.report) h += reportDialog(v.report);
   if (v.pairing) h += pairing(v.pairing);
+  if (v.update) h += updateNotice(v.update);
   if (v.footer || v.next_tz) {
     h += `<div class="${shareTz ? 'stz' : 'foot'}">${last}`
       + `${v.footer ? `<span class="fhints">${esc(v.footer)}</span>` : ''}${nextTz(v.next_tz)}</div>`;
@@ -703,8 +725,9 @@ function ampBody(v, o) {
     h += `<div class="arow"><div class="lcdp"><div class="scroll"><div class="flow">${o.body}</div></div></div>`
       + '<div class="asbw"><div class="asb idle" data-box><div class="athumb"></div></div></div></div>';
   }
-  if (v.status.length || v.pairing) {
-    h += `<div class="amsg">${v.status.map(l => line(l)).join('')}${v.pairing ? pairing(v.pairing) : ''}</div>`;
+  if (v.status.length || v.pairing || v.report || v.update) {
+    h += `<div class="amsg">${v.status.map(l => line(l)).join('')}${v.report ? reportDialog(v.report) : ''}`
+      + `${v.pairing ? pairing(v.pairing) : ''}${v.update ? updateNotice(v.update) : ''}</div>`;
   }
   const lcdText = o.lcd || v.footer;
   if (!lcdText && !v.next_tz) return h + '</div>';

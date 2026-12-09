@@ -185,6 +185,31 @@ pub fn button(app: AppHandle, bridge: Shared<'_>, id: String) {
                     overlay.list(*generation, item);
                 }
             }
+            "report" | "report_cancel" => {
+                if let Some((generation, _)) = &shown {
+                    overlay.report_dialog(*generation, id == "report");
+                }
+            }
+            "report_send" => {
+                if let Some((generation, item)) = &shown {
+                    overlay.send_report(*generation, item);
+                }
+            }
+            "report_clear" => {
+                if let Some((generation, _)) = &shown {
+                    overlay.set_report_note(*generation, "");
+                }
+            }
+            "report_paste" => {
+                if let Some((generation, _)) = &shown {
+                    paste_note(overlay.clone(), *generation);
+                }
+            }
+            "auto_reports" => {
+                settings.auto_reports ^= true;
+                overlay.set_auto_reports(settings.auto_reports);
+                settings.save();
+            }
             "pin" => {
                 settings.pinned ^= true;
                 settings.save();
@@ -197,6 +222,8 @@ pub fn button(app: AppHandle, bridge: Shared<'_>, id: String) {
                 }
             }
             "stata" => overlay.open_stata(),
+            "update_download" => crate::update::download(overlay.site()),
+            "update_dismiss" => ui.update.dismiss(),
             _ => println!("[Tauri] Unknown button '{}'", stata_client::printable(&id)),
         }
     }
@@ -215,6 +242,13 @@ fn copy_picture(app: &AppHandle, label: &str, tooltip: Option<Bbox>) {
     });
 }
 
+fn paste_note(overlay: bazar_core::panel::Overlay, generation: u64) {
+    std::thread::spawn(move || match arboard::Clipboard::new().and_then(|mut c| c.get_text()) {
+        Ok(text) => overlay.set_report_note(generation, &text),
+        Err(e) => println!("[Stata] Paste error: {e}"),
+    });
+}
+
 fn copy_code(code: String) {
     std::thread::spawn(move || match arboard::Clipboard::new().and_then(|mut c| c.set_text(code)) {
         Ok(()) => println!("[Stata] Pairing code copied"),
@@ -228,7 +262,11 @@ fn panel_rect(app: &AppHandle, label: &str) -> Option<PxRect> {
 }
 
 fn picture(panel: PxRect, tooltip: Option<Bbox>) -> Result<(usize, usize), Box<dyn Error>> {
-    let shot = bazar_core::pipeline::capture_primary_screen()?;
+    let mut shot = bazar_core::capture::shoot()?;
+    if let Some(hdr) = &shot.hdr {
+        hdr.sdr_window(&mut shot.screen, (panel.x, panel.y, panel.w, panel.h));
+    }
+    let shot = shot.screen;
     let (sw, sh) = (shot.width() as i32, shot.height() as i32);
     let rect = picture_rect(panel, tooltip, (sw, sh)).ok_or("the panel is off the screen")?;
     let (w, h) = (rect.w as usize, rect.h as usize);

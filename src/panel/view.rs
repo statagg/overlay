@@ -1,6 +1,7 @@
 use super::{
-    Ask, FONT_SCALE_MAX, FONT_SCALE_MIN, Phase, Section, Settings, SignIn, Skin, State, Tone,
+    Ask, FONT_SCALE_MAX, FONT_SCALE_MIN, ListSlot, ListStatus, Phase, Section, Settings, SignIn, Skin, State, Tone,
 };
+use stata_client::Outcome;
 use stata_client::pairing::Ended;
 use crate::amounts::{self, Piece};
 use crate::catalog::{StatRoll, range_text};
@@ -258,11 +259,83 @@ pub struct PanelView {
     #[serde(skip_serializing_if = "Option::is_none")]
     pub pairing: Option<PairingView>,
     #[serde(skip_serializing_if = "Option::is_none")]
+    pub report: Option<ReportView>,
+    #[serde(skip_serializing_if = "Option::is_none")]
     pub footer: Option<String>,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub toast: Option<ToastView>,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub next_tz: Option<NextTzView>,
+}
+
+#[derive(Serialize, Clone, Debug, PartialEq)]
+pub struct ReportView {
+    pub title: &'static str,
+    pub intro: &'static str,
+    pub goes: Vec<String>,
+    pub note: Option<String>,
+    pub note_hint: &'static str,
+    pub buttons: Vec<Button>,
+}
+
+impl ReportView {
+    fn of(slot: &ListSlot) -> ReportView {
+        let capture = &slot.capture;
+        let record = capture.record.as_ref();
+        let lines = capture.lines.iter().filter(|line| !line.text.trim().is_empty()).count();
+        let mut goes = vec![
+            format!("The tooltip picture the overlay read ({}×{})", capture.crop.width(), capture.crop.height()),
+            format!("What was read: {lines} lines and the overlay's parse"),
+        ];
+        if let Some(record) = record {
+            let hdr = record.hdr == Some(true);
+            let mut display = format!("Display: HDR {}", if hdr { "on" } else { "off" });
+            let setting = |key: &str| record.game.as_ref().and_then(|game| game.get(key)).map(|v| v.to_string());
+            if let Some(white) = record.paper_white_nits.map(|nits| format!("{nits:.0}")).or_else(|| setting("PaperWhiteNits").filter(|_| hdr)) {
+                display += &format!(", paper white {white}");
+            }
+            if let Some(gamma) = setting("Gamma").filter(|_| !hdr) {
+                display += &format!(", brightness {gamma}");
+            }
+            display += &format!(", {}×{}", record.frame.w, record.frame.h);
+            goes.push(display);
+            if hdr {
+                goes.push("The screen's crop of the tooltip (HDR)".to_string());
+            }
+        }
+        match &slot.status {
+            ListStatus::Done(Outcome::Refused { message, .. }) => {
+                goes.push(format!("Why stata.gg refused its listing: {message}"))
+            }
+            ListStatus::Done(Outcome::Sent { .. }) => goes.push("Its listing on stata.gg".to_string()),
+            _ => {}
+        }
+        goes.push(format!("The overlay's version, {}", env!("CARGO_PKG_VERSION")));
+        let note = slot.report.note.clone();
+        let mut buttons = vec![Button::new(
+            "report_paste",
+            true,
+            false,
+            "Your note from the clipboard: copy it first (at most 500 characters)",
+        )
+        .label("Paste note")];
+        if !note.is_empty() {
+            buttons.push(Button::new("report_clear", true, false, "Remove the note").label("Clear note"));
+        }
+        buttons.push(
+            Button::new("report_send", slot.report.can_send(), false, "Send this report to stata.gg")
+                .label("Send"),
+        );
+        buttons.push(Button::new("report_cancel", true, false, "Close without sending").label("Cancel"));
+        ReportView {
+            title: "Report this read",
+            intro: "Sends this read to stata.gg, so a misread can be reproduced and fixed:",
+            goes,
+            note: (!note.is_empty()).then_some(note),
+            note_hint: "A note is optional: copy it, then Paste note",
+            buttons,
+        }
+    }
 }
 
 #[derive(Serialize, Clone, Debug, PartialEq)]
@@ -752,6 +825,7 @@ pub fn view(s: &State, settings: &Settings, local: &Local, caps: &Caps) -> Panel
         pairing: (s.sign_in.as_ref())
             .filter(|_| !caps.can_list && open)
             .map(PairingView::of),
+        report: None,
         footer: None,
         toast: (s.toast())
             .filter(|_| !matches!(mode, Mode::Hidden | Mode::Loading))
@@ -766,6 +840,7 @@ pub fn view(s: &State, settings: &Settings, local: &Local, caps: &Caps) -> Panel
 
     let slot = (s.listing.as_ref()).filter(|slot| slot.generation == s.generation);
     let list_line = slot.and_then(|slot| slot.status.text()).map(Line::of);
+    let report_line = slot.and_then(|slot| slot.report.status.text()).map(Line::of);
     let web_login = web_login_line(&s.web_login).map(Line::of);
 
     match &s.phase {
@@ -773,6 +848,7 @@ pub fn view(s: &State, settings: &Settings, local: &Local, caps: &Caps) -> Panel
         Phase::Wiki | Phase::Done { .. } if mode == Mode::Wiki => {
             panel.wiki = Some(wiki_view(settings, local, s));
             panel.status.extend(list_line);
+            panel.status.extend(report_line);
             panel.status.extend(web_login);
             let close = hotkeys::label(Action::Close);
             panel.footer = Some(if matches!(s.phase, Phase::Wiki) {
@@ -816,7 +892,9 @@ pub fn view(s: &State, settings: &Settings, local: &Local, caps: &Caps) -> Panel
             }
             panel.item = Some(shown);
             panel.status.extend(list_line);
+            panel.status.extend(report_line);
             panel.status.extend(web_login);
+            panel.report = slot.filter(|slot| slot.report.dialog && caps.can_list).map(ReportView::of);
         }
         _ => {}
     }
@@ -829,6 +907,27 @@ pub fn view(s: &State, settings: &Settings, local: &Local, caps: &Caps) -> Panel
             .then(|| slot.is_some_and(|slot| slot.status.can_send()));
         let stata = caps.can_list.then(|| !s.web_login.busy());
         panel.buttons = buttons(settings, local.wiki, shown.is_some(), list, stata);
+        if caps.can_list {
+            let on = settings.auto_reports;
+            let hint = if on {
+                "Also send reads that fail or have unknown lines (on): a listing stata.gg refuses, or a read with lines it can't match, goes as a report on its own"
+            } else {
+                "Also send reads that fail or have unknown lines: a listing stata.gg refuses, or a read with lines it can't match, goes as a report on its own"
+            };
+            let switch = Button::new("auto_reports", true, on, hint).label("Also send reads that fail or have unknown lines");
+            let at = panel.buttons.iter().position(|b| b.id == "copy").unwrap_or(panel.buttons.len());
+            panel.buttons.insert(at, switch);
+        }
+        if shown.is_some() && caps.can_list {
+            let can = slot.is_some_and(|slot| slot.report.can_send());
+            let hint = if can {
+                "Report this read to stata.gg: the tooltip picture, what was read and the display settings, for a misread to be fixed"
+            } else {
+                "Report this read: sent already, being sent, or no picture of it"
+            };
+            let at = panel.buttons.iter().position(|b| b.id == "auto_reports").unwrap_or(panel.buttons.len());
+            panel.buttons.insert(at, Button::new("report", can, false, hint).label("Report this read"));
+        }
         let switches = {
             let shown = s.rune_lists.shown(crate::realm::current(), s.paired);
             let why = (!matches!(shown, crate::rune_list::Runes::Table(_))).then(|| shown.why());
@@ -1083,11 +1182,24 @@ pub fn item_view(item: &D2Item, settings: &Settings) -> ItemView {
         part: rarity_tag(&item.rarity).map(|_| "tag"),
         ..Run::new(word)
     }];
+    let guess = (item.catalog_id.is_some() && item.unidentified())
+        .then_some(item.base_item.as_ref())
+        .flatten();
+    let name = guess.unwrap_or(&item.name);
+    if guess.is_some() {
+        subtitle.push(Run::new("Unidentified"));
+    }
     let padded = |s: &str| format!(" {} ", s.to_uppercase());
-    let named = |base: &&String| padded(&item.name).contains(&padded(base));
+    let named = |base: &&String| padded(name).contains(&padded(base));
     subtitle.extend(item.base_item.as_ref().filter(|b| !named(b)).map(Run::new));
     subtitle.extend(item.base_tier.as_ref().map(Run::new));
     subtitle.extend((item.max_sockets).map(|n| Run::new(format!("max {} sockets", n))));
+    if guess.is_some() {
+        subtitle.push(Run {
+            dim: true,
+            ..Run::new(format!("likely {}", item.name))
+        });
+    }
 
     let mut basics: Vec<Run> = Vec::new();
     let add = |basics: &mut Vec<Run>, text: String| {
@@ -1180,7 +1292,7 @@ pub fn item_view(item: &D2Item, settings: &Settings) -> ItemView {
         .collect();
 
     ItemView {
-        name: item.name.clone(),
+        name: name.clone(),
         rarity: rarity(&item.rarity),
         subtitle,
         basics: (!basics.is_empty()).then(|| Line {

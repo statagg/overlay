@@ -525,11 +525,6 @@ pub fn parse(text: &str) -> Result<(Bindings, Vec<String>), String> {
     Ok((bindings, notes))
 }
 
-pub fn to_json(bindings: &Bindings, before: Option<&str>) -> String {
-    let object = before.and_then(|text| settings_object(text).ok()).unwrap_or_default();
-    with_bindings(object, bindings)
-}
-
 fn with_bindings(mut object: Map<String, Value>, bindings: &Bindings) -> String {
     let mut hotkeys = match object.remove("hotkeys") {
         Some(Value::Object(hotkeys)) => hotkeys,

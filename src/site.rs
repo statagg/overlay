@@ -152,6 +152,14 @@ impl Site {
             })
     }
 
+    pub fn reader_bases(&self) -> reader::lines::Bases {
+        reader::lines::Bases::new(
+            (self.items.iter())
+                .filter(|item| matches!(item.kind.as_str(), "base" | "misc"))
+                .map(|item| item.name.clone()),
+        )
+    }
+
     pub fn base_by_numbers(&self, numbers: &BaseNumbers) -> Option<&Item> {
         let eth = |n: u32| if numbers.ethereal { n * 3 / 2 } else { n };
         let enhanced = |n: u32, percent: Option<u32>| n * (100 + percent.unwrap_or(0)) / 100;

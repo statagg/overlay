@@ -38,11 +38,11 @@ fn delay(attempts: u32) -> u64 {
         .min(MAX_DELAY)
 }
 
-fn next_attempt(now: u64, attempts: u32, wait: u64) -> u64 {
+pub(crate) fn next_attempt(now: u64, attempts: u32, wait: u64) -> u64 {
     now.saturating_add(delay(attempts).max(wait))
 }
 
-fn is_file_name(key: &str) -> bool {
+pub(crate) fn is_file_name(key: &str) -> bool {
     if key.is_empty() || key == "." || key == ".." || key.contains('/') || key.contains('\\') {
         return false;
     }
@@ -219,6 +219,18 @@ impl Queue {
         Ok(())
     }
 
+    pub fn keep_refused(&self, listing: &Listing, error: &str, now: u64) -> io::Result<()> {
+        self.push(listing, error, now, 0)?;
+        let entry = Entry {
+            key: listing.key.clone(),
+            item: listing.item.clone(),
+            attempts: 1,
+            next_attempt: now,
+            last_error: error.to_string(),
+        };
+        self.give_up(&entry, error)
+    }
+
     fn move_with_crop(&self, path: &Path) -> io::Result<()> {
         let crop = Self::sibling_webp(path);
         self.move_to_failed(path)?;
@@ -327,7 +339,9 @@ impl Queue {
 }
 
 pub fn clear_queue(dir: impl Into<PathBuf>) -> io::Result<usize> {
-    Queue::new(dir).clear()
+    let dir = dir.into();
+    let reports = crate::reports::ReportQueue::new(dir.join("reports")).clear()?;
+    Ok(Queue::new(dir).clear()? + reports)
 }
 
 fn remove_whatever(path: &Path) -> io::Result<()> {

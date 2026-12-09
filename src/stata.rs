@@ -30,7 +30,32 @@ pub fn item(capture: &Capture, shown: &D2Item, realm: Realm) -> Item {
                 }
             })
             .collect(),
+        capture: capture.record.as_ref().and_then(crate::capture_record::Record::json),
     }
+}
+
+pub fn read_report(
+    report: stata_client::Report,
+    capture: &Capture,
+    ocr_input: &[u8],
+) -> Result<stata_client::ReadReport, String> {
+    let hdr = capture.record.as_ref().and_then(|record| record.hdr) == Some(true);
+    let screen_crop = hdr.then(|| screen_png(capture)).transpose()?;
+    Ok(stata_client::ReadReport::new(report, ocr_input.to_vec(), screen_crop))
+}
+
+fn screen_png(capture: &Capture) -> Result<Vec<u8>, String> {
+    use image::ImageEncoder;
+    let rgb = image::DynamicImage::ImageRgba8(capture.crop.clone()).to_rgb8();
+    let mut png = Vec::new();
+    image::codecs::png::PngEncoder::new(&mut png)
+        .write_image(rgb.as_raw(), rgb.width(), rgb.height(), image::ColorType::Rgb8)
+        .map_err(|e| format!("the screen's crop as PNG: {e}"))?;
+    Ok(png)
+}
+
+pub fn has_unknown_lines(item: &Item) -> bool {
+    item.parse["unmatched"].as_array().is_some_and(|lines| !lines.is_empty())
 }
 
 pub fn set_look(item: &mut Item, capture: &Capture, looks: &stata_client::Looks) {
@@ -67,8 +92,12 @@ fn parse(item: &D2Item) -> Value {
             None => Value::Null,
         })
         .collect();
+    let name = match (&item.base_item, item.catalog_id.is_some() && item.unidentified()) {
+        (Some(base), true) => base,
+        _ => &item.name,
+    };
     let mut parse = json!({
-        "name": item.name,
+        "name": name,
         "rarity": item.rarity,
         "baseName": item.base_item,
         "requiredLevel": item.required_level,
@@ -101,7 +130,10 @@ pub fn currency_id(item: &D2Item) -> Option<String> {
 }
 
 fn catalog_parse(site: &Site, item: &D2Item) -> Map<String, Value> {
-    let known = item.catalog_id.as_deref().and_then(catalog::known);
+    let unidentified = item.unidentified();
+    let known = (item.catalog_id.as_deref())
+        .filter(|_| !unidentified)
+        .and_then(catalog::known);
     let mut ethereal = false;
     let mut sockets = 0;
     let mut properties = Vec::new();
@@ -110,6 +142,7 @@ fn catalog_parse(site: &Site, item: &D2Item) -> Map<String, Value> {
         let line = normalize(stat);
         if line == "ETHEREAL (CANNOT BE REPAIRED)" {
             ethereal = true;
+        } else if line == "UNIDENTIFIED" {
         } else if let Some(n) = (line.strip_prefix("SOCKETED ("))
             .and_then(|rest| rest.strip_suffix(')'))
             .and_then(|n| n.parse().ok())

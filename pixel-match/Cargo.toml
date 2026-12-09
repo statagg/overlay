@@ -3,6 +3,6 @@ name = "pixel-match"
 version = "0.1.0"
 edition = "2024"
 license = "AGPL-3.0-only"
-description = "The overlay's masked picture correlation for the looks match"
+description = "The overlay's masked picture correlation for the looks match, and the HDR capture's tone table"
 
 [dependencies]

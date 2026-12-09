@@ -13,6 +13,7 @@ use crate::market::{self, MarketReply, MarketRequest};
 use crate::prices::{self, Economy, PriceReply, PriceRequest};
 use crate::runes::{self, RunesReply};
 use crate::queue::{self, Queue};
+use crate::reports::{self, Answer, ReadReport, ReportQueue, Reported};
 use crate::tz::{self, Polled, TzAlert};
 use crate::{Config, Listing};
 
@@ -120,10 +121,13 @@ pub(crate) struct SiteError {
 type Build = Box<dyn FnOnce() -> Result<Listing, String> + Send>;
 type Done = Box<dyn FnOnce(Option<Listing>, Outcome) + Send>;
 type LinkDone = Box<dyn FnOnce(WebLogin) + Send>;
+type ReportBuild = Box<dyn FnOnce() -> Result<ReadReport, String> + Send>;
+type ReportDone = Box<dyn FnOnce(Reported) + Send>;
 type RunesDone = Box<dyn FnOnce(RunesReply) + Send>;
 type CurrenciesDone = Box<dyn FnOnce(CurrenciesReply) + Send>;
 enum Press {
     List(Build, Done),
+    Report(ReportBuild, ReportDone),
     WebLogin(LinkDone),
     Runes(Economy, Option<String>, RunesDone),
     Currencies(Economy, Option<String>, CurrenciesDone),
@@ -189,6 +193,18 @@ impl StataHandle {
             self.presses.send(Press::List(Box::new(build), Box::new(on_done)))
         {
             on_done(None, Outcome::Failed("the stata thread has stopped".into()));
+        }
+    }
+
+    pub fn report(
+        &self,
+        build: impl FnOnce() -> Result<ReadReport, String> + Send + 'static,
+        on_done: impl FnOnce(Reported) + Send + 'static,
+    ) {
+        if let Err(mpsc::error::SendError(Press::Report(_, on_done))) =
+            self.presses.send(Press::Report(Box::new(build), Box::new(on_done)))
+        {
+            on_done(Reported::Failed("the stata thread has stopped".into()));
         }
     }
 
@@ -306,6 +322,9 @@ pub struct StataClient {
     paired: bool,
     stopped: Arc<AtomicBool>,
     listings_held: AtomicU64,
+    reports: ReportQueue,
+    reports_held: AtomicU64,
+    reports_daily: AtomicU64,
 }
 
 impl StataClient {
@@ -315,9 +334,13 @@ impl StataClient {
             .connect_timeout(CONNECT_TIMEOUT)
             .build()
             .map_err(|e| format!("HTTP client: {e}"))?;
+        let queue_dir = queue_dir.into();
         Ok(StataClient {
             config,
             http,
+            reports: ReportQueue::new(queue_dir.join("reports")),
+            reports_held: AtomicU64::new(0),
+            reports_daily: AtomicU64::new(0),
             queue: Queue::new(queue_dir),
             paired: false,
             stopped: Arc::default(),
@@ -367,7 +390,15 @@ impl StataClient {
                     Err(e) => Outcome::Failed(format!("the queue failed: {e}")),
                 }
             }
-            Attempt::Done(outcome) => outcome,
+            Attempt::Done(outcome) => {
+                if let Outcome::Refused { status, code, message } = &outcome {
+                    let why = format!("HTTP {status} {code}: {message}");
+                    if let Err(e) = self.queue.keep_refused(listing, &why, queue::now()) {
+                        eprintln!("[Stata] Refused listing {} not kept: {}", listing.key, e);
+                    }
+                }
+                outcome
+            }
             Attempt::Retry(reason) => match self.queue.push(listing, &reason, queue::now(), 0) {
                 Ok(()) => Outcome::Queued { reason },
                 Err(e) => Outcome::Failed(format!("{reason}, and the queue failed: {e}")),
@@ -461,6 +492,111 @@ impl StataClient {
         done
     }
 
+    pub async fn send_report(&self, report: &ReadReport) -> Reported {
+        let now = queue::now();
+        if self.reports_daily.load(Relaxed) > now {
+            return Reported::DailyLimit;
+        }
+        match reports::post(&self.http, &self.config, report).await {
+            Answer::Done(sent @ Reported::Sent { .. }) => {
+                if let Err(e) = self.reports.remove(&report.key) {
+                    eprintln!("[Stata] Waiting report {}: {}", report.key, e);
+                }
+                sent
+            }
+            Answer::Done(refused) if self.paired && refused.unauthorized() => {
+                match self.reports.push(report, &refused.panel_text(), now, 0) {
+                    Ok(()) => Reported::AfterPairing,
+                    Err(e) => Reported::Failed(format!("the report folder failed: {e}")),
+                }
+            }
+            Answer::Done(answer) => answer,
+            Answer::Later { reason, wait, full } => {
+                if full {
+                    self.hold_reports(now, wait, &reason);
+                }
+                match self.reports.push(report, &reason, now, wait) {
+                    Ok(()) => Reported::Kept { reason },
+                    Err(e) => Reported::Failed(format!("{reason}, and the report folder failed: {e}")),
+                }
+            }
+            Answer::DailyLimit { wait } => {
+                self.reports_daily_until(now, wait);
+                Reported::DailyLimit
+            }
+        }
+    }
+
+    fn hold_reports(&self, now: u64, wait: u64, why: &str) {
+        let until = now.saturating_add(wait);
+        if self.reports_held.fetch_max(until, Relaxed) < until {
+            println!("[Stata] Reports held for {} min: {}", wait.div_ceil(60), crate::printable(why));
+        }
+    }
+
+    fn reports_daily_until(&self, now: u64, wait: u64) {
+        let until = now.saturating_add(wait);
+        if self.reports_daily.fetch_max(until, Relaxed) < until {
+            println!("[Stata] Daily report limit reached: no report for {} h", wait.div_ceil(3600));
+        }
+    }
+
+    pub async fn retry_reports(&self) -> Vec<(String, Reported)> {
+        self.retry_reports_at(queue::now()).await
+    }
+
+    pub(crate) async fn retry_reports_at(&self, now: u64) -> Vec<(String, Reported)> {
+        if self.reports_daily.load(Relaxed) > now || self.reports_held.load(Relaxed) > now {
+            return Vec::new();
+        }
+        let due = match self.reports.due(now) {
+            Ok(due) => due,
+            Err(e) => {
+                eprintln!("[Stata] Waiting reports unreadable: {e}");
+                return Vec::new();
+            }
+        };
+        let mut done = Vec::new();
+        for waiting in due {
+            if self.stopped.load(Relaxed) {
+                break;
+            }
+            let report = match self.reports.load(&waiting) {
+                Ok(report) => report,
+                Err(e) => {
+                    let _ = self.reports.remove(&waiting.key);
+                    done.push((waiting.key, Reported::Failed(format!("its picture is gone: {e}"))));
+                    continue;
+                }
+            };
+            let (reported, kept, stop) = match reports::post(&self.http, &self.config, &report).await {
+                Answer::Done(sent @ Reported::Sent { .. }) => (sent, self.reports.remove(&waiting.key), false),
+                Answer::Done(refused) if self.paired && refused.unauthorized() => (Reported::AfterPairing, Ok(()), true),
+                Answer::Done(answer) => (answer, self.reports.remove(&waiting.key), false),
+                Answer::Later { reason, wait, full } => {
+                    if full {
+                        self.hold_reports(now, wait, &reason);
+                    }
+                    let kept = self.reports.failed_again(&waiting, &reason, now, wait);
+                    (Reported::Kept { reason }, kept, full)
+                }
+                Answer::DailyLimit { wait } => {
+                    self.reports_daily_until(now, wait);
+                    (Reported::DailyLimit, self.reports.remove(&waiting.key), true)
+                }
+            };
+            if let Err(e) = kept {
+                eprintln!("[Stata] Waiting report {}: {}", waiting.key, e);
+            }
+            let stop = stop || reported.unauthorized();
+            done.push((waiting.key, reported));
+            if stop {
+                break;
+            }
+        }
+        done
+    }
+
     fn keeps(&self, outcome: &Outcome) -> bool {
         self.paired && outcome.unauthorized()
     }
@@ -523,6 +659,12 @@ impl StataClient {
                                     tell(&key, &outcome);
                                 }
                             }
+                            for (key, reported) in retrier.retry_reports().await {
+                                println!("[Stata] Report {}: {}", key, crate::printable(&reported.panel_text()));
+                                if reported.unauthorized() {
+                                    tell_refused(&refused_retry);
+                                }
+                            }
                         }
                     });
                     loop {
@@ -542,6 +684,17 @@ impl StataClient {
                                     on_done(Some(listing), outcome);
                                 }
                                 Err(why) => on_done(None, Outcome::Failed(why)),
+                            },
+                            Press::Report(build, on_done) => match build() {
+                                Ok(report) => {
+                                    let reported = client.send_report(&report).await;
+                                    println!("[Stata] Report {}: {}", report.key, crate::printable(&reported.panel_text()));
+                                    if reported.unauthorized() {
+                                        tell_refused(&refused);
+                                    }
+                                    on_done(reported);
+                                }
+                                Err(why) => on_done(Reported::Failed(why)),
                             },
                             Press::WebLogin(on_done) => {
                                 let answer = client.web_login().await;
@@ -571,6 +724,9 @@ impl StataClient {
                         let stopped = || Outcome::Failed("the stata thread has stopped".into());
                         match press {
                             Press::List(_, on_done) => on_done(None, stopped()),
+                            Press::Report(_, on_done) => {
+                                on_done(Reported::Failed("the stata thread has stopped".into()))
+                            }
                             Press::WebLogin(on_done) => on_done(WebLogin::Failed {
                                 why: "the stata thread has stopped".into(),
                                 unauthorized: false,

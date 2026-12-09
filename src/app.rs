@@ -61,6 +61,7 @@ pub fn start_with(notifier: Arc<dyn Notifier>) -> Result<Overlay, Box<dyn std::e
 
     site::load();
     catalog::load();
+    std::thread::spawn(crate::capture::prepare);
 
     let mut session = Session::builder()?.commit_from_file("tooltip.onnx")?;
     pipeline::warm_up(&mut session)?;
@@ -658,6 +659,7 @@ async fn evaluate(
     match result {
         Ok(pipeline::Captured::Item(anchor, item)) => {
             print_item(&item);
+            overlay.report_if_flagged(generation, &item);
             overlay.update(generation, Phase::Done { anchor, item });
         }
         Ok(pipeline::Captured::Nothing) => {

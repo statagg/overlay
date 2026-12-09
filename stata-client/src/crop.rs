@@ -60,10 +60,15 @@ pub fn encode_crop(rgba: &[u8], width: u32, height: u32) -> Result<Vec<u8>, Crop
         .flat_map(|&[r, g, b, _]| [r, g, b])
         .collect();
     let encoder = webp::Encoder::from_rgb(&rgb, width, height);
+    let mut config = webp::WebPConfig::new()
+        .map_err(|()| CropError::Encoder("libwebp refused its default config".into()))?;
+    config.lossless = 0;
+    config.use_sharp_yuv = 1;
     let mut smallest = usize::MAX;
     for quality in std::iter::once(QUALITY).chain(FALLBACK_QUALITIES) {
+        config.quality = quality;
         let encoded = encoder
-            .encode_simple(false, quality)
+            .encode_advanced(&config)
             .map_err(|e| CropError::Encoder(format!("{e:?}")))?;
         if encoded.len() <= MAX_CROP_BYTES {
             return Ok(encoded.to_vec());

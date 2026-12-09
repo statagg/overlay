@@ -9,8 +9,9 @@ use crate::px_rect::PxRect;
 use crate::stata;
 use crate::wiki;
 use serde::{Deserialize, Serialize};
-use stata_client::{Outcome, StataHandle, TzAlert};
+use stata_client::{Outcome, Refusal, Report, ReportKind, Reported, StataHandle, Trigger, TzAlert};
 use std::path::Path;
+use std::sync::atomic::{AtomicBool, Ordering::Relaxed};
 use std::sync::{Arc, Mutex};
 use std::time::{Duration, Instant};
 use windows_sys::Win32::Foundation::POINT;
@@ -252,6 +253,48 @@ pub struct ListSlot {
     pub capture: Arc<Capture>,
     pub listing: Option<stata_client::Listing>,
     pub status: ListStatus,
+    pub report: Reporting,
+}
+
+#[derive(Default)]
+pub struct Reporting {
+    pub ocr_input: Option<Arc<Vec<u8>>>,
+    pub dialog: bool,
+    pub note: String,
+    pub status: ReportStatus,
+    pub auto: bool,
+}
+
+#[derive(Clone, Default)]
+pub enum ReportStatus {
+    #[default]
+    Unsent,
+    Sending,
+    Done(Reported),
+}
+
+impl ReportStatus {
+    pub fn text(&self) -> Option<(String, Tone)> {
+        match self {
+            ReportStatus::Unsent => None,
+            ReportStatus::Sending => Some(("Sending the report…".to_string(), Tone::Muted)),
+            ReportStatus::Done(reported) => Some((
+                reported.panel_text(),
+                match reported {
+                    Reported::Sent { .. } => Tone::Good,
+                    Reported::Kept { .. } | Reported::AfterPairing | Reported::DailyLimit => Tone::Gold,
+                    Reported::Refused { .. } | Reported::Failed(_) => Tone::Error,
+                },
+            )),
+        }
+    }
+}
+
+impl Reporting {
+    pub fn can_send(&self) -> bool {
+        self.ocr_input.is_some()
+            && !matches!(self.status, ReportStatus::Sending | ReportStatus::Done(Reported::Sent { .. }))
+    }
 }
 
 #[derive(Clone)]
@@ -318,6 +361,56 @@ impl ListSlot {
             self.status = deleted();
         }
     }
+
+    fn report(&self, kind: ReportKind, trigger: Trigger, item: &stata_client::Item) -> Report {
+        let mut report = Report::new(kind, trigger, item);
+        if let ListStatus::Done(outcome) = &self.status {
+            report.refusal = Refusal::of(outcome);
+            if let Outcome::Sent { id, .. } = outcome {
+                report.listing_id = Some(id.clone());
+            }
+        }
+        report
+    }
+
+    fn auto_refused(&mut self) -> Option<(Report, Arc<Capture>, Arc<Vec<u8>>)> {
+        let refused = matches!(self.status, ListStatus::Done(Outcome::Refused { status: 422, .. }));
+        if !refused || self.report.auto {
+            return None;
+        }
+        let item = &self.listing.as_ref()?.item;
+        let jpeg = self.report.ocr_input.clone()?;
+        self.report.auto = true;
+        Some((self.report(ReportKind::Refused, Trigger::Auto, item), self.capture.clone(), jpeg))
+    }
+}
+
+fn list_item(capture: &Capture, shown: &D2Item) -> stata_client::Item {
+    let item = stata::item(capture, shown, crate::realm::current());
+    item
+}
+
+fn send_read_report(
+    stata: &StataHandle,
+    state: &Arc<Mutex<State>>,
+    notifier: &Arc<dyn Notifier>,
+    (generation, user): (u64, bool),
+    (report, capture, jpeg): (Report, Arc<Capture>, Arc<Vec<u8>>),
+) {
+    println!("[Stata] Report of the read ({:?}, {:?})", report.kind, report.trigger);
+    let build = move || stata::read_report(report, &capture, &jpeg);
+    let (state, notifier) = (state.clone(), notifier.clone());
+    stata.report(build, move |reported| {
+        if !user {
+            return;
+        }
+        let mut s = state.lock().unwrap_or_else(|e| e.into_inner());
+        if let Some(slot) = s.list_slot(generation) {
+            slot.report.status = ReportStatus::Done(reported);
+            drop(s);
+            notifier.changed();
+        }
+    });
 }
 
 impl ListStatus {
@@ -448,6 +541,7 @@ pub struct Overlay {
     pub state: Arc<Mutex<State>>,
     notifier: Arc<dyn Notifier>,
     tz_toasts: Arc<Mutex<TzToasts>>,
+    auto_reports: Arc<AtomicBool>,
     stata: Arc<Mutex<Option<StataHandle>>>,
     sign_in_press: Arc<Mutex<Option<tokio::sync::mpsc::UnboundedSender<()>>>>,
     unpair: Arc<Mutex<Option<std::sync::mpsc::Sender<Unpaired>>>>,
@@ -465,6 +559,7 @@ impl Overlay {
                 notify: settings.tz_notify,
                 favs_only: settings.tz_favs_only,
             })),
+            auto_reports: Arc::new(AtomicBool::new(settings.auto_reports)),
             state: Arc::new(Mutex::new(State::new())),
             notifier,
             site: site.map(Arc::from),
@@ -476,15 +571,21 @@ impl Overlay {
     pub fn set_stata(&self, stata: Option<StataHandle>) -> Option<StataHandle> {
         if let Some(stata) = &stata {
             let (state, notifier) = (self.state.clone(), self.notifier.clone());
+            let (client, auto) = (Arc::downgrade(&self.stata), self.auto_reports.clone());
             stata.on_retried(move |key, outcome| {
                 let mut s = state.lock().unwrap_or_else(|e| e.into_inner());
                 if let Some(slot) = s.listing.as_mut().filter(|slot| slot.waits_on(key)) {
                     slot.status = ListStatus::Done(outcome.clone());
                     let generation = slot.generation;
+                    let refused = auto.load(Relaxed).then(|| slot.auto_refused()).flatten();
                     let market = s.market_body(generation);
                     s.listed(outcome, market.as_deref());
                     drop(s);
                     notifier.changed();
+                    let client = client.upgrade().and_then(|client| client.lock().unwrap_or_else(|e| e.into_inner()).clone());
+                    if let (Some(refused), Some(client)) = (refused, client) {
+                        send_read_report(&client, &state, &notifier, (generation, false), refused);
+                    }
                 }
             });
             watch_tz_alerts(stata, &self.state, &self.notifier, &self.tz_toasts);
@@ -822,12 +923,17 @@ impl Overlay {
         self.notifier.changed();
     }
 
+    pub fn site(&self) -> Option<&str> {
+        self.site.as_deref()
+    }
+
     pub fn can_list(&self) -> bool {
         self.stata().is_some()
     }
 
-    pub fn set_capture(&self, generation: u64, capture: Capture) {
+    pub fn set_capture(&self, generation: u64, mut capture: Capture) {
         let stata = self.stata().is_some();
+        let ocr_input = capture.ocr_input.take();
         self.with_state(|s| {
             if s.generation == generation && (stata || s.sign_in.is_some()) {
                 s.listing = Some(ListSlot {
@@ -835,6 +941,10 @@ impl Overlay {
                     capture: Arc::new(capture),
                     listing: None,
                     status: ListStatus::Unsent,
+                    report: Reporting {
+                        ocr_input,
+                        ..Reporting::default()
+                    },
                 });
             }
         })
@@ -853,7 +963,7 @@ impl Overlay {
                 _ => return,
             }
         };
-        let mut item = stata::item(&capture, shown, crate::realm::current());
+        let mut item = list_item(&capture, shown);
         let looks = stata.looks();
         let build = move || match built {
             Some(listing) => Ok(listing),
@@ -877,14 +987,95 @@ impl Overlay {
         let overlay = self.clone();
         stata.build_and_send(build, move |listing, outcome| {
             println!("[Stata] {}", stata_client::printable(&outcome.panel_text()));
-            overlay.with_state(|s| {
+            let auto = overlay.auto_reports.load(Relaxed);
+            let refused = overlay.with_state(|s| {
                 s.listed(&outcome, market.as_deref());
-                if let Some(slot) = s.list_slot(generation) {
-                    slot.listing = listing.or(slot.listing.take());
-                    slot.status = ListStatus::Done(outcome);
-                }
+                let slot = s.list_slot(generation)?;
+                slot.listing = listing.or(slot.listing.take());
+                slot.status = ListStatus::Done(outcome);
+                auto.then(|| slot.auto_refused()).flatten()
             });
+            if let (Some(refused), Some(stata)) = (refused, overlay.stata()) {
+                send_read_report(&stata, &overlay.state, &overlay.notifier, (generation, false), refused);
+            }
         });
+    }
+
+    pub fn set_auto_reports(&self, on: bool) {
+        self.auto_reports.store(on, Relaxed);
+    }
+
+    pub fn report_dialog(&self, generation: u64, open: bool) {
+        self.with_state(|s| {
+            if let Some(slot) = s.list_slot(generation) {
+                slot.report.dialog = open;
+            }
+        });
+    }
+
+    pub fn set_report_note(&self, generation: u64, text: &str) {
+        let note: String = text.trim().chars().take(stata_client::MAX_NOTE_CHARS).collect();
+        self.with_state(|s| {
+            if let Some(slot) = s.list_slot(generation) {
+                slot.report.note = note;
+            }
+        });
+    }
+
+    pub fn send_report(&self, generation: u64, shown: &D2Item) {
+        let Some(stata) = self.stata() else { return };
+        let (capture, listed, jpeg) = {
+            let mut s = self.state.lock().unwrap_or_else(|e| e.into_inner());
+            match s.list_slot(generation) {
+                Some(slot) if slot.report.can_send() => (
+                    slot.capture.clone(),
+                    slot.listing.as_ref().map(|listing| listing.item.clone()),
+                    slot.report.ocr_input.clone(),
+                ),
+                _ => return,
+            }
+        };
+        let Some(jpeg) = jpeg else { return };
+        let item = listed.unwrap_or_else(|| list_item(&capture, shown));
+        let report = self.with_state(|s| {
+            let slot = s.list_slot(generation)?;
+            let report = slot.report(ReportKind::Reported, Trigger::User, &item).with_note(&slot.report.note);
+            slot.report.dialog = false;
+            slot.report.status = ReportStatus::Sending;
+            Some(report)
+        });
+        if let Some(report) = report {
+            send_read_report(&stata, &self.state, &self.notifier, (generation, true), (report, capture, jpeg));
+        }
+    }
+
+    pub fn report_if_flagged(&self, generation: u64, shown: &D2Item) {
+        if !self.auto_reports.load(Relaxed) {
+            return;
+        }
+        let Some(stata) = self.stata() else { return };
+        let capture = {
+            let mut s = self.state.lock().unwrap_or_else(|e| e.into_inner());
+            match s.list_slot(generation) {
+                Some(slot) if !slot.report.auto && slot.report.ocr_input.is_some() => slot.capture.clone(),
+                _ => return,
+            }
+        };
+        let item = list_item(&capture, shown);
+        if !stata::has_unknown_lines(&item) {
+            return;
+        }
+        let flagged = {
+            let mut s = self.state.lock().unwrap_or_else(|e| e.into_inner());
+            s.list_slot(generation).filter(|slot| !slot.report.auto).and_then(|slot| {
+                slot.report.auto = true;
+                let jpeg = slot.report.ocr_input.clone()?;
+                Some((slot.report(ReportKind::Flagged, Trigger::Auto, &item), slot.capture.clone(), jpeg))
+            })
+        };
+        if let Some(flagged) = flagged {
+            send_read_report(&stata, &self.state, &self.notifier, (generation, false), flagged);
+        }
     }
 
     pub fn hide(&self) {
@@ -1139,6 +1330,8 @@ pub struct Settings {
     pub tz_favs_only: bool,
     #[serde(default)]
     pub tz_footer: bool,
+    #[serde(default)]
+    pub auto_reports: bool,
 }
 
 fn on() -> bool {
@@ -1178,6 +1371,7 @@ impl Default for Settings {
             tz_sound: true,
             tz_favs_only: true,
             tz_footer: false,
+            auto_reports: false,
         }
     }
 }

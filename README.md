@@ -18,7 +18,8 @@ The overlay looks at your screen the way you do. It never reaches into the game.
 - **It does not play for you.** It sends no key presses and no clicks to the game.
 - **The reading happens on your PC.** Finding the tooltip and reading its text are done by two small models
   that come with the overlay and run on your own processor. No picture is sent anywhere to be read.
-- **Nothing leaves your PC until you sign in to stata.gg.** After you sign in, the overlay sends the item's
+- **Nothing about you leaves your PC until you sign in to stata.gg.** Before that, the overlay only asks GitHub,
+  at start and once a day, whether a newer version is out. After you sign in, the overlay sends the item's
   text to ask for its price, and when you press List it sends the item with a picture of its tooltip. It
   never sends a full screenshot. [What it keeps and sends](#what-it-keeps-and-sends) has the whole list.
 - **The code is open.** Everything the overlay does is in this repository, and you can
@@ -203,6 +204,9 @@ Elsewhere:
 - `%APPDATA%\Stata.gg Overlay\settings.json`: your hotkeys, your realm and a few switches.
 - `%LOCALAPPDATA%\gg.stata.overlay\`: the browser profiles of the panel and the log viewer, kept by
   WebView2.
+- The game's `Saved Games\Diablo II Resurrected\Settings.json` is read, never written: its HDR brightness
+  tells the overlay how to take the picture when Windows HDR is on, and its display settings go with a
+  listing (see On List below).
 - **Start with Windows** adds the overlay to your account's startup programs (the registry's Run list).
   Unticking it takes it out again.
 
@@ -236,7 +240,7 @@ It does not hold your sign-in, the sign-in code, or the sign-in links.
 <summary><b>Exactly what is sent to stata.gg</b></summary>
 
 Nothing is sent until you sign in. Every request carries the overlay's name and version
-(`User-Agent: stata-overlay/0.1.1 (windows)`), and after sign-in your sign-in token. The realm is always the
+(`User-Agent: stata-overlay/0.2.0 (windows)`), and after sign-in your sign-in token. The realm is always the
 one you picked in the tray: `mode`, `ladder` and `game` (which is `rotw`).
 
 **Signing in**
@@ -267,7 +271,11 @@ one you picked in the tray: `mode`, `ladder` and `game` (which is `rotw`).
 - `POST /api/v1/items`: the lines read off the tooltip, each with its colour and its place in the picture,
   how the overlay understood them, a picture of the tooltip (`crop.webp`), the overlay's version and the
   realm. When it tried to match the item's look it adds the match score (`lookScore`), with the look itself
-  (`look`) when it is sure.
+  (`look`) when it is sure. It also adds a short record of how the picture was taken (`capture`), so a
+  misread can be traced to the screen it came from: whether Windows HDR was on and the white it used, the
+  screen's size and the tooltip's place on it, your Windows version, the overlay's version and the reading
+  models' fingerprints, and the game's display settings (brightness, gamma, contrast, HDR, resolution, window
+  mode, colour-blind and low-vision modes). Nothing else from the game's settings file is sent.
 - The same request again, in the background, for a listing that did not get through.
 
 **In the background, while signed in**
@@ -284,6 +292,11 @@ one you picked in the tray: `mode`, `ladder` and `game` (which is `rotw`).
   listings still waiting to be sent, then tells the site to end the sign-in, and waits about 8 seconds at
   most for the answer. If the site could not be reached, the log
   says so, and you can end the sign-in on stata.gg in your account's list of linked overlays.
+
+**To GitHub.** About 10 seconds after start and then once a day, or 15 minutes after an ask that failed:
+`GET https://api.github.com/repos/statagg/overlay/releases/latest`, to see whether a newer version is out.
+It sends nothing of yours, only the overlay's `User-Agent`, signed in or not. When one is, the panel says
+so, and its Download button opens stata.gg's download page in your browser.
 
 **To Microsoft.** Only when WebView2 is missing and you answer Yes: the overlay downloads Microsoft's
 WebView2 installer from microsoft.com and runs it. The overlay's own request carries nothing of yours. What
@@ -320,6 +333,11 @@ folders above it.
   but to stop it: add a profile for `msedgewebview2.exe` in RTSS with the application detection level "None".
 - **On-screen monitoring overlays** (frame counters, hardware monitors) drawn over the tooltip spoil the
   reading. Move them away from where tooltips show.
+- **Windows HDR** is supported from 0.2.0: the overlay takes an HDR picture and maps it at the game's own HDR
+  brightness. If reads still come out wrong with HDR on, turn HDR off with Win+Alt+B while you use Alt+F1,
+  and tell us in an issue with the log.
+- **A very high game gamma** (the game's gamma slider near its top) pales the item colours; the overlay
+  allows for it, but blue and red lines are the first to suffer. The default gamma reads best.
 - **OBS** records the panel with a Display Capture, not with a Game Capture.
 - **A game run as administrator** does not pass Alt+F1 to an overlay that is not: Windows keeps a program
   from seeing the keys of a window that runs with more rights. Run both the same way. To run the overlay as

@@ -191,9 +191,9 @@ body[data-skin="islands"] {
   .relist { color: var(--t3); }
   .trow > .up { font-size: calc(11px * var(--s)); font-variant-numeric: tabular-nums; }
 
-  .panel > :is(.txt, .row, .foot, .stz, .t-error, .sub, .whead) { padding-left: var(--ipad); padding-right: var(--ipad); }
+  .panel > :is(.txt, .row, .foot, .stz, .t-error, .sub, .whead, .report, .update) { padding-left: var(--ipad); padding-right: var(--ipad); }
   .panel > .rule + * { padding-top: calc(6px * var(--s)); }
-  .panel > :is(.txt, .row, .foot, .stz):last-child { padding-bottom: calc(10px * var(--s)); }
+  .panel > :is(.txt, .row, .foot, .stz, .report, .update):last-child { padding-bottom: calc(10px * var(--s)); }
   .foot, .stz > .ntz { color: var(--t3); font-size: calc(11px * var(--s)); }
   .spin { width: calc(12px * var(--s)); height: calc(12px * var(--s)); border: 2px solid #34363c; border-top-color: var(--ac);
     border-radius: 50%; animation: rot 1s linear infinite; flex: none; box-sizing: border-box; }

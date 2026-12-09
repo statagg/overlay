@@ -48,12 +48,29 @@ struct Affixes {
     patterns: HashMap<String, Regex>,
 }
 
+fn type_code(code: &str) -> String {
+    code.trim().chars().take(4).collect()
+}
+
+fn normalize_types(codes: &mut [String]) {
+    for code in codes {
+        *code = type_code(code);
+    }
+}
+
 fn table() -> &'static Affixes {
     static TABLE: OnceLock<Affixes> = OnceLock::new();
     TABLE.get_or_init(|| {
         let mut table: Table = serde_json::from_str(include_str!("../data/magic_affixes.json"))
             .expect("data/magic_affixes.json is valid");
         table.affixes.retain(|a| a.level <= MAX_ITEM_LEVEL);
+        for affix in &mut table.affixes {
+            normalize_types(&mut affix.types);
+            normalize_types(&mut affix.exclude);
+        }
+        for m in &mut table.superior {
+            normalize_types(&mut m.types);
+        }
         let patterns = table
             .affixes
             .iter()

@@ -27,7 +27,7 @@ pub struct Base {
 fn lexicon() -> &'static Lexicon {
     static LEXICON: OnceLock<Lexicon> = OnceLock::new();
     LEXICON.get_or_init(|| {
-        serde_json::from_str(include_str!("../data/lexicon.json"))
+        serde_json::from_str(include_str!("../../data/lexicon.json"))
             .expect("data/lexicon.json is valid")
     })
 }

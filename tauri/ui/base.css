@@ -163,6 +163,19 @@ table.grid th, table.grid td { text-align: left; padding: calc(1px * var(--s)) c
   fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
 }
 
+.report > * + * { margin-top: var(--line-gap); }
+.report .rgoes { padding-left: 1em; text-indent: -.7em; }
+.report .rgoes::before { content: "· "; }
+.report .rnote { overflow-wrap: anywhere; white-space: pre-wrap; max-height: 6.5em; overflow: hidden; }
+.report .rnote::before { content: "\201C"; }
+.report .rnote::after { content: "\201D"; }
+.report .rbtns { display: flex; flex-wrap: wrap; gap: 4px; }
+.report .rbtns .tab { min-width: calc(56px * var(--s)); }
+
+.update { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px calc(14px * var(--s)); }
+.update .rbtns { display: flex; gap: 4px; }
+.update .rbtns .tab { min-width: calc(56px * var(--s)); }
+
 body[data-mode="toast"] .panel.compact { width: max-content; max-width: calc(420px * var(--s)); }
 .toast > * + * { margin-top: var(--line-gap); }
 .tz-head { display: flex; align-items: baseline; justify-content: space-between; gap: calc(14px * var(--s)); }

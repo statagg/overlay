@@ -17,7 +17,8 @@ pub struct Catalog {
 #[serde(rename_all = "camelCase")]
 pub struct Version {
     pub version: String,
-    pub data_build: u32,
+    #[serde(rename = "dataBuild")]
+    pub _data_build: u32,
     pub format: u32,
 }
 
@@ -37,7 +38,8 @@ pub struct Template {
     #[serde(default)]
     pub fixed: BTreeMap<String, serde_json::Value>,
     #[serde(default)]
-    pub retired: bool,
+    #[serde(rename = "retired")]
+    pub _retired: bool,
 }
 
 impl Template {
@@ -48,7 +50,8 @@ impl Template {
 
 #[derive(Debug, Clone, Copy, Deserialize)]
 pub struct PerLevel {
-    pub shift: u32,
+    #[serde(rename = "shift")]
+    pub _shift: u32,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Deserialize)]
@@ -63,8 +66,10 @@ pub struct Entry {
     pub name: Option<String>,
     #[serde(default)]
     pub aliases: Vec<String>,
-    pub class: Option<String>,
-    pub code: Option<String>,
+    #[serde(rename = "class")]
+    pub _class: Option<String>,
+    #[serde(rename = "code")]
+    pub _code: Option<String>,
 }
 
 #[derive(Debug, Clone, Deserialize)]
@@ -89,26 +94,31 @@ pub struct Item {
     pub defense: Option<Defense>,
     pub damage: Option<serde_json::Value>,
     pub max_sockets: Option<[u32; 3]>,
-    pub ethereal: Option<serde_json::Value>,
+    #[serde(rename = "ethereal")]
+    pub _ethereal: Option<serde_json::Value>,
     #[serde(default)]
     pub unique_only: bool,
     #[serde(default)]
     pub runes: Vec<String>,
     #[serde(default)]
-    pub allowed_bases: Vec<String>,
+    #[serde(rename = "allowedBases")]
+    pub _allowed_bases: Vec<String>,
     pub size: Option<Size>,
     pub group: Option<String>,
     pub code: Option<String>,
-    pub stackable: Option<bool>,
+    #[serde(rename = "stackable")]
+    pub _stackable: Option<bool>,
     pub lines: Option<Lines>,
     #[serde(default)]
     pub tiers: Vec<Tier>,
     #[serde(default)]
-    pub granted: Vec<Granted>,
+    #[serde(rename = "granted")]
+    pub _granted: Vec<Granted>,
     #[serde(default)]
     pub slots: BTreeMap<String, Vec<ItemLine>>,
     #[serde(default)]
-    pub items: Vec<String>,
+    #[serde(rename = "items")]
+    pub _items: Vec<String>,
     #[serde(default)]
     pub partial: Vec<Tier>,
     #[serde(default)]
@@ -157,20 +167,27 @@ pub enum Lines {
 
 #[derive(Debug, Clone, Deserialize)]
 pub struct Tier {
-    pub pieces: Option<u32>,
-    pub with: Option<String>,
+    #[serde(rename = "pieces")]
+    pub _pieces: Option<u32>,
+    #[serde(rename = "with")]
+    pub _with: Option<String>,
     pub lines: Vec<ItemLine>,
 }
 
 #[derive(Debug, Clone, Deserialize)]
 #[serde(rename_all = "camelCase")]
 pub struct Granted {
-    pub source: String,
-    pub qualities: Vec<String>,
+    #[serde(rename = "source")]
+    pub _source: String,
+    #[serde(rename = "qualities")]
+    pub _qualities: Vec<String>,
     #[serde(default)]
-    pub one_of: Vec<Vec<ItemLine>>,
-    pub line: Option<ItemLine>,
-    pub up_to: Option<u32>,
+    #[serde(rename = "oneOf")]
+    pub _one_of: Vec<Vec<ItemLine>>,
+    #[serde(rename = "line")]
+    pub _line: Option<ItemLine>,
+    #[serde(rename = "upTo")]
+    pub _up_to: Option<u32>,
 }
 
 #[derive(Debug, Clone, Deserialize)]
